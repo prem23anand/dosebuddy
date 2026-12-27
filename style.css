@@ -269,3 +269,7 @@ body{padding-top:calc(var(--toph,70px) + 4px)}
 .demowrap{display:flex;flex-direction:column;gap:8px}
 .demowrap .btn.small{align-self:flex-end;width:auto;min-height:44px;font-size:16px;padding:8px 16px}
 .lead{font-size:18px;color:var(--muted)}
+
+.pagenav{display:flex;gap:10px;margin:24px 0 6px}
+.pagenav .btn{flex:1;font-size:18px;padding:12px 14px;min-width:0}
+.pagenav .btn span,.pagenav .btn{overflow-wrap:anywhere}

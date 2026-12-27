@@ -34,6 +34,7 @@ const EXTRA = {
     reportTitle: 'Doctor visit summary', reportSub: 'AI writes a short summary to show the doctor', lastN: 'Last {n} days', writeAI: 'Write summary with AI', writing: 'AI is writing the summary…',
     mention: 'To mention to the doctor', share: 'Share', print: 'Print', copied: 'Copied', reportNote: 'Written by AI from the doses recorded in DoseBuddy. It is not medical advice.', doseRecord: 'Dose record', noRecords: 'No doses recorded in this period yet.',
     stockQ: 'How many are left now? (optional, for refill reminders)', stockLeft: '{n} left · about {d} days', refillSoon: 'Refill soon: {med} — about {d} days left', remindAgain: 'Reminder: {med} at {time} is not marked yet',
+    pageOf: '{name}’s page', doneBtn: 'Done', skipNow: 'Skip for now',
     tileProfile: 'Add patient profile', tileProfileSub: 'Start here: name, photo, who gives the medicine', addPatient: 'Add another patient', addPatientSub: 'Mother, father or anyone you care for', noPatients: 'No patients yet. Add your first patient profile to begin.', demoHead: 'Demo', demoBadge: 'Made-up patient', removeDemo: 'Remove demo', whoFor: 'Who are these medicines for?', addMedsFor: 'Add medicines for {name}', editProfile: 'Edit profile', patientsHead: 'Your patients',
     medPhoto: 'Photo of the tablet or strip (optional)', addPhoto: 'Add photo', changePhoto: 'Change photo', removePhoto: 'Remove photo', personPhoto: 'Photo of {name} (optional)', photoHelp: 'Helps everyone pick the right medicine.', photoFull: 'This phone is out of space for more photos.', savedOnPhone: 'Saved only on this phone. Nobody else can see it.'
   },
@@ -58,6 +59,7 @@ const EXTRA = {
     reportTitle: 'மருத்துவர் சந்திப்புச் சுருக்கம்', reportSub: 'மருத்துவரிடம் காட்ட AI சிறு சுருக்கம் எழுதும்', lastN: 'கடந்த {n} நாட்கள்', writeAI: 'AI மூலம் சுருக்கம் எழுது', writing: 'AI சுருக்கம் எழுதுகிறது…',
     mention: 'மருத்துவரிடம் சொல்ல வேண்டியவை', share: 'பகிர்', print: 'அச்சிடு', copied: 'நகலெடுக்கப்பட்டது', reportNote: 'DoseBuddy-இல் பதிவான மருந்துகளிலிருந்து AI எழுதியது. இது மருத்துவ ஆலோசனை அல்ல.', doseRecord: 'மருந்துப் பதிவு', noRecords: 'இந்தக் காலத்தில் இன்னும் பதிவுகள் இல்லை.',
     stockQ: 'இப்போது எத்தனை மீதம் உள்ளன? (விருப்பம், மீண்டும் வாங்க நினைவூட்ட)', stockLeft: '{n} மீதம் · சுமார் {d} நாட்கள்', refillSoon: 'விரைவில் வாங்கவும்: {med} — சுமார் {d} நாட்கள் மட்டுமே', remindAgain: 'நினைவூட்டல்: {time} {med} இன்னும் குறிக்கப்படவில்லை',
+    pageOf: '{name} பக்கம்', doneBtn: 'முடிந்தது', skipNow: 'இப்போது வேண்டாம்',
     tileProfile: 'நோயாளி சுயவிவரம் சேர்க்கவும்', tileProfileSub: 'இங்கே தொடங்குங்கள்: பெயர், படம், மருந்து கொடுப்பவர்', addPatient: 'இன்னொரு நோயாளியைச் சேர்க்கவும்', addPatientSub: 'அம்மா, அப்பா அல்லது நீங்கள் கவனிக்கும் எவரும்', noPatients: 'இன்னும் நோயாளிகள் இல்லை. தொடங்க முதல் நோயாளி சுயவிவரத்தைச் சேர்க்கவும்.', demoHead: 'டெமோ', demoBadge: 'கற்பனை நோயாளி', removeDemo: 'டெமோவை நீக்கு', whoFor: 'இந்த மருந்துகள் யாருக்கு?', addMedsFor: '{name} அவர்களுக்கு மருந்துகளைச் சேர்க்கவும்', editProfile: 'சுயவிவரத்தைத் திருத்து', patientsHead: 'உங்கள் நோயாளிகள்',
     medPhoto: 'மாத்திரை அல்லது அட்டையின் படம் (விருப்பம்)', addPhoto: 'படம் சேர்', changePhoto: 'படத்தை மாற்று', removePhoto: 'படத்தை நீக்கு', personPhoto: '{name} அவர்களின் படம் (விருப்பம்)', photoHelp: 'சரியான மருந்தை எடுக்க அனைவருக்கும் உதவும்.', photoFull: 'இந்த போனில் மேலும் படங்களுக்கு இடம் இல்லை.', savedOnPhone: 'இந்த போனில் மட்டுமே சேமிக்கப்படும். வேறு யாரும் பார்க்க முடியாது.'
   },
@@ -82,6 +84,7 @@ const EXTRA = {
     reportTitle: 'डॉक्टर विज़िट सारांश', reportSub: 'डॉक्टर को दिखाने के लिए AI छोटा सारांश लिखता है', lastN: 'पिछले {n} दिन', writeAI: 'AI से सारांश लिखें', writing: 'AI सारांश लिख रहा है…',
     mention: 'डॉक्टर को बताने लायक बातें', share: 'शेयर करें', print: 'प्रिंट करें', copied: 'कॉपी हो गया', reportNote: 'DoseBuddy में दर्ज खुराकों से AI ने लिखा। यह चिकित्सा सलाह नहीं है।', doseRecord: 'खुराक रिकॉर्ड', noRecords: 'इस अवधि में अभी कोई रिकॉर्ड नहीं।',
     stockQ: 'अभी कितनी बची हैं? (वैकल्पिक, दोबारा खरीदने की याद के लिए)', stockLeft: '{n} बची · लगभग {d} दिन', refillSoon: 'जल्द खरीदें: {med} — लगभग {d} दिन बचे', remindAgain: 'याद दिलाना: {time} की {med} अभी दर्ज नहीं हुई',
+    pageOf: '{name} का पेज', doneBtn: 'हो गया', skipNow: 'अभी नहीं',
     tileProfile: 'मरीज़ की प्रोफ़ाइल जोड़ें', tileProfileSub: 'यहाँ से शुरू करें: नाम, फ़ोटो, दवा कौन देगा', addPatient: 'एक और मरीज़ जोड़ें', addPatientSub: 'माँ, पिता या जिनकी आप देखभाल करते हैं', noPatients: 'अभी कोई मरीज़ नहीं। शुरू करने के लिए पहली प्रोफ़ाइल जोड़ें।', demoHead: 'डेमो', demoBadge: 'काल्पनिक मरीज़', removeDemo: 'डेमो हटाएँ', whoFor: 'ये दवाएँ किसके लिए हैं?', addMedsFor: '{name} के लिए दवाएँ जोड़ें', editProfile: 'प्रोफ़ाइल बदलें', patientsHead: 'आपके मरीज़',
     medPhoto: 'गोली या पत्ते की फ़ोटो (वैकल्पिक)', addPhoto: 'फ़ोटो जोड़ें', changePhoto: 'फ़ोटो बदलें', removePhoto: 'फ़ोटो हटाएँ', personPhoto: '{name} की फ़ोटो (वैकल्पिक)', photoHelp: 'सही दवा पहचानने में सबकी मदद करती है।', photoFull: 'इस फ़ोन में और फ़ोटो के लिए जगह नहीं है।', savedOnPhone: 'सिर्फ़ इसी फ़ोन पर सेव है। कोई और नहीं देख सकता।'
   }
@@ -262,12 +265,24 @@ function render() {
   const fn = screens[r] || home;
   document.documentElement.lang = loc().slice(0, 2);
   const top = document.getElementById('top'); top.className = 'top' + (r === 'home' || r === 'intro' ? '' : ' inner'); top.innerHTML = topBar(r);
-  document.getElementById('app').innerHTML = fn() + `<footer class="foot">${esc(t('safety'))}<br>${esc(t('privacy'))}</footer>`;
+  document.getElementById('app').innerHTML = fn() + pageNav(r) + `<footer class="foot">${esc(t('safety'))}<br>${esc(t('privacy'))}</footer>`;
   const showTabs = S.profile && S.meds.length && ['today', 'family', 'meds', 'care'].includes(r);
   const tabs = document.getElementById('tabs'); tabs.hidden = !showTabs; document.body.classList.toggle('nonav', !showTabs);
   if (showTabs) tabs.innerHTML = [['today', 'navToday', 'clock'], ['family', 'navFamily', 'family'], ['meds', 'navMeds', 'pills'], ['care', 'navCare', 'heart']]
     .map(([k, l, ic]) => `<button data-go="${k}" ${r === k ? 'aria-current="page"' : ''}>${icon(ic, 28)}<span>${esc(t(l))}</span></button>`).join('');
   if (['today', 'meds', 'family', 'care'].includes(r)) translateFreeText();
+}
+// Clear way forward / back at the bottom of every inner screen
+function pageNav(r) {
+  const name = S.profile?.name, toP = name && !S.sample ? t('pageOf', { name }) : name ? t('pageOf', { name }) : t('home');
+  const fwd = S.profile ? `<button class="btn primary" data-go="today">${icon('user', 24)}${esc(toP)}</button>` : `<button class="btn primary" data-go="home">${icon('home', 24)}${esc(t('home'))}</button>`;
+  const backB = `<button class="btn soft" data-act="back">${icon('back', 24)}${esc(t('back'))}</button>`;
+  if (r === 'care' && !ui.editCare) return `<div class="pagenav">${backB}<button class="btn primary" data-go="${S.profile ? 'today' : 'home'}">${icon('check', 24)}${esc(t('doneBtn'))}</button></div>`;
+  if (['help', 'family', 'meds', 'report'].includes(r)) return `<div class="pagenav">${backB}${fwd}</div>`;
+  if (r === 'add' && !ui.busy && !ui.paste && S.profile && !S.sample) return `<div class="pagenav">${backB}<button class="btn ghost" data-go="today">${esc(t('skipNow'))}</button></div>`;
+  if (r === 'add' && !ui.busy && !ui.paste) return `<div class="pagenav">${backB}<button class="btn ghost" data-go="home">${icon('home', 24)}${esc(t('home'))}</button></div>`;
+  if (r === 'today' && S.profile && !S.meds.length) return `<div class="pagenav">${backB}<button class="btn ghost" data-go="home">${icon('home', 24)}${esc(t('home'))}</button></div>`;
+  return '';
 }
 function topBar(r) {
   const inner = r !== 'home' && r !== 'intro';
@@ -327,7 +342,7 @@ function setup() {
   const head = `<div class="steps">${[1, 2, 3].map((i, j) => `${j ? '<span class="ln"></span>' : ''}<span class="st ${i === st ? 'on' : i < st ? 'ok' : ''}"><span class="n">${i < st ? '✓' : i}</span></span>`).join('')}</div>`;
   if (st === 1) return head + `<h1>${esc(t('parentNameQ'))}</h1><input class="in" id="pname" value="${esc(p.name)}" placeholder="${esc(t('parentNamePh'))}" autocomplete="off" aria-label="${esc(t('parentNameQ'))}">
     <label class="f">${esc(t('personPhoto', { name: p.name || t('parentLabel') }))}</label><div class="photorow">${avatar(p, 64)}<label class="btn soft" style="width:auto;flex:1">${icon('camera', 24)}${esc(p.photo ? t('changePhoto') : t('addPhoto'))}<input type="file" accept="image/*" class="sr" data-photo="newperson"></label></div>
-    <div class="stack" style="margin-top:20px"><button class="btn primary" data-act="s1">${esc(t('next'))}${icon('chev', 26)}</button></div>`;
+    <div class="row" style="margin-top:20px"><button class="btn soft" data-act="back">${icon('back', 24)}${esc(t('back'))}</button><button class="btn primary" data-act="s1">${esc(t('next'))}${icon('chev', 26)}</button></div>`;
   if (st === 2) { const nm = p.name || t('parentLabel'); return head + `<h1>${esc(t('whoGivesQ'))}</h1><div class="stack">
     <button class="choice" data-mode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${icon('tap', 30)}</span><span><b>${esc(t('selfMode', { name: nm }))}</b><span class="s">${esc(t('selfModeSub'))}</span></span></button>
     <button class="choice" data-mode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${icon('hands', 30)}</span><span><b>${esc(t('helperMode'))}</b><span class="s">${esc(t('helperModeSub'))}</span></span></button></div>
@@ -496,7 +511,7 @@ function care() {
       ${c.phone ? `<a class="btn ghost" style="margin-top:12px" href="tel:${esc(c.phone.replace(/[^\d+]/g, ''))}">${icon('phone', 26)}${esc(t('call'))} ${esc(c.doctor || '')}</a>` : ''}</div>
     <div class="card"><h2 style="margin-top:0;display:flex;gap:10px;align-items:center">${icon('family', 28)}${esc(t('emergencyContacts'))}</h2>${(c.contacts || []).length ? c.contacts.map(x => x.phone ? `<a class="btn ghost" style="margin-top:8px" href="tel:${esc(x.phone.replace(/[^\d+]/g, ''))}">${icon('phone', 26)}${esc(tx(x.name))}</a>` : `<p class="muted">${esc(tx(x.name))} — ${esc(t('sampleNum'))}</p>`).join('') : `<p class="muted">${esc(t('noContact'))}</p>`}</div>
     <div class="card"><h2 style="margin-top:0;display:flex;gap:10px;align-items:center">${icon('heart', 28)}${esc(t('healthInfo'))}</h2><dl class="kv"><dt>${esc(t('allergies'))}</dt><dd>${esc(c.allergies || '—')}</dd><dt>${esc(t('conditions'))}</dt><dd>${esc(c.conditions || '—')}</dd><dt>${esc(t('bloodGroup'))}</dt><dd>${esc(c.blood || '—')}</dd></dl></div>
-    <button class="btn primary" data-act="editcare">${icon('pen', 24)}${esc(t('edit'))}</button></div>`;
+    <button class="btn ghost" data-act="editcare">${icon('pen', 24)}${esc(t('edit'))}</button></div>`;
   const f = (k, label, type = 'text') => `<label class="f" for="c_${k}">${esc(t(label))}</label><input class="in" id="c_${k}" data-c="${k}" type="${type}" value="${esc(c[k] || '')}">`;
   return `<h1>${esc(t('careTitle'))}</h1><div class="card">${f('doctor', 'doctor')}${f('hospital', 'hospital')}${f('phone', 'phone', 'tel')}${f('lastVisit', 'lastVisit', 'date')}${f('nextVisit', 'nextVisit', 'date')}
   <h2>${esc(t('emergencyContacts'))}</h2>${(c.contacts || []).map((x, i) => `<div class="row"><input class="in" data-cn="${i}" value="${esc(x.name)}" placeholder="${esc(t('contactName'))}" aria-label="${esc(t('contactName'))}"><input class="in" data-cp="${i}" type="tel" value="${esc(x.phone)}" placeholder="${esc(t('phone'))}" aria-label="${esc(t('phone'))}"></div>`).join('<div style="height:8px"></div>')}
@@ -521,7 +536,7 @@ function settings() {
   <label class="f">${esc(t('modeLabel'))}</label><div class="stack"><button class="choice" data-setmode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${icon('tap', 30)}</span><span><b>${esc(t('selfMode', { name: p.name || t('parentLabel') }))}</b></span></button>
   <button class="choice" data-setmode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${icon('hands', 30)}</span><span><b>${esc(t('helperMode'))}</b></span></button></div>
   <label class="f">${esc(t('language'))}</label>${langPills()}
-  <button class="btn primary" data-act="savesettings">${icon('check', 24)}${esc(t('save'))}</button></div>
+  <div class="row"><button class="btn soft" data-act="back">${icon('back', 24)}${esc(t('cancel'))}</button><button class="btn primary" data-act="savesettings">${icon('check', 24)}${esc(t('save'))}</button></div></div>
   <div class="advanced"><span class="small muted">${esc(t('advanced'))}</span><br>${S.profile ? `<button class="tinylink" data-act="rmperson">${esc(t('removePerson', { name: S.profile.name }))}</button><br>` : ''}<button class="tinylink" data-act="clear">${esc(t('clearData'))}</button></div>`;
 }
 
@@ -720,7 +735,7 @@ document.addEventListener('click', e => {
       if (S.sample) seedSampleHistory();
       draft = null; ui = {}; save(); return go('done');
     }
-    case 'carefromdone': ui = { editCare: true }; return go('care');
+    case 'carefromdone': ui = { editCare: true, from: route() === 'done' ? 'today' : route() }; return go('care');
     case 'took': logDose(k, { s: 'taken' }); useStock(k.split('@')[0]); save(); celebrate(); return render();
     case 'given': return pickPerson(k);
     case 'givenby': logDose(k, { s: 'given', by: b.dataset.who }); useStock(k.split('@')[0]); save(); sheet(); celebrate(t('givenBy', { who: b.dataset.who })); return render();
@@ -730,13 +745,13 @@ document.addEventListener('click', e => {
     case 'prn': { const d = today(); S.prn[d] = S.prn[d] || {}; (S.prn[d][b.dataset.id] = S.prn[d][b.dataset.id] || []).push(Date.now()); useStock(b.dataset.id); save(); celebrate(); return render(); }
     case 'removemed': S.meds = S.meds.filter(m => m.id !== b.dataset.id); save(); return render();
     case 'ics': return downloadICS();
-    case 'editcare': ui.editCare = true; return render();
-    case 'cancelcare': ui.editCare = false; return render();
+    case 'editcare': ui.editCare = true; ui.from = null; return render();
+    case 'cancelcare': if (ui.from) { const f = ui.from; ui = {}; return go(f); } ui.editCare = false; return render();
     case 'addcontact': collectCare(); S.care.contacts.push({ name: '', phone: '' }); return render();
-    case 'savecare': collectCare(); S.care.contacts = S.care.contacts.filter(c => c.name || c.phone); ui.editCare = false; save(); toast('✓ ' + t('saved')); return render();
+    case 'savecare': collectCare(); S.care.contacts = S.care.contacts.filter(c => c.name || c.phone); ui.editCare = false; save(); toast('✓ ' + t('saved')); if (ui.from) { const f = ui.from; ui = {}; return go(f); } return render();
     case 'alarm': return alarmOn();
     case 'alarmoff': alarmOff(); return render();
-    case 'savesettings': S.profile.name = document.getElementById('sn').value.trim() || S.profile.name; save(); toast('✓ ' + t('saved')); return go('today');
+    case 'savesettings': if (S.profile) S.profile.name = document.getElementById('sn').value.trim() || S.profile.name; save(); toast('✓ ' + t('saved')); return go(S.profile ? 'today' : 'home');
     case 'clear': return confirmClear();
     case 'doclear': { if ((document.getElementById('cd')?.value || '').trim().toUpperCase() !== 'DELETE') return document.getElementById('cd').focus();
       { const l = S.lang; localStorage.removeItem(KEY); S = blank(); S.lang = l; S.seenIntro = true; save(); } draft = null; ui = {}; sheet(); return go('home'); }
