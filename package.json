@@ -1,0 +1,8 @@
+{
+  "name": "dosebuddy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DoseBuddy: a medicine reminder for families caring for an elderly parent.",
+  "type": "module",
+  "engines": { "node": ">=20" }
+}

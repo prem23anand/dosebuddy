@@ -1,0 +1,10 @@
+{
+  "name": "DoseBuddy",
+  "short_name": "DoseBuddy",
+  "description": "Every dose, on time. Together.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4FAF8",
+  "theme_color": "#0C3A40",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
