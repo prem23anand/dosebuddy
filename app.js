@@ -32,7 +32,8 @@ const EXTRA = {
     removePerson: 'Remove {name} from this phone', removeConfirm: 'Remove {name} and all their medicines from this phone? This cannot be undone.',
     calTitle: 'Add reminders to your calendar', calLead: 'Tap each button, then tap Save in Google Calendar. The reminder repeats every day.', calBtn: 'Add to Google Calendar', calOther: 'Other calendar apps (download file)', calDone: 'Added',
     reportTitle: 'Doctor visit summary', reportSub: 'AI writes a short summary to show the doctor', lastN: 'Last {n} days', writeAI: 'Write summary with AI', writing: 'AI is writing the summary…',
-    mention: 'To mention to the doctor', share: 'Share', print: 'Print', copied: 'Copied', reportNote: 'Written by AI from the doses recorded in DoseBuddy. It is not medical advice.', doseRecord: 'Dose record', noRecords: 'No doses recorded in this period yet.'
+    mention: 'To mention to the doctor', share: 'Share', print: 'Print', copied: 'Copied', reportNote: 'Written by AI from the doses recorded in DoseBuddy. It is not medical advice.', doseRecord: 'Dose record', noRecords: 'No doses recorded in this period yet.',
+    stockQ: 'How many are left now? (optional, for refill reminders)', stockLeft: '{n} left · about {d} days', refillSoon: 'Refill soon: {med} — about {d} days left', remindAgain: 'Reminder: {med} at {time} is not marked yet'
   },
   ta: {
     sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு',
@@ -53,7 +54,8 @@ const EXTRA = {
     removePerson: '{name} அவர்களை இந்த போனிலிருந்து நீக்கு', removeConfirm: '{name} அவர்களையும் அவர்களின் மருந்துகளையும் நீக்கவா? திரும்பப் பெற முடியாது.',
     calTitle: 'நினைவூட்டல்களை காலெண்டரில் சேர்க்கவும்', calLead: 'ஒவ்வொரு பொத்தானையும் தட்டி, Google Calendar-இல் Save தட்டவும். தினமும் நினைவூட்டும்.', calBtn: 'Google Calendar-இல் சேர்', calOther: 'மற்ற காலெண்டர் செயலிகள் (கோப்பைப் பதிவிறக்கு)', calDone: 'சேர்க்கப்பட்டது',
     reportTitle: 'மருத்துவர் சந்திப்புச் சுருக்கம்', reportSub: 'மருத்துவரிடம் காட்ட AI சிறு சுருக்கம் எழுதும்', lastN: 'கடந்த {n} நாட்கள்', writeAI: 'AI மூலம் சுருக்கம் எழுது', writing: 'AI சுருக்கம் எழுதுகிறது…',
-    mention: 'மருத்துவரிடம் சொல்ல வேண்டியவை', share: 'பகிர்', print: 'அச்சிடு', copied: 'நகலெடுக்கப்பட்டது', reportNote: 'DoseBuddy-இல் பதிவான மருந்துகளிலிருந்து AI எழுதியது. இது மருத்துவ ஆலோசனை அல்ல.', doseRecord: 'மருந்துப் பதிவு', noRecords: 'இந்தக் காலத்தில் இன்னும் பதிவுகள் இல்லை.'
+    mention: 'மருத்துவரிடம் சொல்ல வேண்டியவை', share: 'பகிர்', print: 'அச்சிடு', copied: 'நகலெடுக்கப்பட்டது', reportNote: 'DoseBuddy-இல் பதிவான மருந்துகளிலிருந்து AI எழுதியது. இது மருத்துவ ஆலோசனை அல்ல.', doseRecord: 'மருந்துப் பதிவு', noRecords: 'இந்தக் காலத்தில் இன்னும் பதிவுகள் இல்லை.',
+    stockQ: 'இப்போது எத்தனை மீதம் உள்ளன? (விருப்பம், மீண்டும் வாங்க நினைவூட்ட)', stockLeft: '{n} மீதம் · சுமார் {d} நாட்கள்', refillSoon: 'விரைவில் வாங்கவும்: {med} — சுமார் {d} நாட்கள் மட்டுமே', remindAgain: 'நினைவூட்டல்: {time} {med} இன்னும் குறிக்கப்படவில்லை'
   },
   hi: {
     sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत',
@@ -74,7 +76,8 @@ const EXTRA = {
     removePerson: '{name} को इस फ़ोन से हटाएँ', removeConfirm: '{name} और उनकी सारी दवाएँ हटाएँ? यह वापस नहीं होगा।',
     calTitle: 'रिमाइंडर कैलेंडर में जोड़ें', calLead: 'हर बटन दबाएँ, फिर Google Calendar में Save दबाएँ। रिमाइंडर रोज़ दोहराएगा।', calBtn: 'Google Calendar में जोड़ें', calOther: 'अन्य कैलेंडर ऐप (फ़ाइल डाउनलोड करें)', calDone: 'जुड़ गया',
     reportTitle: 'डॉक्टर विज़िट सारांश', reportSub: 'डॉक्टर को दिखाने के लिए AI छोटा सारांश लिखता है', lastN: 'पिछले {n} दिन', writeAI: 'AI से सारांश लिखें', writing: 'AI सारांश लिख रहा है…',
-    mention: 'डॉक्टर को बताने लायक बातें', share: 'शेयर करें', print: 'प्रिंट करें', copied: 'कॉपी हो गया', reportNote: 'DoseBuddy में दर्ज खुराकों से AI ने लिखा। यह चिकित्सा सलाह नहीं है।', doseRecord: 'खुराक रिकॉर्ड', noRecords: 'इस अवधि में अभी कोई रिकॉर्ड नहीं।'
+    mention: 'डॉक्टर को बताने लायक बातें', share: 'शेयर करें', print: 'प्रिंट करें', copied: 'कॉपी हो गया', reportNote: 'DoseBuddy में दर्ज खुराकों से AI ने लिखा। यह चिकित्सा सलाह नहीं है।', doseRecord: 'खुराक रिकॉर्ड', noRecords: 'इस अवधि में अभी कोई रिकॉर्ड नहीं।',
+    stockQ: 'अभी कितनी बची हैं? (वैकल्पिक, दोबारा खरीदने की याद के लिए)', stockLeft: '{n} बची · लगभग {d} दिन', refillSoon: 'जल्द खरीदें: {med} — लगभग {d} दिन बचे', remindAgain: 'याद दिलाना: {time} की {med} अभी दर्ज नहीं हुई'
   }
 };
 Object.assign(BASE, EXTRA.en); Object.assign(LANGS.ta.strings, EXTRA.ta); Object.assign(LANGS.hi.strings, EXTRA.hi);
@@ -146,6 +149,11 @@ const foodLabel = f => f && f !== 'any' ? t(f) : '';
 const foodChip = f => foodLabel(f) ? `<span class="food">${icon('plate', 24)}${esc(foodLabel(f))}</span>` : '';
 const cleanName = m => (m.strength && m.name && m.name.toLowerCase().includes(String(m.strength).toLowerCase())) ? m.name.replace(new RegExp('\\s*' + String(m.strength).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*', 'i'), ' ').trim() : m.name;
 
+/* ---------- refill (stock) ---------- */
+function perDay(m) { const n = (m.times?.length || (m.slots || []).length) || 0; return m.asNeeded ? 0 : n * (Number(m.amount) || 1); }
+function daysLeft(m) { if (m.stock == null || m.stock === '' || isNaN(m.stock)) return null; const pd = perDay(m); return pd ? Math.floor(Number(m.stock) / pd) : null; }
+function useStock(medId) { const m = S.meds.find(x => x.id === medId); if (m && m.stock != null && m.stock !== '' && !isNaN(m.stock)) m.stock = Math.max(0, Number(m.stock) - (Number(m.amount) || 1)); }
+const refillList = () => S.meds.map(m => [m, daysLeft(m)]).filter(([, d]) => d != null && d <= 5);
 /* ---------- schedule ---------- */
 function active(m, day) { if (!m.start) return true; if (day < m.start) return false; if (!m.days) return true; return daysBetween(m.start, day) < m.days; }
 function dosesFor(day, meds = S.meds) {
@@ -329,7 +337,7 @@ function medSummary(m) {
   return `<div class="med">${miBox(m.type)}<div style="flex:1;min-width:0"><h3>${esc(m.name || '—')} ${m.strength ? `<span class="muted" style="font-weight:600">${esc(m.strength)}</span>` : ''}</h3>
     <div class="sub">${esc(t('t_' + (TYPES.includes(m.type) ? m.type : 'other')))} · ${esc(doseSentence(m))}${foodLabel(m.food) ? ' · ' + esc(foodLabel(m.food)) : ''}</div>
     <div class="slotrow">${when}${m.asNeeded && !m.days ? '' : `<span class="slot">${icon('cal', 18, 'style="display:inline;vertical-align:-3px"')} ${m.days ? esc(m.days + (S.lang === 'en' ? ' days' : '')) : esc(t('everyDay'))}</span>`}</div>
-    ${m.notes ? `<div class="sub" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}${m.confidence === 'low' && !m._ok ? `<span class="tagline">⚠ ${esc(t('pleaseCheck'))}</span>` : ''}</div></div>`;
+    ${m.notes ? `<div class="sub" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}${daysLeft(m) != null ? `<div class="sub" style="margin-top:6px;${daysLeft(m) <= 5 ? 'color:var(--coral-dk);font-weight:800' : ''}">${esc(t('stockLeft', { n: m.stock, d: daysLeft(m) }))}</div>` : ''}${m.confidence === 'low' && !m._ok ? `<span class="tagline">⚠ ${esc(t('pleaseCheck'))}</span>` : ''}</div></div>`;
 }
 function medForm(m, i) {
   return `<div class="card" data-i="${i}"><label class="f" for="n${i}">${esc(t('medName'))}</label><input class="in" id="n${i}" data-f="name" value="${esc(m.name)}">
@@ -343,6 +351,7 @@ function medForm(m, i) {
   <label class="f">${esc(t('whenQ'))}</label><div class="chips">${SLOTS.map(s => `<button class="chip" data-slot="${s}" aria-pressed="${(m.slots || []).includes(s)}">${icon(s, 22)}${esc(t(s))}</button>`).join('')}</div>`}
   <label class="f">${esc(t('foodQ'))}</label><div class="chips">${['before', 'after', 'with', 'any'].map(f => `<button class="chip" data-food="${f}" aria-pressed="${m.food === f}">${esc(t(f))}</button>`).join('')}</div>
   <label class="f" for="d${i}">${esc(t('daysQ'))}</label><input class="in" id="d${i}" data-f="days" type="number" min="0" value="${esc(m.days || 0)}">
+  <label class="f" for="st${i}">${esc(t('stockQ'))}</label><input class="in" id="st${i}" data-f="stock" type="number" min="0" value="${esc(m.stock ?? '')}">
   <div class="cardacts"><button class="btn soft" data-act="delmed" data-i="${i}">${icon('trash', 22)}${esc(t('remove'))}</button><button class="btn go" data-act="donemed" data-i="${i}">${icon('check', 24)}${esc(t('done'))}</button></div></div>`;
 }
 function check() {
@@ -385,7 +394,7 @@ function todayView() {
   const groups = SLOTS.map(sl => [sl, list.filter(d => slotOf(d.time) === sl)]).filter(([, a]) => a.length);
   const prn = S.meds.filter(m => m.asNeeded && active(m, today()));
   return `<div class="todayhead">${ringSvg(done, total)}<div><h1>${peopleList().length > 1 ? `<button class="linkbtn" data-act="switch" style="font-size:27px;font-weight:900;color:var(--ink);text-decoration:none;padding:0;min-height:0;display:inline-flex;align-items:center;gap:4px">${esc(p.name)}${icon('chev', 22, 'style="transform:rotate(90deg)"')}</button>` : esc(p.name)}</h1><span class="muted small">${new Date().toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div></div>
-  ${later ? `<div class="nextin">${icon('clock', 22)}${esc(t('nextIn', { t: later }))}</div>` : ''}${visitBanner()}${card}${nudge ? `<div style="margin-top:14px">${nudge}</div>` : ''}
+  ${later ? `<div class="nextin">${icon('clock', 22)}${esc(t('nextIn', { t: later }))}</div>` : ''}${visitBanner()}${refillList().map(([m, d]) => `<div class="banner">${icon('pills', 28)}<span>${esc(t('refillSoon', { med: m.name, d }))}</span></div>`).join('')}${card}${nudge ? `<div style="margin-top:14px">${nudge}</div>` : ''}
   ${groups.map(([sl, a]) => `<div class="grouphead"><span class="gi tod-${sl}">${icon(sl, 30)}</span>${esc(t(sl))}<small>${a.filter(d => isDone(statusOf(d))).length}/${a.length}</small></div><div class="list">${a.map(d => `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}</span>${statusChip(d)}</span></div>`).join('')}</div>`).join('')}
   ${prn.length ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${prn.map(prnRow).join('')}</div>` : ''}`;
 }
@@ -552,6 +561,7 @@ function seedSampleHistory() {
     });
     const pm = S.meds.find(m => m.asNeeded); if (pm && (i === 2 || i === 6)) { S.prn[day] = S.prn[day] || {}; S.prn[day][pm.id] = [0]; }
   }
+  for (const m of S.meds) { const n = m.name.toLowerCase(); m.stock = n.includes('metformin') ? 6 : n.includes('amlodipine') ? 22 : n.includes('paracetamol') ? 8 : null; }
 }
 function downloadICS() {
   const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DoseBuddy//EN', 'CALSCALE:GREGORIAN'];
@@ -615,7 +625,7 @@ function confirmClear() {
 function readForm(i) {
   const root = document.querySelector(`.card[data-i="${i}"]`); if (!root || !draft) return;
   const m = draft.meds[i];
-  root.querySelectorAll('[data-f]').forEach(el => { const f = el.dataset.f; m[f] = el.type === 'checkbox' ? el.checked : el.type === 'number' ? Number(el.value || 0) : el.value.trim(); });
+  root.querySelectorAll('[data-f]').forEach(el => { const f = el.dataset.f; m[f] = el.type === 'checkbox' ? el.checked : el.type === 'number' ? (f === 'stock' && el.value === '' ? null : Number(el.value || 0)) : el.value.trim(); });
 }
 function needProfileThen(next) { if (S.profile) return next(); ui = { step: 1, then: 'add' }; go('setup'); }
 
@@ -675,13 +685,13 @@ document.addEventListener('click', e => {
       draft = null; ui = {}; save(); return go('done');
     }
     case 'carefromdone': ui = { editCare: true }; return go('care');
-    case 'took': logDose(k, { s: 'taken' }); celebrate(); return render();
+    case 'took': logDose(k, { s: 'taken' }); useStock(k.split('@')[0]); save(); celebrate(); return render();
     case 'given': return pickPerson(k);
-    case 'givenby': logDose(k, { s: 'given', by: b.dataset.who }); sheet(); celebrate(t('givenBy', { who: b.dataset.who })); return render();
+    case 'givenby': logDose(k, { s: 'given', by: b.dataset.who }); useStock(k.split('@')[0]); save(); sheet(); celebrate(t('givenBy', { who: b.dataset.who })); return render();
     case 'skip': return pickSkip(k);
     case 'doskip': logDose(k, { s: 'skipped', why: b.dataset.why }); sheet(); return render();
     case 'speak': return speak(b.dataset.say);
-    case 'prn': { const d = today(); S.prn[d] = S.prn[d] || {}; (S.prn[d][b.dataset.id] = S.prn[d][b.dataset.id] || []).push(Date.now()); save(); celebrate(); return render(); }
+    case 'prn': { const d = today(); S.prn[d] = S.prn[d] || {}; (S.prn[d][b.dataset.id] = S.prn[d][b.dataset.id] || []).push(Date.now()); useStock(b.dataset.id); save(); celebrate(); return render(); }
     case 'removemed': S.meds = S.meds.filter(m => m.id !== b.dataset.id); save(); return render();
     case 'ics': return downloadICS();
     case 'editcare': ui.editCare = true; return render();
@@ -706,11 +716,26 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') sheet(); });
 document.getElementById('sheet').addEventListener('click', e => { if (e.target.id === 'sheet') sheet(); });
 
 /* ---------- live reminders while the app is open ---------- */
-const chimed = new Set();
-setInterval(() => {
+// Rings when a dose is due, then again every 10 minutes (up to 3 more times) while it is not marked.
+const rang = {};
+function reminderTick() {
   if (!S.profile || !S.meds.length) return;
-  for (const d of dosesFor(today())) if (statusOf(d) === 'dueNow' && !chimed.has(today() + d.key)) { chimed.add(today() + d.key); chime(); if (route() === 'today') render(); }
-}, 20000);
+  const now = Date.now(), again = [];
+  for (const d of dosesFor(today())) {
+    const st = statusOf(d); if (st !== 'dueNow' && st !== 'missed') continue;
+    const [h, mi] = d.time.split(':').map(Number), due = new Date(); due.setHours(h, mi, 0, 0);
+    if (now < due.getTime() || now - due.getTime() > 45 * 6e4) continue;
+    const k = S.active + today() + d.key, r = rang[k] || { n: 0, at: 0 };
+    if (r.n === 0 || (r.n < 4 && now - r.at >= 10 * 6e4)) {
+      if (!again.length || r.n > 0) again.push([d, r.n]); rang[k] = { n: r.n + 1, at: now };
+    }
+  }
+  if (!again.length) return;
+  chime(); const rep = again.filter(([, n]) => n > 0).map(([d]) => d);
+  if (rep.length) toast('🔔 ' + t('remindAgain', { med: rep.map(d => d.med.name).join(', '), time: fmtTime(rep[0].time) }));
+  if (route() === 'today' && document.getElementById('sheet').hidden) render();
+}
+setInterval(reminderTick, 20000);
 setInterval(() => { if (['today', 'family', 'home'].includes(route()) && document.getElementById('sheet').hidden) render(); }, 60000);
 
 render();
