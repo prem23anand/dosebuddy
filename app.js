@@ -275,7 +275,7 @@ function check() {
 function nextDose(list) { return list.find(d => statusOf(d) === 'dueNow') || list.find(d => statusOf(d) === 'missed') || list.find(d => statusOf(d) === 'later'); }
 function todayView() {
   if (!S.profile) return welcome();
-  if (!S.meds.length) return `<h1>${esc(t('noMeds'))}</h1><div class="stack"><button class="btn primary" data-go="add">${esc(t('addMore'))}</button></div>`;
+  if (!S.meds.length) return `<h1>${esc(t('noMeds'))}</h1><div class="stack"><button class="btn primary" data-go="add">${esc(t('addMore'))}</button><button class="btn ghost" data-act="sample">${I.spark}${esc(t('sampleBtn'))}</button></div>`;
   const list = dosesFor(today()), nd = nextDose(list), p = S.profile;
   const visit = visitBanner();
   let card;
