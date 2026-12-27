@@ -59,7 +59,8 @@ export default async function handler(req, res) {
     const parts = [{ text: RULES }];
     if (image) parts.push({ inline_data: { mime_type: mime || 'image/jpeg', data: image } });
     if (text) parts.push({ text: 'Prescription text:\n' + text });
-    const out = await gemini(parts, schema, { timeoutMs: 25000, budgetMs: 55000 });
+    // A stalled model should hand over quickly: typed text is fast, photos need a little longer.
+    const out = await gemini(parts, schema, { timeoutMs: parts.some(x => x.inline_data || x.inlineData) ? 22000 : 14000, budgetMs: 55000 });
     const meds = (out.medicines || []).map(m => ({
       ...m,
       name: m.strength && m.name ? m.name.replace(new RegExp('\\s*' + m.strength.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*', 'i'), ' ').replace(/\s+/g, ' ').trim() : m.name,
