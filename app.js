@@ -205,7 +205,7 @@ function render() {
 function topBar(r) {
   return `<button class="brand" data-go="${S.profile ? 'today' : 'welcome'}" aria-label="DoseBuddy home">${I.logo(true)}<span>Dose<b>Buddy</b></span></button><span class="sp"></span>
   ${S.profile ? `<button class="iconbtn" data-go="settings" aria-label="${esc(t('settings'))}">${I.gear.replace('<svg', '<svg width="24" height="24"')}</button>` : ''}
-  <button class="helpbtn" data-go="help">${I.help}${esc(t('help'))}</button>`;
+  <button class="helpbtn" data-go="help" aria-label="${esc(t('help'))}">${I.help}<span>${esc(t('help'))}</span></button>`;
 }
 
 /* ---------- screens ---------- */
