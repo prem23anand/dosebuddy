@@ -5,10 +5,10 @@ Object.assign(BASE, {
   sentence: '{verb} {qty}', spoons: '{n} spoons', u_tablet: 'tablet', u_tablets: 'tablets', u_half: 'half a tablet', u_capsule: 'capsule', u_capsules: 'capsules',
   u_ml: 'ml', u_sachet: 'sachet', u_drop: 'drop', u_drops: 'drops', u_puff: 'puff', u_puffs: 'puffs', u_unit: 'unit', u_units: 'units', u_patch: 'patch', u_layer: 'thin layer',
   modeLabel: 'Who gives the medicine', changeLang: 'Change language', parentName: 'Parent’s name', addContact: '+ Add a contact', sampleNum: 'Sample — add a real number', noMeds: 'No medicines yet.',
-  saved: 'Saved', checkFirst: 'Please check the cards marked “Please check” before saving.', aiOffline: 'AI is not reachable right now, so the ready-made sample is shown.'
+  samplePhoto: 'Try the sample prescription photo', saved: 'Saved', checkFirst: 'Please check the cards marked “Please check” before saving.', aiOffline: 'AI is not reachable right now, so the ready-made sample is shown.'
 });
-Object.assign(LANGS.ta.strings, { sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு', modeLabel: 'மருந்தை யார் கொடுப்பார்', changeLang: 'மொழியை மாற்று', parentName: 'பெற்றோரின் பெயர்', addContact: '+ தொடர்பைச் சேர்', sampleNum: 'மாதிரி — உண்மையான எண்ணைச் சேர்க்கவும்', noMeds: 'இன்னும் மருந்துகள் இல்லை.', saved: 'சேமிக்கப்பட்டது', checkFirst: '“சரிபார்க்கவும்” என்று குறிக்கப்பட்டவற்றைச் சரிபார்க்கவும்.', aiOffline: 'AI இப்போது கிடைக்கவில்லை, எனவே தயாரான மாதிரி காட்டப்படுகிறது.' });
-Object.assign(LANGS.hi.strings, { sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत', modeLabel: 'दवा कौन देगा', changeLang: 'भाषा बदलें', parentName: 'माता/पिता का नाम', addContact: '+ संपर्क जोड़ें', sampleNum: 'नमूना — असली नंबर जोड़ें', noMeds: 'अभी कोई दवा नहीं।', saved: 'सेव हो गया', checkFirst: '“जाँच करें” वाले कार्ड पहले जाँच लें।', aiOffline: 'AI अभी उपलब्ध नहीं, इसलिए तैयार नमूना दिखाया गया है।' });
+Object.assign(LANGS.ta.strings, { sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு', modeLabel: 'மருந்தை யார் கொடுப்பார்', changeLang: 'மொழியை மாற்று', parentName: 'பெற்றோரின் பெயர்', addContact: '+ தொடர்பைச் சேர்', sampleNum: 'மாதிரி — உண்மையான எண்ணைச் சேர்க்கவும்', noMeds: 'இன்னும் மருந்துகள் இல்லை.', samplePhoto: 'மாதிரி மருந்துச்சீட்டுப் படத்தை முயற்சிக்கவும்', saved: 'சேமிக்கப்பட்டது', checkFirst: '“சரிபார்க்கவும்” என்று குறிக்கப்பட்டவற்றைச் சரிபார்க்கவும்.', aiOffline: 'AI இப்போது கிடைக்கவில்லை, எனவே தயாரான மாதிரி காட்டப்படுகிறது.' });
+Object.assign(LANGS.hi.strings, { sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत', modeLabel: 'दवा कौन देगा', changeLang: 'भाषा बदलें', parentName: 'माता/पिता का नाम', addContact: '+ संपर्क जोड़ें', sampleNum: 'नमूना — असली नंबर जोड़ें', noMeds: 'अभी कोई दवा नहीं।', samplePhoto: 'नमूना पर्चे की फ़ोटो आज़माएँ', saved: 'सेव हो गया', checkFirst: '“जाँच करें” वाले कार्ड पहले जाँच लें।', aiOffline: 'AI अभी उपलब्ध नहीं, इसलिए तैयार नमूना दिखाया गया है।' });
 
 /* ---------- state ---------- */
 const KEY = 'dosebuddy.v1';
@@ -237,14 +237,16 @@ function add() {
     <label class="method"><span class="ic" style="background:#EEF4F3">${I.image}</span>${esc(t('galleryBtn'))}<input type="file" accept="image/*" class="sr" data-file></label>
     <button class="method" data-act="paste"><span class="ic" style="background:#EEF4F3">${I.text}</span>${esc(t('pasteBtn'))}</button>
     <button class="method" data-act="manual"><span class="ic" style="background:#EEF4F3">${I.plus}</span>${esc(t('manualBtn'))}</button>
-    <button class="method" data-act="usesample"><span class="ic" style="background:#FFF1E8">${I.spark}</span>${esc(t('useSample'))}</button></div>`;
+    <button class="method" data-act="usesample"><span class="ic" style="background:#FFF1E8">${I.spark}</span>${esc(t('useSample'))}</button>
+    <button class="method" data-act="samplephoto"><span class="ic" style="background:#FFF1E8">${I.camera}</span>${esc(t('samplePhoto'))}</button></div>`;
 }
 const emptyMed = () => ({ name: '', strength: '', type: 'tablet', amount: 1, unit: 'tablet', area: '', slots: ['morning'], times: [], food: 'after', days: 0, asNeeded: false, maxPerDay: 0, notes: '', confidence: 'high' });
+const cleanName = m => (m.strength && m.name && m.name.toLowerCase().includes(m.strength.toLowerCase())) ? m.name.replace(new RegExp('\\s*' + m.strength.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*', 'i'), ' ').trim() : m.name;
 function medSummary(m) {
   const when = m.asNeeded ? t('asNeededTitle') + (m.maxPerDay ? ` · max ${m.maxPerDay}` : '') : ((m.times?.length ? m.times.map(fmtTime) : (m.slots || []).map(s => t(s))).join(' · '));
   return `<div class="med">${miBox(m.type)}<div style="flex:1;min-width:0"><h3>${esc(m.name || '—')} ${m.strength ? `<span class="muted" style="font-weight:600">${esc(m.strength)}</span>` : ''}</h3>
     <div class="sub">${esc(t('t_' + m.type))} · ${esc(doseSentence(m))}${foodLabel(m.food) ? ' · ' + esc(foodLabel(m.food)) : ''}</div>
-    <div class="slotrow"><span class="slot">${esc(when || '—')}</span><span class="slot" style="background:#EEF4F3;color:#13616A">${m.days ? esc(m.days + (S.lang === 'en' ? ' days' : '')) : esc(t('everyDay'))}</span></div>
+    <div class="slotrow"><span class="slot">${esc(when || '—')}</span>${m.asNeeded && !m.days ? '' : `<span class="slot" style="background:#EEF4F3;color:#13616A">${m.days ? esc(m.days + (S.lang === 'en' ? ' days' : '')) : esc(t('everyDay'))}</span>`}</div>
     ${m.notes ? `<div class="sub" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}${m.confidence === 'low' ? `<span class="tagline">⚠ ${esc(t('pleaseCheck'))}</span>` : ''}</div></div>`;
 }
 function medForm(m, i) {
@@ -372,12 +374,12 @@ async function readPrescription(payload) {
     startDraft(out, '');
   } catch (e) {
     ui.busy = false;
-    if (payload.text === SAMPLE_TEXT) return startDraft(SAMPLE_PARSED, t('aiOffline'));
+    if (payload.text === SAMPLE_TEXT || payload.sample) return startDraft(SAMPLE_PARSED, t('aiOffline'));
     ui.err = t('readFail', { why: e.message }); render();
   }
 }
 function startDraft(out, notice) {
-  draft = { meds: out.medicines.map(m => ({ ...emptyMed(), ...m })), doctor: out.doctorName || '' };
+  draft = { meds: out.medicines.map(m => ({ ...emptyMed(), ...m, name: cleanName(m) })), doctor: out.doctorName || '' };
   if (out.doctorName && !S.care.doctor) S.care.doctor = out.doctorName;
   ui = { notice }; save(); go('check');
 }
@@ -390,6 +392,13 @@ async function onFile(input) {
   c.getContext('2d').drawImage(el, 0, 0, c.width, c.height);
   const url = c.toDataURL('image/jpeg', 0.85); ui.img = url;
   readPrescription({ image: url.split(',')[1], mime: 'image/jpeg' });
+}
+async function sampleTextOrPhoto() {
+  try {
+    const blob = await (await fetch('assets/sample-prescription.jpg')).blob();
+    const url = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(blob); });
+    ui.img = url; readPrescription({ image: url.split(',')[1], mime: 'image/jpeg', sample: true });
+  } catch { readPrescription({ text: SAMPLE_TEXT }); }
 }
 function loadSample() {
   S = blank(); S.lang = load().lang || 'en';
@@ -460,6 +469,7 @@ document.addEventListener('click', e => {
     case 'pasteback': ui.paste = false; return render();
     case 'readtext': { const v = document.getElementById('ptext').value.trim(); ui.text = v; if (!v) return; return readPrescription({ text: v }); }
     case 'usesample': ui.text = SAMPLE_TEXT; return readPrescription({ text: SAMPLE_TEXT });
+    case 'samplephoto': return sampleTextOrPhoto();
     case 'manual': draft = { meds: [emptyMed()] }; ui = { edit: 0 }; return go('check');
     case 'editmed': ui.edit = +b.dataset.i; return render();
     case 'donemed': readForm(+b.dataset.i); draft.meds[+b.dataset.i]._ok = true; draft.meds[+b.dataset.i].confidence = 'high'; ui.edit = null; return render();
