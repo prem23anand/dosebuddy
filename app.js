@@ -1,30 +1,77 @@
 import { BASE, LANGS, SAMPLE_TEXT, SAMPLE_PARSED } from './i18n.js';
+import { icon, logo } from './icons.js';
 
-/* ---------- extra built-in strings (units and sentence order) ---------- */
-Object.assign(BASE, {
-  sentence: '{verb} {qty}', spoons: '{n} spoons', u_tablet: 'tablet', u_tablets: 'tablets', u_half: 'half a tablet', u_capsule: 'capsule', u_capsules: 'capsules',
-  u_ml: 'ml', u_sachet: 'sachet', u_drop: 'drop', u_drops: 'drops', u_puff: 'puff', u_puffs: 'puffs', u_unit: 'unit', u_units: 'units', u_patch: 'patch', u_layer: 'thin layer',
-  modeLabel: 'Who gives the medicine', changeLang: 'Change language', parentName: 'Parent’s name', addContact: '+ Add a contact', sampleNum: 'Sample — add a real number', noMeds: 'No medicines yet.',
-  samplePhoto: 'Try the sample prescription photo', readingWait: 'This takes about 10 seconds.', saved: 'Saved', checkFirst: 'Please check the cards marked “Please check” before saving.', aiOffline: 'AI is not reachable right now, so the ready-made sample is shown.'
-});
-Object.assign(LANGS.ta.strings, { sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு', modeLabel: 'மருந்தை யார் கொடுப்பார்', changeLang: 'மொழியை மாற்று', parentName: 'பெற்றோரின் பெயர்', addContact: '+ தொடர்பைச் சேர்', sampleNum: 'மாதிரி — உண்மையான எண்ணைச் சேர்க்கவும்', noMeds: 'இன்னும் மருந்துகள் இல்லை.', samplePhoto: 'மாதிரி மருந்துச்சீட்டுப் படத்தை முயற்சிக்கவும்', readingWait: 'இதற்கு சுமார் 10 விநாடிகள் ஆகும்.', saved: 'சேமிக்கப்பட்டது', checkFirst: '“சரிபார்க்கவும்” என்று குறிக்கப்பட்டவற்றைச் சரிபார்க்கவும்.', aiOffline: 'AI இப்போது கிடைக்கவில்லை, எனவே தயாரான மாதிரி காட்டப்படுகிறது.' });
-Object.assign(LANGS.hi.strings, { sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत', modeLabel: 'दवा कौन देगा', changeLang: 'भाषा बदलें', parentName: 'माता/पिता का नाम', addContact: '+ संपर्क जोड़ें', sampleNum: 'नमूना — असली नंबर जोड़ें', noMeds: 'अभी कोई दवा नहीं।', samplePhoto: 'नमूना पर्चे की फ़ोटो आज़माएँ', readingWait: 'इसमें लगभग 10 सेकंड लगते हैं।', saved: 'सेव हो गया', checkFirst: '“जाँच करें” वाले कार्ड पहले जाँच लें।', aiOffline: 'AI अभी उपलब्ध नहीं, इसलिए तैयार नमूना दिखाया गया है।' });
+/* ---------- extra strings (English, Tamil, Hindi) ---------- */
+const EXTRA = {
+  en: {
+    sentence: '{verb} {qty}', spoons: '{n} spoons', u_tablet: 'tablet', u_tablets: 'tablets', u_half: 'half a tablet', u_capsule: 'capsule', u_capsules: 'capsules',
+    u_ml: 'ml', u_sachet: 'sachet', u_drop: 'drop', u_drops: 'drops', u_puff: 'puff', u_puffs: 'puffs', u_unit: 'unit', u_units: 'units', u_patch: 'patch', u_layer: 'thin layer',
+    modeLabel: 'Who gives the medicine', parentName: 'Parent’s name', addContact: '+ Add a contact', sampleNum: 'Sample — add a real number', noMeds: 'No medicines yet.',
+    saved: 'Saved', checkFirst: 'Please check the cards marked “Please check” before saving.', aiOffline: 'AI is not reachable right now, so the ready-made sample is shown.',
+    samplePhoto: 'Try the sample prescription', readingWait: 'This takes about 10 seconds.',
+    home: 'Home', goodMorning: 'Good morning', goodAfternoon: 'Good afternoon', goodEvening: 'Good evening',
+    continueMeds: '{name}’s medicines', continueSub: 'Next: {time} · {med}', allDoneShort: 'All done for today', progressDone: '{done} of {total} done today',
+    tileAdd: 'Add medicines', tileAddSub: 'Photo, typing or by hand', tileSetup: 'Set up for my parent', tileSetupSub: 'Name, language and who gives the medicine',
+    tileNew: 'Set up a new parent', tileSample: 'Try a sample', tileSampleSub: 'See it work with a made-up prescription', tileHow: 'How it works', tileHowSub: 'Three simple steps',
+    intro1T: 'Add the prescription', intro1: 'Take a photo or type it. AI turns it into a simple daily plan.',
+    intro2T: 'Check it', intro2: 'You check every medicine before it is saved.',
+    intro3T: 'Tap when it’s taken', intro3: 'One big button for each dose. The family sees what was taken or missed.',
+    getStarted: 'Get started', skipIntro: 'Skip',
+    stepAdd: 'Add', stepCheck: 'Check', stepDone: 'Done',
+    samplePreviewT: 'Sample prescription', samplePreview: 'A made-up prescription for a 72-year-old patient. Tap “Read with AI” to watch DoseBuddy turn it into a daily plan.',
+    readTyped: 'Or read the typed version', orChoose: 'Or choose another way',
+    doneTitle: 'All set!', doneLead: '{name}’s medicine plan is ready.', doneToday: 'Go to Today', doneTodaySub: 'See the next dose',
+    doneCare: 'Add doctor and emergency contacts', doneCareSub: 'So the Help button can call family', doneCalSub: 'The phone’s own alarm rings, even when DoseBuddy is closed',
+    nextIn: 'Next dose in {t}', minutes: '{n} min', hoursMin: '{h} h {m} min', wellDone: 'Well done!', recorded: 'Saved for the family',
+    tomorrowFirst: 'Tomorrow’s first dose: {time} · {med}', careNudge: 'Add a family phone number so the Help button can call them.', addNow: 'Add now',
+    advanced: 'Advanced', typeDelete: 'To delete everything, type DELETE in capital letters.', deleteBtn: 'Delete everything', medsN: '{n} medicines',
+    replaceSample: 'This will replace the medicines saved on this phone with a sample. Continue?', replaceSetup: 'Setting up a new parent replaces the medicines saved on this phone. Continue?', yes: 'Yes, continue', parentLabel: 'Parent'
+  },
+  ta: {
+    sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு',
+    modeLabel: 'மருந்தை யார் கொடுப்பார்', parentName: 'பெற்றோரின் பெயர்', addContact: '+ தொடர்பைச் சேர்', sampleNum: 'மாதிரி — உண்மையான எண்ணைச் சேர்க்கவும்', noMeds: 'இன்னும் மருந்துகள் இல்லை.', saved: 'சேமிக்கப்பட்டது', checkFirst: '“சரிபார்க்கவும்” என்று குறிக்கப்பட்டவற்றைச் சரிபார்க்கவும்.', aiOffline: 'AI இப்போது கிடைக்கவில்லை, எனவே தயாரான மாதிரி காட்டப்படுகிறது.',
+    samplePhoto: 'மாதிரி மருந்துச்சீட்டை முயற்சிக்கவும்', readingWait: 'இதற்கு சுமார் 10 விநாடிகள் ஆகும்.',
+    home: 'முகப்பு', goodMorning: 'காலை வணக்கம்', goodAfternoon: 'மதிய வணக்கம்', goodEvening: 'மாலை வணக்கம்',
+    continueMeds: '{name} அவர்களின் மருந்துகள்', continueSub: 'அடுத்து: {time} · {med}', allDoneShort: 'இன்று எல்லாம் முடிந்தது', progressDone: 'இன்று {total}-இல் {done} முடிந்தது',
+    tileAdd: 'மருந்துகளைச் சேர்க்கவும்', tileAddSub: 'படம், எழுத்து அல்லது கையால்', tileSetup: 'என் பெற்றோருக்கு அமைக்கவும்', tileSetupSub: 'பெயர், மொழி, யார் கொடுப்பார்', tileNew: 'புதிய பெற்றோரை அமைக்கவும்', tileSample: 'மாதிரியை முயற்சிக்கவும்', tileSampleSub: 'கற்பனை மருந்துச்சீட்டுடன் பாருங்கள்', tileHow: 'எப்படி வேலை செய்கிறது', tileHowSub: 'மூன்று எளிய படிகள்',
+    intro1T: 'மருந்துச்சீட்டைச் சேர்க்கவும்', intro1: 'படம் எடுக்கவும் அல்லது எழுதவும். AI அதை எளிய தினசரி திட்டமாக மாற்றும்.', intro2T: 'சரிபார்க்கவும்', intro2: 'சேமிக்கும் முன் ஒவ்வொரு மருந்தையும் நீங்கள் சரிபார்க்கலாம்.', intro3T: 'எடுத்ததும் தட்டவும்', intro3: 'ஒவ்வொரு மருந்துக்கும் ஒரு பெரிய பொத்தான். குடும்பத்தினர் எடுத்ததையும் தவறியதையும் பார்க்கலாம்.',
+    getStarted: 'தொடங்கவும்', skipIntro: 'தவிர்', stepAdd: 'சேர்', stepCheck: 'சரிபார்', stepDone: 'முடிந்தது',
+    samplePreviewT: 'மாதிரி மருந்துச்சீட்டு', samplePreview: '72 வயது நோயாளிக்கான கற்பனை மருந்துச்சீட்டு. “AI மூலம் படிக்கவும்” என்பதைத் தட்டிப் பாருங்கள்.', readTyped: 'அல்லது எழுத்து வடிவத்தைப் படிக்கவும்', orChoose: 'அல்லது வேறு வழியைத் தேர்ந்தெடுக்கவும்',
+    doneTitle: 'எல்லாம் தயார்!', doneLead: '{name} அவர்களின் மருந்துத் திட்டம் தயார்.', doneToday: 'இன்றைய பக்கத்திற்குச் செல்லவும்', doneTodaySub: 'அடுத்த மருந்தைப் பாருங்கள்', doneCare: 'மருத்துவர் மற்றும் அவசரத் தொடர்புகளைச் சேர்க்கவும்', doneCareSub: 'உதவி பொத்தான் குடும்பத்தை அழைக்க', doneCalSub: 'DoseBuddy மூடியிருந்தாலும் போனின் அலாரம் ஒலிக்கும்',
+    nextIn: 'அடுத்த மருந்து {t}-இல்', minutes: '{n} நிமிடம்', hoursMin: '{h} மணி {m} நிமிடம்', wellDone: 'நன்று!', recorded: 'குடும்பத்திற்காகச் சேமிக்கப்பட்டது', tomorrowFirst: 'நாளை முதல் மருந்து: {time} · {med}', careNudge: 'உதவி பொத்தான் அழைக்க, குடும்பத் தொலைபேசி எண்ணைச் சேர்க்கவும்.', addNow: 'இப்போது சேர்',
+    advanced: 'மேம்பட்டவை', typeDelete: 'எல்லாவற்றையும் அழிக்க, DELETE என்று ஆங்கிலப் பெரிய எழுத்துகளில் எழுதவும்.', deleteBtn: 'எல்லாவற்றையும் அழி', medsN: '{n} மருந்துகள்', replaceSample: 'இந்த போனில் உள்ள மருந்துகள் மாதிரியால் மாற்றப்படும். தொடரவா?', replaceSetup: 'புதிய பெற்றோரை அமைத்தால், இந்த போனில் உள்ள மருந்துகள் மாற்றப்படும். தொடரவா?', yes: 'ஆம், தொடர்', parentLabel: 'பெற்றோர்'
+  },
+  hi: {
+    sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत',
+    modeLabel: 'दवा कौन देगा', parentName: 'माता/पिता का नाम', addContact: '+ संपर्क जोड़ें', sampleNum: 'नमूना — असली नंबर जोड़ें', noMeds: 'अभी कोई दवा नहीं।', saved: 'सेव हो गया', checkFirst: '“जाँच करें” वाले कार्ड पहले जाँच लें।', aiOffline: 'AI अभी उपलब्ध नहीं, इसलिए तैयार नमूना दिखाया गया है।',
+    samplePhoto: 'नमूना पर्चा आज़माएँ', readingWait: 'इसमें लगभग 10 सेकंड लगते हैं।',
+    home: 'होम', goodMorning: 'सुप्रभात', goodAfternoon: 'नमस्ते', goodEvening: 'शुभ संध्या',
+    continueMeds: '{name} की दवाएँ', continueSub: 'अगली: {time} · {med}', allDoneShort: 'आज का सब हो गया', progressDone: 'आज {total} में से {done} हो गईं',
+    tileAdd: 'दवाएँ जोड़ें', tileAddSub: 'फ़ोटो, टाइप या हाथ से', tileSetup: 'अपने माता-पिता के लिए सेट करें', tileSetupSub: 'नाम, भाषा और दवा कौन देगा', tileNew: 'नए माता/पिता सेट करें', tileSample: 'नमूना आज़माएँ', tileSampleSub: 'काल्पनिक पर्चे से देखें', tileHow: 'यह कैसे काम करता है', tileHowSub: 'तीन आसान चरण',
+    intro1T: 'पर्चा जोड़ें', intro1: 'फ़ोटो लें या लिखें। AI इसे आसान रोज़ाना योजना बना देता है।', intro2T: 'जाँच लें', intro2: 'सेव करने से पहले आप हर दवा जाँच लेते हैं।', intro3T: 'लेने पर टैप करें', intro3: 'हर खुराक के लिए एक बड़ा बटन। परिवार देख सकता है क्या लिया या छूटा।',
+    getStarted: 'शुरू करें', skipIntro: 'छोड़ें', stepAdd: 'जोड़ें', stepCheck: 'जाँचें', stepDone: 'हो गया',
+    samplePreviewT: 'नमूना पर्चा', samplePreview: '72 साल के मरीज़ का काल्पनिक पर्चा। “AI से पढ़ें” दबाकर देखें।', readTyped: 'या टाइप किया हुआ पढ़ें', orChoose: 'या कोई और तरीका चुनें',
+    doneTitle: 'सब तैयार!', doneLead: '{name} की दवा योजना तैयार है।', doneToday: 'आज पर जाएँ', doneTodaySub: 'अगली खुराक देखें', doneCare: 'डॉक्टर और आपातकालीन संपर्क जोड़ें', doneCareSub: 'ताकि मदद बटन परिवार को कॉल कर सके', doneCalSub: 'DoseBuddy बंद होने पर भी फ़ोन का अलार्म बजेगा',
+    nextIn: 'अगली खुराक {t} में', minutes: '{n} मिनट', hoursMin: '{h} घंटे {m} मिनट', wellDone: 'बहुत बढ़िया!', recorded: 'परिवार के लिए सेव हो गया', tomorrowFirst: 'कल की पहली खुराक: {time} · {med}', careNudge: 'परिवार का फ़ोन नंबर जोड़ें ताकि मदद बटन उन्हें कॉल कर सके।', addNow: 'अभी जोड़ें',
+    advanced: 'उन्नत', typeDelete: 'सब मिटाने के लिए अंग्रेज़ी बड़े अक्षरों में DELETE लिखें।', deleteBtn: 'सब मिटाएँ', medsN: '{n} दवाएँ', replaceSample: 'इस फ़ोन पर सेव दवाओं की जगह नमूना आ जाएगा। जारी रखें?', replaceSetup: 'नए माता/पिता सेट करने पर इस फ़ोन की दवाएँ बदल जाएँगी। जारी रखें?', yes: 'हाँ, जारी रखें', parentLabel: 'माता/पिता'
+  }
+};
+Object.assign(BASE, EXTRA.en); Object.assign(LANGS.ta.strings, EXTRA.ta); Object.assign(LANGS.hi.strings, EXTRA.hi);
 
 /* ---------- state ---------- */
 const KEY = 'dosebuddy.v1';
-const blank = () => ({ v: 1, lang: 'en', profile: null, sample: false, meds: [], log: {}, prn: {}, care: { doctor: '', hospital: '', phone: '', lastVisit: '', nextVisit: '', contacts: [], allergies: '', conditions: '', blood: '' }, langs: {}, tr: {} });
+const blank = () => ({ v: 1, lang: 'en', seenIntro: false, profile: null, sample: false, meds: [], log: {}, prn: {}, care: { doctor: '', hospital: '', phone: '', lastVisit: '', nextVisit: '', contacts: [], allergies: '', conditions: '', blood: '' }, langs: {}, tr: {} });
 let S = load();
 function load() { try { return Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch { return blank(); } }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { toast('Could not save on this phone.'); } }
-
-let draft = null;      // medicines being checked before saving
-let ui = {};           // transient screen state
+let draft = null, ui = {};
 
 /* ---------- i18n ---------- */
 const lang = () => LANGS[S.lang] || S.langs[S.lang] || LANGS.en;
 const t = (k, vars) => { let s = lang().strings[k] ?? BASE[k] ?? k; if (vars) for (const [a, b] of Object.entries(vars)) s = s.replaceAll('{' + a + '}', b); return s; };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const tx = s => { if (!s) return ''; if (S.lang === 'en') return s; return S.tr[S.lang]?.[s] || s; };   // AI-translated free text
+const tx = s => { if (!s) return ''; if (S.lang === 'en') return s; return S.tr[S.lang]?.[s] || s; };
+const loc = () => lang().speech || 'en-IN';
 
 /* ---------- dates ---------- */
 const pad = n => String(n).padStart(2, '0');
@@ -33,75 +80,36 @@ const today = () => ymd(new Date());
 const addDays = (s, n) => { const d = new Date(s + 'T00:00'); d.setDate(d.getDate() + n); return ymd(d); };
 const daysBetween = (a, b) => Math.round((new Date(b + 'T00:00') - new Date(a + 'T00:00')) / 864e5);
 const SLOT_TIME = { morning: '08:00', afternoon: '13:30', evening: '18:00', night: '21:00' };
+const SLOTS = ['morning', 'afternoon', 'evening', 'night'];
 const slotOf = hm => { const h = +hm.split(':')[0]; return h < 12 ? 'morning' : h < 16 ? 'afternoon' : h < 20 ? 'evening' : 'night'; };
 const fmtTime = hm => { let [h, m] = hm.split(':').map(Number); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return `${h}:${pad(m)} ${ap}`; };
-const fmtDate = s => s ? new Date(s + 'T00:00').toLocaleDateString(lang().speech || 'en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+const fmtDate = s => s ? new Date(s + 'T00:00').toLocaleDateString(loc(), { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+const greeting = () => { const h = new Date().getHours(); return t(h < 12 ? 'goodMorning' : h < 17 ? 'goodAfternoon' : 'goodEvening'); };
+const tod = (slot, withLabel = true) => `<span class="tod tod-${slot}">${icon(slot, 22)}${withLabel ? esc(t(slot)) : ''}</span>`;
 
-/* ---------- icons ---------- */
-const I = {
-  logo: (inv) => `<svg viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-35 50 50)"><rect x="18" y="33" width="64" height="34" rx="17" fill="${inv ? '#fff' : '#0c3a40'}"/><path d="M50 33H65a17 17 0 0 1 0 34H50Z" fill="#e8794a"/><circle cx="35" cy="47" r="2.6" fill="${inv ? '#0c3a40' : '#fff'}"/><circle cx="43" cy="47" r="2.6" fill="${inv ? '#0c3a40' : '#fff'}"/><path d="M33.5 54q5.5 5 11 0" stroke="${inv ? '#0c3a40' : '#fff'}" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></svg>`,
-  help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>',
-  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>',
-  camera: '<svg viewBox="0 0 24 24" fill="none" stroke="#B9531F" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',
-  image: '<svg viewBox="0 0 24 24" fill="none" stroke="#13616A" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>',
-  text: '<svg viewBox="0 0 24 24" fill="none" stroke="#13616A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 6h14M5 11h14M5 16h9"/></svg>',
-  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="#13616A" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
-  spark: '<svg viewBox="0 0 24 24" fill="#E8794A" aria-hidden="true"><path d="M12 2l2.2 6.3L20 10l-5.8 1.7L12 18l-2.2-6.3L4 10l5.8-1.7z"/></svg>',
-  speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
-  skip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>',
-  phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>',
-  bell: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg>',
-  cal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
-  food: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M9 9c0-2 2-2 2-4M14 9c0-2 2-2 2-4"/></svg>',
-  user: '<svg viewBox="0 0 24 24" fill="#13616A" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0z"/></svg>',
-  hands: '<svg viewBox="0 0 24 24" fill="none" stroke="#B9531F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V6a1.5 1.5 0 0 1 3 0v4M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V12M16 9a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-.5A6.5 6.5 0 0 1 5 16l-2-3a1.5 1.5 0 0 1 2.4-1.8L7 13"/></svg>',
-  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
-  family: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M14 20a4 4 0 0 1 7.5-1.8"/></svg>',
-  pills: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-35 12 12.5)"/><path d="M10.5 8.5l4 5.8"/></svg>',
-  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M8.5 11h2l1-2 1.5 4 1-2h1.5"/></svg>',
-  gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>'
-};
-const TYPE_STYLE = {
-  tablet: ['#FFF1E8', '#E8794A'], capsule: ['#FFF1E8', '#E8794A'], syrup: ['#E8F1FB', '#2F6DB5'], powder: ['#F3EEFB', '#7A4FB5'], cream: ['#E3F5EE', '#1FA37A'],
-  drops: ['#E6F4FA', '#1D8DB8'], inhaler: ['#EEF4F3', '#13616A'], injection: ['#FDECEA', '#C7332C'], patch: ['#FFF7DB', '#B88A00'], other: ['#EEF1F1', '#4F6E70']
-};
-function typeIcon(type) {
-  const c = (TYPE_STYLE[type] || TYPE_STYLE.other)[1];
-  const p = {
-    tablet: `<circle cx="12" cy="12" r="7.5" fill="${c}"/><path d="M7 12h10" stroke="#fff" stroke-width="2"/>`,
-    capsule: `<rect x="3" y="8.5" width="18" height="7" rx="3.5" fill="${c}" transform="rotate(-35 12 12)"/><path d="M12 6.6l0 0" stroke="#fff"/><rect x="12" y="8.5" width="9" height="7" rx="3.5" fill="#fff" opacity=".45" transform="rotate(-35 12 12)"/>`,
-    syrup: `<path d="M9 3h6v3l2 3v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V9l2-3z" fill="${c}"/><rect x="8.5" y="12" width="7" height="5" rx="1" fill="#fff" opacity=".85"/>`,
-    powder: `<path d="M5 5h14l-2 15H7z" fill="${c}"/><path d="M8 9h8" stroke="#fff" stroke-width="2"/>`,
-    cream: `<path d="M8 3h8l1 3v13a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V6z" fill="${c}"/><rect x="9" y="1.5" width="6" height="3" rx="1" fill="${c}"/><path d="M9.5 11h5" stroke="#fff" stroke-width="2"/>`,
-    drops: `<path d="M12 3c3 4.5 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 3-6.5 6-11z" fill="${c}"/>`,
-    inhaler: `<path d="M9 3h5v9h4v6a3 3 0 0 1-3 3H9z" fill="${c}"/><rect x="10" y="5" width="3" height="5" fill="#fff" opacity=".6"/>`,
-    injection: `<path d="M17 3l4 4M19 5l-9.5 9.5-3-3L16 2M7 14l-4 4 1.5 1.5L8.5 15.5" stroke="${c}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`,
-    patch: `<rect x="4" y="7" width="16" height="10" rx="3" fill="${c}"/><rect x="9" y="9.5" width="6" height="5" rx="1" fill="#fff" opacity=".7"/>`,
-    other: `<circle cx="12" cy="12" r="8" fill="${c}"/><path d="M12 8v8M8 12h8" stroke="#fff" stroke-width="2.4"/>`
-  }[type] || '';
-  return `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
-}
-const miBox = (type, cls = 'mi') => `<span class="${cls}" style="background:${(TYPE_STYLE[type] || TYPE_STYLE.other)[0]}">${typeIcon(type)}</span>`;
-
-/* ---------- medicine sentences ---------- */
+/* ---------- medicine helpers ---------- */
+const TYPES = ['tablet', 'capsule', 'syrup', 'powder', 'cream', 'drops', 'inhaler', 'injection', 'patch', 'other'];
+const miBox = type => `<span class="mi">${icon(TYPES.includes(type) ? type : 'other', 30)}</span>`;
 function unitWord(m) {
   const u = (m.unit || '').toLowerCase(), n = Number(m.amount) || 1;
-  if (m.type === 'cream' || /layer/.test(u)) return { qty: t('u_layer'), noNum: true };
-  if ((m.type === 'tablet' || /tab/.test(u)) && n === 0.5) return { qty: t('u_half'), noNum: true };
+  if (m.type === 'cream' || /layer/.test(u)) return { qty: t('u_layer') };
+  if ((m.type === 'tablet' || /tab/.test(u)) && n === 0.5) return { qty: t('u_half') };
   const map = [[/tab/, 'u_tablet', 'u_tablets'], [/cap/, 'u_capsule', 'u_capsules'], [/ml/, 'u_ml', 'u_ml'], [/sachet|packet/, 'u_sachet', 'u_sachet'], [/drop/, 'u_drop', 'u_drops'], [/puff/, 'u_puff', 'u_puffs'], [/unit|iu/, 'u_unit', 'u_units'], [/patch/, 'u_patch', 'u_patch']];
   for (const [re, one, many] of map) if (re.test(u)) return { qty: `${n} ${t(n === 1 ? one : many)}` };
   const fall = { tablet: ['u_tablet', 'u_tablets'], capsule: ['u_capsule', 'u_capsules'], syrup: ['u_ml', 'u_ml'], powder: ['u_sachet', 'u_sachet'], drops: ['u_drop', 'u_drops'], inhaler: ['u_puff', 'u_puffs'], injection: ['u_unit', 'u_units'], patch: ['u_patch', 'u_patch'] }[m.type];
-  return { qty: fall ? `${n} ${t(n === 1 ? fall[0] : fall[1])}` : `${n} ${esc(m.unit || '')}` };
+  return { qty: fall ? `${n} ${t(n === 1 ? fall[0] : fall[1])}` : `${n} ${m.unit || ''}` };
 }
 function doseSentence(m) {
   let { qty } = unitWord(m);
-  if ((m.type === 'syrup' || /ml/i.test(m.unit || '')) && Number(m.amount) % 5 === 0) qty += ` (${t('spoons', { n: Number(m.amount) / 5 })})`;
-  let s = t('sentence', { verb: t('v_' + (m.type || 'other')), qty });
+  if ((m.type === 'syrup' || /ml/i.test(m.unit || '')) && Number(m.amount) % 5 === 0 && Number(m.amount) > 0) qty += ` (${t('spoons', { n: Number(m.amount) / 5 })})`;
+  let s = t('sentence', { verb: t('v_' + (TYPES.includes(m.type) ? m.type : 'other')), qty });
   s = s.charAt(0).toUpperCase() + s.slice(1);
-  if (m.area) s += S.lang === 'en' ? ` ${m.type === 'drops' || m.type === 'patch' ? 'in' : 'on'} ${tx(m.area)}`.replace(' in on ', ' on ') : ` — ${tx(m.area)}`;
+  if (m.area) s += S.lang === 'en' ? ` ${m.type === 'drops' || m.type === 'patch' ? 'in' : 'on'} ${tx(m.area)}` : ` — ${tx(m.area)}`;
   return s;
 }
 const foodLabel = f => f && f !== 'any' ? t(f) : '';
+const foodChip = f => foodLabel(f) ? `<span class="food">${icon('plate', 24)}${esc(foodLabel(f))}</span>` : '';
+const cleanName = m => (m.strength && m.name && m.name.toLowerCase().includes(String(m.strength).toLowerCase())) ? m.name.replace(new RegExp('\\s*' + String(m.strength).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*', 'i'), ' ').trim() : m.name;
 
 /* ---------- schedule ---------- */
 function active(m, day) { if (!m.start) return true; if (day < m.start) return false; if (!m.days) return true; return daysBetween(m.start, day) < m.days; }
@@ -126,8 +134,16 @@ const isDone = s => s === 'taken' || s === 'given' || s === 'skipped';
 function statusChip(d, day) {
   const s = statusOf(d, day), e = S.log[day || today()]?.[d.key];
   const label = s === 'given' ? t('givenBy', { who: tx(e?.by || '') }) : t(s);
-  return `<span class="status st-${s}">${isDone(s) && s !== 'skipped' ? '✓ ' : ''}${esc(label)}</span>`;
+  return `<span class="status st-${s}">${s === 'taken' || s === 'given' ? icon('check', 18) : ''}${esc(label)}</span>`;
 }
+function nextDose(list) { return list.find(d => statusOf(d) === 'dueNow') || list.find(d => statusOf(d) === 'missed') || list.find(d => statusOf(d) === 'later'); }
+function progress() { const list = dosesFor(today()); const done = list.filter(d => ['taken', 'given', 'skipped'].includes(statusOf(d))).length; return { done, total: list.length, list }; }
+function untilText(hm) {
+  const [h, m] = hm.split(':').map(Number), due = new Date(); due.setHours(h, m, 0, 0);
+  const mins = Math.round((due - new Date()) / 6e4); if (mins <= 0) return '';
+  return mins < 60 ? t('minutes', { n: mins }) : t('hoursMin', { h: Math.floor(mins / 60), m: mins % 60 });
+}
+const ringSvg = (done, total, size = 74) => { const r = 30, c = 2 * Math.PI * r, f = total ? done / total : 0; return `<div class="ring" style="width:${size}px;height:${size}px"><svg viewBox="0 0 74 74"><circle cx="37" cy="37" r="${r}" fill="none" stroke="#D9E7E4" stroke-width="8"/><circle cx="37" cy="37" r="${r}" fill="none" stroke="#1A9B72" stroke-width="8" stroke-linecap="round" stroke-dasharray="${c * f} ${c}"/></svg><b>${done}/${total}</b></div>`; };
 
 /* ---------- AI calls ---------- */
 async function api(path, body) {
@@ -141,11 +157,11 @@ async function api(path, body) {
   return j;
 }
 async function translateFreeText() {
-  if (S.lang === 'en') return;
+  if (S.lang === 'en' || ui.translatingFree) return;
   const need = new Set();
   for (const m of S.meds) for (const s of [m.area, m.notes]) if (s && !S.tr[S.lang]?.[s]) need.add(s);
   for (const c of S.care.contacts || []) if (c.name && !S.tr[S.lang]?.[c.name]) need.add(c.name);
-  if (!need.size || ui.translatingFree) return;
+  if (!need.size) return;
   ui.translatingFree = true;
   try {
     const arr = [...need], strings = Object.fromEntries(arr.map((s, i) => ['k' + i, s]));
@@ -153,156 +169,187 @@ async function translateFreeText() {
     S.tr[S.lang] = S.tr[S.lang] || {};
     arr.forEach((s, i) => { if (out.strings?.['k' + i]) S.tr[S.lang][s] = out.strings['k' + i]; });
     save(); render();
-  } catch { /* keep English */ } finally { ui.translatingFree = false; }
+  } catch { } finally { ui.translatingFree = false; }
 }
 
 /* ---------- speech + sound ---------- */
 function speak(text) {
   if (!('speechSynthesis' in window)) return toast('Read aloud is not available on this phone.');
   speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang().speech || 'en-IN'; u.rate = 0.85;
-  const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(u.lang.slice(0, 2).toLowerCase()));
-  if (v) u.voice = v;
+  const u = new SpeechSynthesisUtterance(text); u.lang = loc(); u.rate = 0.85;
+  const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(u.lang.slice(0, 2).toLowerCase())); if (v) u.voice = v;
   speechSynthesis.speak(u);
 }
 let actx, alarmTimer;
 function tone(freq, dur, when = 0, vol = 0.3) {
   actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-  const o = actx.createOscillator(), g = actx.createGain();
-  o.type = 'sine'; o.frequency.value = freq; g.gain.value = vol;
-  o.connect(g); g.connect(actx.destination);
+  const o = actx.createOscillator(), g = actx.createGain(); o.type = 'sine'; o.frequency.value = freq; g.gain.value = vol; o.connect(g); g.connect(actx.destination);
   const t0 = actx.currentTime + when; o.start(t0); g.gain.setTargetAtTime(0, t0 + dur * 0.7, dur * 0.2); o.stop(t0 + dur);
 }
 const chime = () => { try { tone(880, .35); tone(1175, .5, .3); navigator.vibrate?.([200, 100, 200]); } catch {} };
 function alarmOn() { alarmOff(); const beat = () => { try { tone(960, .45, 0, .9); tone(640, .45, .5, .9); navigator.vibrate?.([400, 100, 400]); } catch {} }; beat(); alarmTimer = setInterval(beat, 1000); ui.alarm = true; render(); }
 function alarmOff() { clearInterval(alarmTimer); alarmTimer = null; ui.alarm = false; }
 
-/* ---------- toast / sheet ---------- */
+/* ---------- toast / sheet / celebrate ---------- */
 let toastT;
 function toast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('show'), 2600); }
-function sheet(html) { const el = document.getElementById('sheet'); if (!html) { el.hidden = true; el.innerHTML = ''; return; } el.innerHTML = `<div class="panel">${html}</div>`; el.hidden = false; el.querySelector('button,input')?.focus(); }
+function sheet(html) { const el = document.getElementById('sheet'); if (!html) { el.hidden = true; el.innerHTML = ''; return; } el.innerHTML = `<div class="panel">${html}</div>`; el.hidden = false; el.querySelector('input,button')?.focus(); }
+function celebrate(sub) {
+  const d = document.createElement('div'); d.className = 'yay'; d.setAttribute('role', 'status');
+  d.innerHTML = `<div>${icon('checkc', 130)}<b>${esc(t('wellDone'))}</b><span>${esc(sub || t('recorded'))}</span></div>`;
+  document.body.appendChild(d); chime(); setTimeout(() => d.remove(), 1400); d.addEventListener('click', () => d.remove());
+}
 
 /* ---------- router ---------- */
-const route = () => (location.hash.slice(2) || (S.profile ? 'today' : 'welcome')).split('/')[0];
+const route = () => { const h = location.hash.slice(2).split('/')[0]; if (h) return h; return S.seenIntro || S.profile ? 'home' : 'intro'; };
 const go = r => { if (location.hash === '#/' + r) render(); else location.hash = '#/' + r; };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); document.getElementById('app').focus({ preventScroll: true }); });
 
 function render() {
   const r = route();
-  const screens = { welcome, setup, add, check, today: todayView, family, meds: medsView, care, help, settings };
-  const fn = screens[r] || (S.profile ? todayView : welcome);
-  document.documentElement.lang = (lang().speech || 'en').slice(0, 2);
-  document.getElementById('top').innerHTML = topBar(r);
+  const screens = { intro, home, welcome: home, setup, add, check, done: doneView, today: todayView, family, meds: medsView, care, help, settings };
+  const fn = screens[r] || home;
+  document.documentElement.lang = loc().slice(0, 2);
+  const top = document.getElementById('top'); top.className = 'top' + (r === 'home' || r === 'intro' ? '' : ' inner'); top.innerHTML = topBar(r);
   document.getElementById('app').innerHTML = fn() + `<footer class="foot">${esc(t('safety'))}<br>${esc(t('privacy'))}</footer>`;
   const showTabs = S.profile && S.meds.length && ['today', 'family', 'meds', 'care'].includes(r);
-  const tabs = document.getElementById('tabs');
-  tabs.hidden = !showTabs; document.body.classList.toggle('nonav', !showTabs);
-  if (showTabs) tabs.innerHTML = [['today', 'navToday', I.home], ['family', 'navFamily', I.family], ['meds', 'navMeds', I.pills], ['care', 'navCare', I.heart]]
-    .map(([k, l, ic]) => `<button data-go="${k}" ${r === k ? 'aria-current="page"' : ''}>${ic}<span>${esc(t(l))}</span></button>`).join('');
-  if (r === 'today' || r === 'meds' || r === 'family') translateFreeText();
+  const tabs = document.getElementById('tabs'); tabs.hidden = !showTabs; document.body.classList.toggle('nonav', !showTabs);
+  if (showTabs) tabs.innerHTML = [['today', 'navToday', 'clock'], ['family', 'navFamily', 'family'], ['meds', 'navMeds', 'pills'], ['care', 'navCare', 'heart']]
+    .map(([k, l, ic]) => `<button data-go="${k}" ${r === k ? 'aria-current="page"' : ''}>${icon(ic, 28)}<span>${esc(t(l))}</span></button>`).join('');
+  if (['today', 'meds', 'family', 'care'].includes(r)) translateFreeText();
 }
 function topBar(r) {
-  return `<button class="brand" data-go="${S.profile ? 'today' : 'welcome'}" aria-label="DoseBuddy home">${I.logo(true)}<span>Dose<b>Buddy</b></span></button><span class="sp"></span>
-  ${S.profile ? `<button class="iconbtn" data-go="settings" aria-label="${esc(t('settings'))}">${I.gear.replace('<svg', '<svg width="24" height="24"')}</button>` : ''}
-  <button class="helpbtn" data-go="help" aria-label="${esc(t('help'))}">${I.help}<span>${esc(t('help'))}</span></button>`;
+  const inner = r !== 'home' && r !== 'intro';
+  return `${inner ? `<button class="tbtn" data-act="back" aria-label="${esc(t('back'))}">${icon('back', 26)}</button><button class="tbtn" data-go="home" aria-label="${esc(t('home'))}">${icon('home', 26)}</button>` : ''}
+  <button class="brand" data-go="home" aria-label="DoseBuddy">${logo(true)}<span>Dose<b>Buddy</b></span></button><span class="sp"></span>
+  ${S.profile && r !== 'settings' ? `<button class="tbtn" data-go="settings" aria-label="${esc(t('settings'))}">${icon('gear', 26)}</button>` : ''}
+  <button class="helpbtn" data-go="help" aria-label="${esc(t('help'))}">${icon('alert', 24)}<span>${esc(t('help'))}</span></button>`;
 }
+const steps = n => `<div class="steps" aria-label="${n} / 3">${[['stepAdd', 1], ['stepCheck', 2], ['stepDone', 3]].map(([k, i], j) => `${j ? '<span class="ln"></span>' : ''}<span class="st ${i === n ? 'on' : i < n ? 'ok' : ''}"><span class="n">${i < n ? '✓' : i}</span>${esc(t(k))}</span>`).join('')}</div>`;
+const tile = (act, ic, title, sub, cls = '') => `<button class="tile ${cls}" ${act}><span class="ic">${icon(ic, 30)}</span>${cls.includes('wide') ? `<span class="t"><b>${esc(title)}</b>${sub ? `<span class="s">${esc(sub)}</span>` : ''}</span><span class="go">${icon('chev', 26)}</span>` : `<b>${esc(title)}</b>${sub ? `<span class="s">${esc(sub)}</span>` : ''}`}</button>`;
 
 /* ---------- screens ---------- */
 function langPills() {
   const all = { ...Object.fromEntries(Object.entries(LANGS).map(([k, v]) => [k, v.name])), ...Object.fromEntries(Object.entries(S.langs).map(([k, v]) => [k, v.name])) };
-  return `<div class="langpills" role="group" aria-label="${esc(t('language'))}">${Object.entries(all).map(([k, n]) => `<button class="pill" data-lang="${k}" aria-pressed="${S.lang === k}">${esc(n)}</button>`).join('')}<button class="pill" data-act="addlang">${esc(t('addLang'))}</button></div>`;
+  return `<div class="langrow" role="group" aria-label="${esc(t('language'))}">${Object.entries(all).map(([k, n]) => `<button class="pill" data-lang="${k}" aria-pressed="${S.lang === k}">${esc(n)}</button>`).join('')}<button class="pill" data-act="addlang">${icon('globe', 22)}${esc(t('addLang'))}</button></div>`;
 }
-function welcome() {
-  return `<section class="hero">${I.logo(false)}<div class="word">Dose<b>Buddy</b></div><div class="tag">${esc(t('tagline'))}</div><p class="lead">${esc(t('welcomeLead'))}</p></section>
-  ${langPills()}
-  <div class="stack"><button class="btn primary" data-act="start">${esc(t('setupBtn'))}</button>
-  <button class="btn ghost" data-act="sample">${I.spark}${esc(t('sampleBtn'))}</button></div>
-  <p class="note" style="margin-top:14px">${esc(t('sampleNote'))}</p>`;
+function intro() {
+  const i = ui.intro || 0;
+  const panels = [['camera', 'sparkle', 'intro1T', 'intro1'], ['clipcheck', 'check', 'intro2T', 'intro2'], ['tap', 'family', 'intro3T', 'intro3']];
+  const [a, b, h, p] = panels[i];
+  return `<div class="intro">${langPills()}<div class="art">${icon(a, 96)}<span class="badge2">${icon(b, 32)}</span></div>
+  <h1>${esc(t(h))}</h1><p class="lead">${esc(t(p))}</p><div class="dots">${panels.map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>
+  <div class="stack">${i < 2 ? `<button class="btn primary" data-act="intronext">${esc(t('next'))}${icon('chev', 26)}</button>` : `<button class="btn primary" data-act="introdone">${esc(t('getStarted'))}</button>`}
+  <button class="linkbtn" data-act="introdone">${esc(t('skipIntro'))}</button></div></div>`;
+}
+function home() {
+  const has = S.profile && S.meds.length;
+  let cont = '';
+  if (has) {
+    const { done, total, list } = progress(), nd = nextDose(list);
+    cont = `<button class="tile wide dark" data-go="today" style="margin-bottom:14px">${ringSvg(done, total)}<span class="t"><b>${esc(t('continueMeds', { name: S.profile.name }))}</b><span class="s">${nd ? esc(t('continueSub', { time: fmtTime(nd.time), med: nd.med.name })) : esc(t('allDoneShort'))}</span><span class="s">${esc(t('progressDone', { done, total }))}</span></span><span class="go">${icon('chev', 26)}</span></button>`;
+  }
+  const tiles = [];
+  if (has) tiles.push(tile('data-act="addmeds"', 'clip', t('tileAdd'), t('tileAddSub'), 'hi'));
+  else if (S.profile) tiles.push(tile('data-act="addmeds"', 'clip', t('tileAdd'), t('tileAddSub'), 'hi'));
+  else tiles.push(tile('data-act="start"', 'userplus', t('tileSetup'), t('tileSetupSub'), 'hi'));
+  tiles.push(tile('data-act="sample"', 'sparkle', t('tileSample'), t('tileSampleSub')));
+  if (S.profile) tiles.push(tile('data-act="start"', 'userplus', t('tileNew'), ''));
+  tiles.push(tile('data-act="how"', 'clipcheck', t('tileHow'), t('tileHowSub')));
+  return `<section class="homehero">${logo(false)}<div><h1>${esc(greeting())}</h1><p>${esc(t('tagline'))}</p></div></section>
+  ${cont}<div class="tiles">${tiles.join('')}</div>${langPills()}`;
 }
 function setup() {
-  const st = ui.step || 1, p = ui.p || (ui.p = { name: S.profile?.name || '', mode: S.profile?.mode || '' });
-  const head = `<div class="stepper">${esc(t('step', { n: st }))}</div><div class="progress"><i style="width:${st * 33.4}%"></i></div>`;
+  const st = ui.step || 1, p = ui.p || (ui.p = { name: '', mode: '' });
+  const head = `<div class="steps">${[1, 2, 3].map((i, j) => `${j ? '<span class="ln"></span>' : ''}<span class="st ${i === st ? 'on' : i < st ? 'ok' : ''}"><span class="n">${i < st ? '✓' : i}</span></span>`).join('')}</div>`;
   if (st === 1) return head + `<h1>${esc(t('parentNameQ'))}</h1><input class="in" id="pname" value="${esc(p.name)}" placeholder="${esc(t('parentNamePh'))}" autocomplete="off" aria-label="${esc(t('parentNameQ'))}">
-    <div class="stack" style="margin-top:18px"><button class="btn primary" data-act="s1">${esc(t('next'))}</button></div>`;
-  if (st === 2) { const nm = p.name || 'Amma'; return head + `<h1>${esc(t('whoGivesQ'))}</h1><div class="stack">
-    <button class="choice" data-mode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${I.user}</span><span><b>${esc(t('selfMode', { name: nm }))}</b><span>${esc(t('selfModeSub'))}</span></span></button>
-    <button class="choice" data-mode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${I.hands}</span><span><b>${esc(t('helperMode'))}</b><span>${esc(t('helperModeSub'))}</span></span></button></div>
-    <div class="row" style="margin-top:18px"><button class="btn soft" data-act="sback">${esc(t('back'))}</button><button class="btn primary" data-act="s2" ${p.mode ? '' : 'disabled'}>${esc(t('next'))}</button></div>`; }
-  return head + `<h1>${esc(t('langQ'))}</h1>${langPills()}<div class="row" style="margin-top:8px"><button class="btn soft" data-act="sback">${esc(t('back'))}</button><button class="btn primary" data-act="s3">${esc(t('next'))}</button></div>`;
+    <div class="stack" style="margin-top:20px"><button class="btn primary" data-act="s1">${esc(t('next'))}${icon('chev', 26)}</button></div>`;
+  if (st === 2) { const nm = p.name || t('parentLabel'); return head + `<h1>${esc(t('whoGivesQ'))}</h1><div class="stack">
+    <button class="choice" data-mode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${icon('tap', 30)}</span><span><b>${esc(t('selfMode', { name: nm }))}</b><span class="s">${esc(t('selfModeSub'))}</span></span></button>
+    <button class="choice" data-mode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${icon('hands', 30)}</span><span><b>${esc(t('helperMode'))}</b><span class="s">${esc(t('helperModeSub'))}</span></span></button></div>
+    <div class="row" style="margin-top:20px"><button class="btn soft" data-act="sback">${icon('back', 24)}${esc(t('back'))}</button><button class="btn primary" data-act="s2" ${p.mode ? '' : 'disabled'}>${esc(t('next'))}${icon('chev', 26)}</button></div>`; }
+  return head + `<h1>${esc(t('langQ'))}</h1>${langPills()}<div class="row" style="margin-top:12px"><button class="btn soft" data-act="sback">${icon('back', 24)}${esc(t('back'))}</button><button class="btn primary" data-act="s3">${esc(t('next'))}${icon('chev', 26)}</button></div>`;
 }
 function add() {
-  if (ui.busy) return `<h1>${esc(t('addMedsTitle'))}</h1>${ui.img ? `<img class="preview" src="${ui.img}" alt="">` : ''}<div class="busy"><span class="spin"></span><span>${esc(t('reading'))}<br><span class="small muted">${esc(t('readingWait'))}</span></span></div>`;
   const errHtml = ui.err ? `<p class="err" role="alert">${esc(ui.err)}</p>` : '';
-  if (ui.paste) return `<h1>${esc(t('pasteBtn'))}</h1>${errHtml}<textarea class="in" id="ptext" placeholder="${esc(t('pastePh'))}" aria-label="${esc(t('pasteBtn'))}">${esc(ui.text || '')}</textarea>
-    <div class="row" style="margin-top:14px"><button class="btn soft" data-act="pasteback">${esc(t('back'))}</button><button class="btn primary" data-act="readtext">${I.spark.replace('#E8794A', '#fff')}${esc(t('readAI'))}</button></div>`;
-  return `<h1>${esc(t('addMedsTitle'))}</h1><p class="lead">${esc(t('addMedsLead'))}</p>${errHtml}<div class="stack">
-    <label class="method star"><span class="ic" style="background:#FFF1E8">${I.camera}</span>${esc(t('photoBtn'))}<input type="file" accept="image/*" capture="environment" class="sr" data-file></label>
-    <label class="method"><span class="ic" style="background:#EEF4F3">${I.image}</span>${esc(t('galleryBtn'))}<input type="file" accept="image/*" class="sr" data-file></label>
-    <button class="method" data-act="paste"><span class="ic" style="background:#EEF4F3">${I.text}</span>${esc(t('pasteBtn'))}</button>
-    <button class="method" data-act="manual"><span class="ic" style="background:#EEF4F3">${I.plus}</span>${esc(t('manualBtn'))}</button>
-    <button class="method" data-act="usesample"><span class="ic" style="background:#FFF1E8">${I.spark}</span>${esc(t('useSample'))}</button>
-    <button class="method" data-act="samplephoto"><span class="ic" style="background:#FFF1E8">${I.camera}</span>${esc(t('samplePhoto'))}</button></div>`;
+  if (ui.busy) return steps(1) + `<h1>${esc(t('addMedsTitle'))}</h1>${ui.img ? `<img class="preview" src="${ui.img}" alt="">` : ''}<div class="busy"><span class="spin"></span><span>${esc(t('reading'))}<br><span class="small muted">${esc(t('readingWait'))}</span></span></div>`;
+  if (ui.sampleMode) return steps(1) + `<h1>${esc(t('samplePreviewT'))}</h1><p class="lead">${esc(t('samplePreview'))}</p>${errHtml}
+    <img class="preview" src="assets/sample-prescription.jpg" alt="${esc(t('samplePreviewT'))}">
+    <div class="stack"><button class="btn primary" data-act="readsamplephoto">${icon('sparkle', 26)}${esc(t('readAI'))}</button>
+    <button class="linkbtn" data-act="usesample">${esc(t('readTyped'))}</button><button class="linkbtn" data-act="choose">${esc(t('orChoose'))}</button></div>`;
+  if (ui.paste) return steps(1) + `<h1>${esc(t('pasteBtn'))}</h1>${errHtml}<textarea class="in" id="ptext" placeholder="${esc(t('pastePh'))}" aria-label="${esc(t('pasteBtn'))}">${esc(ui.text || '')}</textarea>
+    <div class="row" style="margin-top:14px"><button class="btn soft" data-act="pasteback">${icon('back', 24)}${esc(t('back'))}</button><button class="btn primary" data-act="readtext">${icon('sparkle', 26)}${esc(t('readAI'))}</button></div>`;
+  return steps(1) + `<h1>${esc(t('addMedsTitle'))}</h1><p class="lead">${esc(t('addMedsLead'))}</p>${errHtml}<div class="tiles">
+    <label class="tile hi"><span class="ic">${icon('camera', 30)}</span><b>${esc(t('photoBtn'))}</b><input type="file" accept="image/*" capture="environment" class="sr" data-file></label>
+    <label class="tile"><span class="ic">${icon('image', 30)}</span><b>${esc(t('galleryBtn'))}</b><input type="file" accept="image/*" class="sr" data-file></label>
+    ${tile('data-act="paste"', 'keyboard', t('pasteBtn'), '')}${tile('data-act="manual"', 'pen', t('manualBtn'), '')}</div>
+    <div class="stack" style="margin-top:14px"><button class="btn soft" data-act="samplemode">${icon('sparkle', 24)}${esc(t('samplePhoto'))}</button></div>`;
 }
 const emptyMed = () => ({ name: '', strength: '', type: 'tablet', amount: 1, unit: 'tablet', area: '', slots: ['morning'], times: [], food: 'after', days: 0, asNeeded: false, maxPerDay: 0, notes: '', confidence: 'high' });
-const cleanName = m => (m.strength && m.name && m.name.toLowerCase().includes(m.strength.toLowerCase())) ? m.name.replace(new RegExp('\\s*' + m.strength.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*', 'i'), ' ').trim() : m.name;
 function medSummary(m) {
-  const when = m.asNeeded ? t('asNeededTitle') + (m.maxPerDay ? ` · max ${m.maxPerDay}` : '') : ((m.times?.length ? m.times.map(fmtTime) : (m.slots || []).map(s => t(s))).join(' · '));
+  const slots = m.times?.length ? [...new Set(m.times.map(slotOf))] : (m.slots || []);
+  const when = m.asNeeded ? `<span class="slot">${esc(t('asNeededTitle'))}${m.maxPerDay ? ` · max ${m.maxPerDay}` : ''}</span>` : slots.map(s => tod(s)).join('');
   return `<div class="med">${miBox(m.type)}<div style="flex:1;min-width:0"><h3>${esc(m.name || '—')} ${m.strength ? `<span class="muted" style="font-weight:600">${esc(m.strength)}</span>` : ''}</h3>
-    <div class="sub">${esc(t('t_' + m.type))} · ${esc(doseSentence(m))}${foodLabel(m.food) ? ' · ' + esc(foodLabel(m.food)) : ''}</div>
-    <div class="slotrow"><span class="slot">${esc(when || '—')}</span>${m.asNeeded && !m.days ? '' : `<span class="slot" style="background:#EEF4F3;color:#13616A">${m.days ? esc(m.days + (S.lang === 'en' ? ' days' : '')) : esc(t('everyDay'))}</span>`}</div>
-    ${m.notes ? `<div class="sub" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}${m.confidence === 'low' ? `<span class="tagline">⚠ ${esc(t('pleaseCheck'))}</span>` : ''}</div></div>`;
+    <div class="sub">${esc(t('t_' + (TYPES.includes(m.type) ? m.type : 'other')))} · ${esc(doseSentence(m))}${foodLabel(m.food) ? ' · ' + esc(foodLabel(m.food)) : ''}</div>
+    <div class="slotrow">${when}${m.asNeeded && !m.days ? '' : `<span class="slot">${icon('cal', 18, 'style="display:inline;vertical-align:-3px"')} ${m.days ? esc(m.days + (S.lang === 'en' ? ' days' : '')) : esc(t('everyDay'))}</span>`}</div>
+    ${m.notes ? `<div class="sub" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}${m.confidence === 'low' && !m._ok ? `<span class="tagline">⚠ ${esc(t('pleaseCheck'))}</span>` : ''}</div></div>`;
 }
 function medForm(m, i) {
-  const types = ['tablet', 'capsule', 'syrup', 'powder', 'cream', 'drops', 'inhaler', 'injection', 'patch', 'other'];
   return `<div class="card" data-i="${i}"><label class="f" for="n${i}">${esc(t('medName'))}</label><input class="in" id="n${i}" data-f="name" value="${esc(m.name)}">
-  <div class="row"><div><label class="f" for="s${i}">${esc(t('strength'))}</label><input class="in" id="s${i}" data-f="strength" value="${esc(m.strength)}"></div>
-  <div><label class="f" for="ty${i}">${esc(t('medType'))}</label><select class="in" id="ty${i}" data-f="type">${types.map(x => `<option value="${x}" ${m.type === x ? 'selected' : ''}>${esc(t('t_' + x))}</option>`).join('')}</select></div></div>
+  <div class="row"><div><label class="f" for="s${i}">${esc(t('strength'))}</label><input class="in" id="s${i}" data-f="strength" value="${esc(m.strength || '')}"></div>
+  <div><label class="f" for="ty${i}">${esc(t('medType'))}</label><select class="in" id="ty${i}" data-f="type">${TYPES.map(x => `<option value="${x}" ${m.type === x ? 'selected' : ''}>${esc(t('t_' + x))}</option>`).join('')}</select></div></div>
   <div class="row"><div><label class="f" for="a${i}">${esc(t('amount'))}</label><input class="in" id="a${i}" data-f="amount" type="number" step="0.5" min="0" value="${esc(m.amount)}"></div>
-  <div><label class="f" for="u${i}">&nbsp;</label><input class="in" id="u${i}" data-f="unit" value="${esc(m.unit)}" aria-label="unit"></div></div>
-  <label class="f" for="ar${i}">${esc(t('area'))}</label><input class="in" id="ar${i}" data-f="area" value="${esc(m.area)}">
+  <div><label class="f" for="u${i}">&nbsp;</label><input class="in" id="u${i}" data-f="unit" value="${esc(m.unit || '')}" aria-label="unit"></div></div>
+  <label class="f" for="ar${i}">${esc(t('area'))}</label><input class="in" id="ar${i}" data-f="area" value="${esc(m.area || '')}">
   <label class="check"><input type="checkbox" data-f="asNeeded" ${m.asNeeded ? 'checked' : ''}> ${esc(t('asNeededQ'))}</label>
   ${m.asNeeded ? `<label class="f" for="mx${i}">${esc(t('maxDayQ'))}</label><input class="in" id="mx${i}" data-f="maxPerDay" type="number" min="0" value="${esc(m.maxPerDay || '')}">` : `
-  <label class="f">${esc(t('whenQ'))}</label><div class="chips">${['morning', 'afternoon', 'evening', 'night'].map(s => `<button class="chip" data-slot="${s}" aria-pressed="${(m.slots || []).includes(s)}">${esc(t(s))}</button>`).join('')}</div>`}
+  <label class="f">${esc(t('whenQ'))}</label><div class="chips">${SLOTS.map(s => `<button class="chip" data-slot="${s}" aria-pressed="${(m.slots || []).includes(s)}">${icon(s, 22)}${esc(t(s))}</button>`).join('')}</div>`}
   <label class="f">${esc(t('foodQ'))}</label><div class="chips">${['before', 'after', 'with', 'any'].map(f => `<button class="chip" data-food="${f}" aria-pressed="${m.food === f}">${esc(t(f))}</button>`).join('')}</div>
   <label class="f" for="d${i}">${esc(t('daysQ'))}</label><input class="in" id="d${i}" data-f="days" type="number" min="0" value="${esc(m.days || 0)}">
-  <div class="cardacts"><button class="btn soft" data-act="delmed" data-i="${i}">${esc(t('remove'))}</button><button class="btn go" data-act="donemed" data-i="${i}">${esc(t('done'))}</button></div></div>`;
+  <div class="cardacts"><button class="btn soft" data-act="delmed" data-i="${i}">${icon('trash', 22)}${esc(t('remove'))}</button><button class="btn go" data-act="donemed" data-i="${i}">${icon('check', 24)}${esc(t('done'))}</button></div></div>`;
 }
 function check() {
   if (!draft) return add();
   const lowLeft = draft.meds.some(m => m.confidence === 'low' && !m._ok);
-  return `<h1>${esc(t('checkTitle'))}</h1><p class="lead">${esc(t('checkLead'))}</p>${ui.notice ? `<p class="note">${esc(ui.notice)}</p>` : ''}
+  return steps(2) + `<h1>${esc(t('checkTitle'))}</h1><p class="lead">${esc(t('checkLead'))}</p>${ui.notice ? `<p class="note">${icon('alert', 22)}${esc(ui.notice)}</p>` : ''}
   <div class="stack">${draft.meds.map((m, i) => ui.edit === i ? medForm(m, i) : `<div class="card ${m.confidence === 'low' && !m._ok ? 'warn' : ''}">${medSummary(m)}
-    <div class="cardacts"><button class="btn soft" data-act="editmed" data-i="${i}">${esc(t('edit'))}</button>${m.confidence === 'low' && !m._ok ? `<button class="btn go" data-act="okmed" data-i="${i}">✓ OK</button>` : ''}</div></div>`).join('')}
-  <button class="btn soft" data-act="addmed">${esc(t('addAnother'))}</button>
-  <button class="btn primary" data-act="savesched" ${draft.meds.length ? '' : 'disabled'}>${esc(t('saveSchedule'))}</button>
+    <div class="cardacts"><button class="btn soft" data-act="editmed" data-i="${i}">${icon('pen', 22)}${esc(t('edit'))}</button>${m.confidence === 'low' && !m._ok ? `<button class="btn go" data-act="okmed" data-i="${i}">${icon('check', 22)}OK</button>` : ''}</div></div>`).join('')}
+  <button class="btn soft" data-act="addmed">${icon('plus', 24)}${esc(t('addAnother'))}</button>
+  <button class="btn primary" data-act="savesched" ${draft.meds.length ? '' : 'disabled'}>${icon('check', 26)}${esc(t('saveSchedule'))}</button>
   ${lowLeft ? `<p class="small muted" style="margin:0">${esc(t('checkFirst'))}</p>` : ''}</div>`;
 }
-function nextDose(list) { return list.find(d => statusOf(d) === 'dueNow') || list.find(d => statusOf(d) === 'missed') || list.find(d => statusOf(d) === 'later'); }
+function doneView() {
+  return steps(3) + `<div class="donehero"><div class="big">${icon('check', 64)}</div><h1>${esc(t('doneTitle'))}</h1><p class="lead">${esc(t('doneLead', { name: S.profile?.name || '' }))} ${esc(t('medsN', { n: S.meds.length }))}.</p></div>
+  <div class="tiles">${tile('data-go="today"', 'clock', t('doneToday'), t('doneTodaySub'), 'wide dark')}${tile('data-act="carefromdone"', 'phone', t('doneCare'), t('doneCareSub'), 'wide')}${tile('data-act="ics"', 'cal', t('calendarBtn'), t('doneCalSub'), 'wide')}</div>`;
+}
 function todayView() {
-  if (!S.profile) return welcome();
-  if (!S.meds.length) return `<h1>${esc(t('noMeds'))}</h1><div class="stack"><button class="btn primary" data-go="add">${esc(t('addMore'))}</button><button class="btn ghost" data-act="sample">${I.spark}${esc(t('sampleBtn'))}</button></div>`;
-  const list = dosesFor(today()), nd = nextDose(list), p = S.profile;
-  const visit = visitBanner();
+  if (!S.profile) return home();
+  if (!S.meds.length) return `<h1>${esc(t('noMeds'))}</h1><div class="tiles">${tile('data-act="addmeds"', 'clip', t('tileAdd'), t('tileAddSub'), 'hi')}${tile('data-act="sample"', 'sparkle', t('tileSample'), t('tileSampleSub'))}</div>`;
+  const { done, total, list } = progress(), nd = nextDose(list), p = S.profile;
+  const nudge = !(S.care.contacts || []).some(c => c.phone) ? `<div class="banner">${icon('phone', 28)}<span class="small">${esc(t('careNudge'))}</span><button class="btn primary" data-act="carefromdone">${esc(t('addNow'))}</button></div>` : '';
   let card;
   if (!list.length) card = `<div class="alldone">${esc(t('noDoses'))}</div>`;
-  else if (!nd) card = `<div class="alldone">${I.check.replace('stroke="currentColor"', 'stroke="#1FA37A"')}${esc(t('allDone'))}</div>`;
-  else {
-    const s = statusOf(nd), m = nd.med, sentence = doseSentence(m), food = foodLabel(m.food);
+  else if (!nd) {
+    const tmr = dosesFor(addDays(today(), 1))[0];
+    card = `<div class="alldone">${icon('checkc', 72)}${esc(t('allDone'))}${tmr ? `<p>${esc(t('tomorrowFirst', { time: fmtTime(tmr.time), med: tmr.med.name }))}</p>` : ''}</div>`;
+  } else {
+    const s = statusOf(nd), m = nd.med, sentence = doseSentence(m), food = foodLabel(m.food), slot = slotOf(nd.time);
     const speakText = `${fmtTime(nd.time)}. ${m.name}. ${sentence}. ${food}`;
     card = `<article class="dose ${s === 'dueNow' ? 'now' : s === 'missed' ? 'miss' : ''}" aria-label="${esc(t('nextDose'))}">
-      <div class="when"><span>${esc(t('nextDose'))} · ${esc(t(slotOf(nd.time)))}</span>${statusChip(nd)}</div>
-      <div class="time">${fmtTime(nd.time)}</div>
-      <div class="what">${miBox(m.type)}<div><div class="name">${esc(m.name)}</div><div class="muted">${esc(m.strength || '')} ${esc(t('t_' + m.type))}</div></div></div>
-      <div class="act">${esc(sentence)}</div>${food ? `<div class="food">${I.food.replace('<svg', '<svg width="24" height="24"')}${esc(food)}</div>` : ''}
+      <div class="band tod-${slot}"><span class="l">${icon(slot, 26)}${esc(t('nextDose'))} · ${esc(t(slot))}</span>${statusChip(nd)}</div>
+      <div class="body"><div class="time">${fmtTime(nd.time)}</div>
+      <div class="what">${miBox(m.type)}<div><div class="name">${esc(m.name)}</div><div class="muted">${esc(m.strength || '')} ${esc(t('t_' + (TYPES.includes(m.type) ? m.type : 'other')))}</div></div></div>
+      <div class="act">${esc(sentence)}</div>${foodChip(m.food)}
       ${m.notes ? `<div class="muted" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}
-      ${p.mode === 'helper' ? `<button class="btn go bigbtn" data-act="given" data-k="${nd.key}">${I.check}${esc(t('givenBtn'))}</button>` : `<button class="btn go bigbtn" data-act="took" data-k="${nd.key}">${I.check}${esc(t('iTookIt'))}</button>`}
-      <div class="subacts"><button class="btn soft" data-act="speak" data-say="${esc(speakText)}">${I.speaker}${esc(t('readAloud'))}</button><button class="btn soft" data-act="skip" data-k="${nd.key}">${I.skip}${esc(t('skip'))}</button></div></article>`;
+      ${p.mode === 'helper' ? `<button class="btn go bigbtn" data-act="given" data-k="${nd.key}">${icon('check', 38)}${esc(t('givenBtn'))}</button>` : `<button class="btn go bigbtn" data-act="took" data-k="${nd.key}">${icon('check', 38)}${esc(t('iTookIt'))}</button>`}
+      <div class="subacts"><button class="btn soft" data-act="speak" data-say="${esc(speakText)}">${icon('speaker', 24)}${esc(t('readAloud'))}</button><button class="btn soft" data-act="skip" data-k="${nd.key}">${icon('skip', 24)}${esc(t('skip'))}</button></div></div></article>`;
   }
+  const later = nd && statusOf(nd) === 'later' ? untilText(nd.time) : '';
+  const groups = SLOTS.map(sl => [sl, list.filter(d => slotOf(d.time) === sl)]).filter(([, a]) => a.length);
   const prn = S.meds.filter(m => m.asNeeded && active(m, today()));
-  return `<div class="hello"><span class="avatar">${esc((p.name || 'A').trim().charAt(0).toUpperCase())}</span><div><h1>${esc(p.name)}</h1><span class="muted">${esc(t('todayTitle'))} · ${new Date().toLocaleDateString(lang().speech || 'en-IN', { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div></div>
-  ${visit}${card}
-  ${list.length ? `<h2>${esc(t('todayTitle'))}</h2><div class="list">${list.map(d => `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}</span>${statusChip(d)}</span></div>`).join('')}</div>` : ''}
+  return `<div class="todayhead">${ringSvg(done, total)}<div><h1>${esc(p.name)}</h1><span class="muted small">${new Date().toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div></div>
+  ${later ? `<div class="nextin">${icon('clock', 22)}${esc(t('nextIn', { t: later }))}</div>` : ''}${visitBanner()}${card}${nudge ? `<div style="margin-top:14px">${nudge}</div>` : ''}
+  ${groups.map(([sl, a]) => `<div class="grouphead"><span class="gi tod-${sl}">${icon(sl, 30)}</span>${esc(t(sl))}<small>${a.filter(d => isDone(statusOf(d))).length}/${a.length}</small></div><div class="list">${a.map(d => `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}</span>${statusChip(d)}</span></div>`).join('')}</div>`).join('')}
   ${prn.length ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${prn.map(prnRow).join('')}</div>` : ''}`;
 }
 function prnRow(m) {
@@ -313,7 +360,7 @@ function prnRow(m) {
 function visitBanner() {
   const v = S.care.nextVisit; if (!v) return '';
   const n = daysBetween(today(), v); if (n < 0 || n > 14) return '';
-  return `<div class="banner">${I.cal}<span>${esc(n === 0 ? t('visitToday') : t('visitIn', { n }))}${S.care.doctor ? ' · ' + esc(S.care.doctor) : ''}</span></div>`;
+  return `<div class="banner" style="background:#EEF4F3">${icon('steth', 28)}<span>${esc(n === 0 ? t('visitToday') : t('visitIn', { n }))}${S.care.doctor ? ' · ' + esc(S.care.doctor) : ''}</span></div>`;
 }
 function family() {
   const list = dosesFor(today()), sts = list.map(d => statusOf(d));
@@ -322,50 +369,49 @@ function family() {
   return `<h1>${esc(t('familyTitle'))}</h1><p class="lead">${esc(S.profile.name)} · ${esc(t('familyLead'))}</p>
   <div class="stats"><div class="stat g"><b>${done}</b><span>${esc(t('doneCount'))}</span></div><div class="stat c"><b>${due}</b><span>${esc(t('dueCount'))}</span></div><div class="stat r"><b>${missed}</b><span>${esc(t('missedCount'))}</span></div></div>
   ${visitBanner()}
-  <div class="list">${list.map(d => { const e = S.log[today()]?.[d.key]; return `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}${e?.at ? ' · ' + new Date(e.at).toLocaleTimeString(lang().speech || 'en-IN', { hour: 'numeric', minute: '2-digit' }) : ''}${e?.why ? ' · ' + esc(e.why) : ''}</span>${statusChip(d)}</span></div>`; }).join('')}</div>
+  <div class="list">${list.map(d => { const e = S.log[today()]?.[d.key]; return `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}${e?.at ? ' · ' + new Date(e.at).toLocaleTimeString(loc(), { hour: 'numeric', minute: '2-digit' }) : ''}${e?.why ? ' · ' + esc(e.why) : ''}</span>${statusChip(d)}</span></div>`; }).join('')}</div>
   ${S.meds.some(m => m.asNeeded) ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${S.meds.filter(m => m.asNeeded).map(m => `<div class="li">${miBox(m.type)}<span class="n"><b>${esc(m.name)}</b><span>${esc(t('limitLeft', { used: (S.prn[today()]?.[m.id] || []).length, max: m.maxPerDay || '–' }))}</span></span></div>`).join('')}</div>` : ''}
-  <h2>${esc(t('history'))}</h2><div class="week">${week.map(w => `<div class="day">${new Date(w.day + 'T00:00').toLocaleDateString(lang().speech || 'en-IN', { weekday: 'short' })}<i><em style="height:${w.total ? Math.round(w.ok / w.total * 100) : 0}%"></em></i>${w.ok}/${w.total}</div>`).join('')}</div>`;
+  <h2>${esc(t('history'))}</h2><div class="week">${week.map(w => `<div class="day">${new Date(w.day + 'T00:00').toLocaleDateString(loc(), { weekday: 'short' })}<i><em style="height:${w.total ? Math.round(w.ok / w.total * 100) : 0}%"></em></i>${w.ok}/${w.total}</div>`).join('')}</div>`;
 }
 function medsView() {
   return `<h1>${esc(t('medsTitle'))}</h1><div class="stack">${S.meds.map(m => { const left = m.days ? m.days - daysBetween(m.start, today()) : 0; return `<div class="card">${medSummary(m)}${m.days ? `<p class="small muted" style="margin:8px 0 0">${esc(t('daysLeft', { n: Math.max(0, left) }))}</p>` : ''}
-    <div class="cardacts"><button class="btn soft" data-act="removemed" data-id="${m.id}">${esc(t('remove'))}</button></div></div>`; }).join('')}
-  <button class="btn primary" data-go="add">${esc(t('addMore'))}</button>
-  <button class="btn ghost" data-act="ics">${I.cal}${esc(t('calendarBtn'))}</button><p class="small muted" style="margin:0">${esc(t('calendarNote'))}</p></div>`;
+    <div class="cardacts"><button class="btn soft" data-act="removemed" data-id="${m.id}">${icon('trash', 22)}${esc(t('remove'))}</button></div></div>`; }).join('')}
+  <button class="btn primary" data-act="addmeds">${icon('plus', 26)}${esc(t('addMore').replace('+ ', ''))}</button>
+  <button class="btn ghost" data-act="ics">${icon('cal', 26)}${esc(t('calendarBtn'))}</button><p class="small muted" style="margin:0">${esc(t('calendarNote'))}</p></div>`;
 }
 function care() {
   const c = S.care;
   if (!ui.editCare) return `<h1>${esc(t('careTitle'))}</h1><div class="stack">
-    <div class="card"><h2 style="margin-top:0">${esc(t('doctor'))}</h2><dl class="kv"><dt>${esc(t('doctor'))}</dt><dd>${esc(c.doctor || '—')}</dd><dt>${esc(t('hospital'))}</dt><dd>${esc(c.hospital || '—')}</dd><dt>${esc(t('lastVisit'))}</dt><dd>${esc(fmtDate(c.lastVisit) || '—')}</dd><dt>${esc(t('nextVisit'))}</dt><dd>${esc(fmtDate(c.nextVisit) || '—')}</dd></dl>
-      ${c.phone ? `<a class="btn ghost" style="margin-top:12px" href="tel:${esc(c.phone.replace(/[^\d+]/g, ''))}">${I.phone}${esc(t('call'))} ${esc(c.doctor || '')}</a>` : ''}</div>
-    <div class="card"><h2 style="margin-top:0">${esc(t('emergencyContacts'))}</h2>${(c.contacts || []).length ? c.contacts.map(x => x.phone ? `<a class="btn ghost" style="margin-top:8px" href="tel:${esc(x.phone.replace(/[^\d+]/g, ''))}">${I.phone}${esc(tx(x.name))}</a>` : `<p class="muted">${esc(tx(x.name))} — ${esc(t('sampleNum'))}</p>`).join('') : `<p class="muted">${esc(t('noContact'))}</p>`}</div>
-    <div class="card"><h2 style="margin-top:0">${esc(t('healthInfo'))}</h2><dl class="kv"><dt>${esc(t('allergies'))}</dt><dd>${esc(c.allergies || '—')}</dd><dt>${esc(t('conditions'))}</dt><dd>${esc(c.conditions || '—')}</dd><dt>${esc(t('bloodGroup'))}</dt><dd>${esc(c.blood || '—')}</dd></dl></div>
-    <button class="btn primary" data-act="editcare">${esc(t('edit'))}</button></div>`;
+    <div class="card"><h2 style="margin-top:0;display:flex;gap:10px;align-items:center">${icon('steth', 28)}${esc(t('doctor'))}</h2><dl class="kv"><dt>${esc(t('doctor'))}</dt><dd>${esc(c.doctor || '—')}</dd><dt>${esc(t('hospital'))}</dt><dd>${esc(c.hospital || '—')}</dd><dt>${esc(t('lastVisit'))}</dt><dd>${esc(fmtDate(c.lastVisit) || '—')}</dd><dt>${esc(t('nextVisit'))}</dt><dd>${esc(fmtDate(c.nextVisit) || '—')}</dd></dl>
+      ${c.phone ? `<a class="btn ghost" style="margin-top:12px" href="tel:${esc(c.phone.replace(/[^\d+]/g, ''))}">${icon('phone', 26)}${esc(t('call'))} ${esc(c.doctor || '')}</a>` : ''}</div>
+    <div class="card"><h2 style="margin-top:0;display:flex;gap:10px;align-items:center">${icon('family', 28)}${esc(t('emergencyContacts'))}</h2>${(c.contacts || []).length ? c.contacts.map(x => x.phone ? `<a class="btn ghost" style="margin-top:8px" href="tel:${esc(x.phone.replace(/[^\d+]/g, ''))}">${icon('phone', 26)}${esc(tx(x.name))}</a>` : `<p class="muted">${esc(tx(x.name))} — ${esc(t('sampleNum'))}</p>`).join('') : `<p class="muted">${esc(t('noContact'))}</p>`}</div>
+    <div class="card"><h2 style="margin-top:0;display:flex;gap:10px;align-items:center">${icon('heart', 28)}${esc(t('healthInfo'))}</h2><dl class="kv"><dt>${esc(t('allergies'))}</dt><dd>${esc(c.allergies || '—')}</dd><dt>${esc(t('conditions'))}</dt><dd>${esc(c.conditions || '—')}</dd><dt>${esc(t('bloodGroup'))}</dt><dd>${esc(c.blood || '—')}</dd></dl></div>
+    <button class="btn primary" data-act="editcare">${icon('pen', 24)}${esc(t('edit'))}</button></div>`;
   const f = (k, label, type = 'text') => `<label class="f" for="c_${k}">${esc(t(label))}</label><input class="in" id="c_${k}" data-c="${k}" type="${type}" value="${esc(c[k] || '')}">`;
   return `<h1>${esc(t('careTitle'))}</h1><div class="card">${f('doctor', 'doctor')}${f('hospital', 'hospital')}${f('phone', 'phone', 'tel')}${f('lastVisit', 'lastVisit', 'date')}${f('nextVisit', 'nextVisit', 'date')}
   <h2>${esc(t('emergencyContacts'))}</h2>${(c.contacts || []).map((x, i) => `<div class="row"><input class="in" data-cn="${i}" value="${esc(x.name)}" placeholder="${esc(t('contactName'))}" aria-label="${esc(t('contactName'))}"><input class="in" data-cp="${i}" type="tel" value="${esc(x.phone)}" placeholder="${esc(t('phone'))}" aria-label="${esc(t('phone'))}"></div>`).join('<div style="height:8px"></div>')}
   <button class="linkbtn" data-act="addcontact">${esc(t('addContact'))}</button>
   ${f('allergies', 'allergies')}${f('conditions', 'conditions')}${f('blood', 'bloodGroup')}
-  <div class="row" style="margin-top:16px"><button class="btn soft" data-act="cancelcare">${esc(t('cancel'))}</button><button class="btn primary" data-act="savecare">${esc(t('save'))}</button></div></div>`;
+  <div class="row" style="margin-top:16px"><button class="btn soft" data-act="cancelcare">${esc(t('cancel'))}</button><button class="btn primary" data-act="savecare">${icon('check', 24)}${esc(t('save'))}</button></div></div>`;
 }
 function help() {
   const c = S.care, first = (c.contacts || []).find(x => x.phone);
   return `<h1>${esc(t('helpTitle'))}</h1><div class="helpgrid">
-  ${first ? `<a class="btn go" href="tel:${esc(first.phone.replace(/[^\d+]/g, ''))}">${I.phone}${esc(t('call'))} ${esc(tx(first.name))}</a>` : `<p class="note">${esc(t('noContact'))}</p>`}
-  <a class="btn danger" href="tel:112">${I.phone}${esc(t('call112'))}</a>
-  ${ui.alarm ? `<button class="btn ghost" data-act="alarmoff">${I.bell}${esc(t('stopAlarm'))}</button>` : `<button class="btn primary" data-act="alarm">${I.bell}${esc(t('soundAlarm'))}</button>`}
+  ${first ? `<a class="btn go" href="tel:${esc(first.phone.replace(/[^\d+]/g, ''))}">${icon('phone', 32)}${esc(t('call'))} ${esc(tx(first.name))}</a>` : `<div class="note">${icon('phone', 24)}<span>${esc(t('noContact'))}${S.profile ? ` <button class="linkbtn" data-act="carefromdone">${esc(t('addNow'))}</button>` : ''}</span></div>`}
+  <a class="btn danger" href="tel:112">${icon('phone', 32)}${esc(t('call112'))}</a>
+  ${ui.alarm ? `<button class="btn ghost" data-act="alarmoff">${icon('bell', 32)}${esc(t('stopAlarm'))}</button>` : `<button class="btn primary" data-act="alarm">${icon('bell', 32)}${esc(t('soundAlarm'))}</button>`}
   <div class="info"><h2 style="margin-top:0">${esc(t('healthInfo'))}${S.profile ? ' · ' + esc(S.profile.name) : ''}</h2>
     <p class="big">${esc(t('allergies'))}: ${esc(c.allergies || '—')}</p><p class="big">${esc(t('conditions'))}: ${esc(c.conditions || '—')}</p><p class="big">${esc(t('bloodGroup'))}: ${esc(c.blood || '—')}</p>
-    <p>${esc(t('medsTitle'))}: ${esc(S.meds.map(m => m.name + (m.strength ? ' ' + m.strength : '')).join(', ') || '—')}</p></div>
-  <button class="btn soft" data-act="back">${esc(t('back'))}</button></div>`;
+    <p>${esc(t('medsTitle'))}: ${esc(S.meds.map(m => m.name + (m.strength ? ' ' + m.strength : '')).join(', ') || '—')}</p></div></div>`;
 }
 function settings() {
   const p = S.profile || {};
   return `<h1>${esc(t('settings'))}</h1><div class="card"><label class="f" for="sn">${esc(t('parentName'))}</label><input class="in" id="sn" value="${esc(p.name || '')}">
-  <label class="f">${esc(t('modeLabel'))}</label><div class="stack"><button class="choice" data-setmode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${I.user}</span><span><b>${esc(t('selfMode', { name: p.name || 'Amma' }))}</b></span></button>
-  <button class="choice" data-setmode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${I.hands}</span><span><b>${esc(t('helperMode'))}</b></span></button></div>
+  <label class="f">${esc(t('modeLabel'))}</label><div class="stack"><button class="choice" data-setmode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${icon('tap', 30)}</span><span><b>${esc(t('selfMode', { name: p.name || t('parentLabel') }))}</b></span></button>
+  <button class="choice" data-setmode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${icon('hands', 30)}</span><span><b>${esc(t('helperMode'))}</b></span></button></div>
   <label class="f">${esc(t('language'))}</label>${langPills()}
-  <button class="btn primary" data-act="savesettings">${esc(t('save'))}</button></div>
-  <div class="stack" style="margin-top:16px"><button class="btn soft" data-act="clear">${esc(t('clearData'))}</button></div>`;
+  <button class="btn primary" data-act="savesettings">${icon('check', 24)}${esc(t('save'))}</button></div>
+  <div class="advanced"><span class="small muted">${esc(t('advanced'))}</span><br><button class="tinylink" data-act="clear">${esc(t('clearData'))}</button></div>`;
 }
 
 /* ---------- actions ---------- */
@@ -383,7 +429,7 @@ async function readPrescription(payload) {
   }
 }
 function startDraft(out, notice) {
-  draft = { meds: out.medicines.map(m => ({ ...emptyMed(), ...m, name: cleanName(m) })), doctor: out.doctorName || '' };
+  draft = { meds: out.medicines.map(m => { const x = { ...emptyMed() }; for (const [k, v] of Object.entries(m)) if (v != null) x[k] = v; x.name = cleanName(x); return x; }) };
   if (out.doctorName && !S.care.doctor) S.care.doctor = out.doctorName;
   ui = { notice }; save(); go('check');
 }
@@ -397,18 +443,23 @@ async function onFile(input) {
   const url = c.toDataURL('image/jpeg', 0.85); ui.img = url;
   readPrescription({ image: url.split(',')[1], mime: 'image/jpeg' });
 }
-async function sampleTextOrPhoto() {
+async function readSamplePhoto() {
   try {
     const blob = await (await fetch('assets/sample-prescription.jpg')).blob();
     const url = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(blob); });
-    ui.img = url; readPrescription({ image: url.split(',')[1], mime: 'image/jpeg', sample: true });
-  } catch { readPrescription({ text: SAMPLE_TEXT }); }
+    ui.img = url; ui.sampleMode = false; readPrescription({ image: url.split(',')[1], mime: 'image/jpeg', sample: true });
+  } catch { ui.sampleMode = false; readPrescription({ text: SAMPLE_TEXT }); }
 }
-function loadSample() {
-  S = blank(); S.lang = load().lang || 'en';
+function startSample(confirmed) {
+  if (!confirmed && S.profile && !S.sample && S.meds.length) {
+    return sheet(`<h2>${esc(t('tileSample'))}</h2><p>${esc(t('replaceSample'))}</p><div class="row"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="sampleyes">${esc(t('yes'))}</button></div>`);
+  }
+  sheet();
+  const keepLang = S.lang, keepLangs = S.langs, keepTr = S.tr;
+  S = blank(); S.lang = keepLang; S.langs = keepLangs; S.tr = keepTr; S.seenIntro = true;
   S.profile = { name: 'Lakshmi', mode: 'self' }; S.sample = true;
   S.care = { doctor: 'Dr. S. Meena', hospital: 'Sunrise Clinic (sample)', phone: '', lastVisit: addDays(today(), -4), nextVisit: addDays(today(), 10), contacts: [{ name: 'Son – Ravi (sample)', phone: '' }], allergies: 'Penicillin (sample)', conditions: 'High blood pressure, diabetes (sample)', blood: 'B+' };
-  save(); ui = { text: SAMPLE_TEXT }; location.hash = '#/add'; readPrescription({ text: SAMPLE_TEXT });
+  save(); draft = null; ui = { sampleMode: true }; go('add');
 }
 function downloadICS() {
   const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DoseBuddy//EN', 'CALSCALE:GREGORIAN'];
@@ -423,8 +474,8 @@ function downloadICS() {
   lines.push('END:VCALENDAR');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/calendar' })); a.download = 'DoseBuddy-reminders.ics'; a.click();
 }
-async function addLanguage() {
-  sheet(`<h2>${esc(t('addLang'))}</h2><label class="f" for="nl">${esc(t('addLangQ'))}</label><input class="in" id="nl" autocomplete="off"><div class="row" style="margin-top:16px"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="dolang">${I.spark.replace('#E8794A', '#fff')}${esc(t('next'))}</button></div>`);
+function addLanguage() {
+  sheet(`<h2>${esc(t('addLang'))}</h2><label class="f" for="nl">${esc(t('addLangQ'))}</label><input class="in" id="nl" autocomplete="off"><div class="row" style="margin-top:16px"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="dolang">${icon('sparkle', 24)}${esc(t('next'))}</button></div>`);
 }
 async function doLanguage() {
   const name = document.getElementById('nl')?.value.trim(); if (!name) return;
@@ -444,36 +495,51 @@ function pickSkip(key) {
   const why = ['skipNotWell', 'skipNoStock', 'skipDoctor', 'skipOther'];
   sheet(`<h2>${esc(t('skipWhy'))}</h2><div class="stack">${why.map(w => `<button class="btn soft" data-act="doskip" data-k="${key}" data-why="${esc(t(w))}">${esc(t(w))}</button>`).join('')}<button class="linkbtn" data-act="closesheet">${esc(t('cancel'))}</button></div>`);
 }
+function confirmClear() {
+  sheet(`<h2>${esc(t('clearData'))}</h2><p class="err">${esc(t('clearConfirm'))}</p><label class="f" for="cd">${esc(t('typeDelete'))}</label><input class="in" id="cd" autocomplete="off" autocapitalize="characters">
+  <div class="row" style="margin-top:16px"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn danger" data-act="doclear">${icon('trash', 24)}${esc(t('deleteBtn'))}</button></div>`);
+}
 function readForm(i) {
   const root = document.querySelector(`.card[data-i="${i}"]`); if (!root || !draft) return;
   const m = draft.meds[i];
   root.querySelectorAll('[data-f]').forEach(el => { const f = el.dataset.f; m[f] = el.type === 'checkbox' ? el.checked : el.type === 'number' ? Number(el.value || 0) : el.value.trim(); });
 }
+function needProfileThen(next) { if (S.profile) return next(); ui = { step: 1, then: 'add' }; go('setup'); }
 
 document.addEventListener('click', e => {
-  const b = e.target.closest('button,[data-go]'); if (!b) return;
-  if (b.dataset.go) { if (b.dataset.go === 'add') { ui = {}; } return go(b.dataset.go); }
+  const b = e.target.closest('button,[data-go]'); if (!b || b.tagName === 'LABEL') return;
+  if (b.dataset.go) { return go(b.dataset.go); }
   if (b.dataset.lang) { S.lang = b.dataset.lang; save(); return render(); }
   if (b.dataset.mode) { ui.p.mode = b.dataset.mode; return render(); }
   if (b.dataset.setmode) { S.profile.mode = b.dataset.setmode; save(); return render(); }
-  if (b.dataset.slot != null && draft) { const i = +b.closest('.card').dataset.i; readForm(i); const m = draft.meds[i], s = b.dataset.slot; m.slots = m.slots.includes(s) ? m.slots.filter(x => x !== s) : [...m.slots, s]; m.times = []; return render(); }
+  if (b.dataset.slot != null && draft) { const i = +b.closest('.card').dataset.i; readForm(i); const m = draft.meds[i], s = b.dataset.slot; m.slots = (m.slots || []).includes(s) ? m.slots.filter(x => x !== s) : [...(m.slots || []), s]; m.times = []; return render(); }
   if (b.dataset.food && draft) { const i = +b.closest('.card').dataset.i; readForm(i); draft.meds[i].food = b.dataset.food; return render(); }
   const a = b.dataset.act, k = b.dataset.k;
   switch (a) {
-    case 'start': ui = { step: 1 }; return go('setup');
-    case 'sample': return loadSample();
+    case 'back': alarmOff(); sheet(); return history.length > 1 ? history.back() : go('home');
+    case 'intronext': ui.intro = (ui.intro || 0) + 1; return render();
+    case 'introdone': S.seenIntro = true; save(); ui = {}; return go('home');
+    case 'how': ui = { intro: 0 }; return go('intro');
+    case 'start': if (S.profile && S.meds.length && !S.sample && !b.dataset.ok) return sheet(`<h2>${esc(t('tileNew'))}</h2><p>${esc(t('replaceSetup'))}</p><div class="row"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="start" data-ok="1">${esc(t('yes'))}</button></div>`);
+      sheet(); ui = { step: 1, p: { name: '', mode: '' }, fresh: true }; return go('setup');
+    case 'sample': return startSample(false);
+    case 'sampleyes': return startSample(true);
+    case 'addmeds': return needProfileThen(() => { ui = {}; draft = null; go('add'); });
     case 'addlang': return addLanguage();
     case 'dolang': return doLanguage();
     case 'closesheet': return sheet();
     case 's1': ui.p.name = document.getElementById('pname').value.trim(); if (!ui.p.name) return document.getElementById('pname').focus(); ui.step = 2; return render();
     case 's2': ui.step = 3; return render();
     case 'sback': ui.step = Math.max(1, (ui.step || 1) - 1); return render();
-    case 's3': S.profile = { name: ui.p.name, mode: ui.p.mode }; S.sample = false; save(); ui = {}; return go('add');
+    case 's3': { const keepLang = S.lang, keepLangs = S.langs, keepTr = S.tr; if (S.sample || ui.fresh) { S = blank(); S.lang = keepLang; S.langs = keepLangs; S.tr = keepTr; S.seenIntro = true; }
+      S.profile = { name: ui.p.name, mode: ui.p.mode }; S.sample = false; save(); ui = {}; draft = null; return go('add'); }
+    case 'samplemode': ui = { sampleMode: true }; return render();
+    case 'choose': ui = {}; return render();
+    case 'readsamplephoto': return readSamplePhoto();
     case 'paste': ui.paste = true; ui.err = ''; return render();
     case 'pasteback': ui.paste = false; return render();
     case 'readtext': { const v = document.getElementById('ptext').value.trim(); ui.text = v; if (!v) return; return readPrescription({ text: v }); }
-    case 'usesample': ui.text = SAMPLE_TEXT; return readPrescription({ text: SAMPLE_TEXT });
-    case 'samplephoto': return sampleTextOrPhoto();
+    case 'usesample': ui.sampleMode = false; ui.text = SAMPLE_TEXT; return readPrescription({ text: SAMPLE_TEXT });
     case 'manual': draft = { meds: [emptyMed()] }; ui = { edit: 0 }; return go('check');
     case 'editmed': ui.edit = +b.dataset.i; return render();
     case 'donemed': readForm(+b.dataset.i); draft.meds[+b.dataset.i]._ok = true; draft.meds[+b.dataset.i].confidence = 'high'; ui.edit = null; return render();
@@ -484,15 +550,16 @@ document.addEventListener('click', e => {
       if (ui.edit != null) readForm(ui.edit);
       const st = today();
       for (const m of draft.meds) { const { _ok, confidence, ...clean } = m; if (!clean.name) continue; S.meds.push({ ...clean, id: 'm' + Math.random().toString(36).slice(2, 8), start: st }); }
-      draft = null; ui = {}; save(); toast('✓ ' + t('saved')); return go('today');
+      draft = null; ui = {}; save(); return go('done');
     }
-    case 'took': logDose(k, { s: 'taken' }); chime(); toast('✓ ' + t('taken')); return render();
+    case 'carefromdone': ui = { editCare: true }; return go('care');
+    case 'took': logDose(k, { s: 'taken' }); celebrate(); return render();
     case 'given': return pickPerson(k);
-    case 'givenby': logDose(k, { s: 'given', by: b.dataset.who }); sheet(); chime(); toast('✓ ' + t('givenBy', { who: b.dataset.who })); return render();
+    case 'givenby': logDose(k, { s: 'given', by: b.dataset.who }); sheet(); celebrate(t('givenBy', { who: b.dataset.who })); return render();
     case 'skip': return pickSkip(k);
     case 'doskip': logDose(k, { s: 'skipped', why: b.dataset.why }); sheet(); return render();
     case 'speak': return speak(b.dataset.say);
-    case 'prn': { const d = today(); S.prn[d] = S.prn[d] || {}; (S.prn[d][b.dataset.id] = S.prn[d][b.dataset.id] || []).push(Date.now()); save(); toast('✓ ' + t('taken')); return render(); }
+    case 'prn': { const d = today(); S.prn[d] = S.prn[d] || {}; (S.prn[d][b.dataset.id] = S.prn[d][b.dataset.id] || []).push(Date.now()); save(); celebrate(); return render(); }
     case 'removemed': S.meds = S.meds.filter(m => m.id !== b.dataset.id); save(); return render();
     case 'ics': return downloadICS();
     case 'editcare': ui.editCare = true; return render();
@@ -501,12 +568,12 @@ document.addEventListener('click', e => {
     case 'savecare': collectCare(); S.care.contacts = S.care.contacts.filter(c => c.name || c.phone); ui.editCare = false; save(); toast('✓ ' + t('saved')); return render();
     case 'alarm': return alarmOn();
     case 'alarmoff': alarmOff(); return render();
-    case 'back': alarmOff(); return history.length > 1 ? history.back() : go('today');
     case 'savesettings': S.profile.name = document.getElementById('sn').value.trim() || S.profile.name; save(); toast('✓ ' + t('saved')); return go('today');
-    case 'clear': if (confirmBox()) { localStorage.removeItem(KEY); S = blank(); draft = null; ui = {}; go('welcome'); } return;
+    case 'clear': return confirmClear();
+    case 'doclear': { if ((document.getElementById('cd')?.value || '').trim().toUpperCase() !== 'DELETE') return document.getElementById('cd').focus();
+      localStorage.removeItem(KEY); S = blank(); S.seenIntro = true; save(); draft = null; ui = {}; sheet(); return go('home'); }
   }
 });
-function confirmBox() { return window.confirm(t('clearConfirm')); }
 function collectCare() {
   document.querySelectorAll('[data-c]').forEach(el => { S.care[el.dataset.c] = el.value.trim(); });
   document.querySelectorAll('[data-cn]').forEach(el => { S.care.contacts[+el.dataset.cn].name = el.value.trim(); });
@@ -522,6 +589,6 @@ setInterval(() => {
   if (!S.profile || !S.meds.length) return;
   for (const d of dosesFor(today())) if (statusOf(d) === 'dueNow' && !chimed.has(today() + d.key)) { chimed.add(today() + d.key); chime(); if (route() === 'today') render(); }
 }, 20000);
-setInterval(() => { if (route() === 'today' || route() === 'family') render(); }, 60000);
+setInterval(() => { if (['today', 'family', 'home'].includes(route()) && document.getElementById('sheet').hidden) render(); }, 60000);
 
 render();

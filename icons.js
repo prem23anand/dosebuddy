@@ -1,0 +1,56 @@
+// DoseBuddy's own outline icon set: thin dark strokes, flat, rounded ends. All 24×24.
+const P = {
+  home: '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/>',
+  back: '<path d="M15 5 8 12l7 7"/>',
+  chev: '<path d="m9 5 7 7-7 7"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+  alert: '<path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5M12 17.2v.3"/>',
+  camera: '<path d="M3.5 8h3.5L9 5h6l2 3h3.5v11h-17z"/><circle cx="12" cy="13" r="3.5"/>',
+  image: '<rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m20.5 16-5-5-8.5 8.5"/>',
+  keyboard: '<rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.5M9.5 10h.5M13 10h.5M16.5 10h1M6 13.5h.5M9.5 13.5h5M17.5 13.5h.5"/>',
+  pen: '<path d="M4 20h4.5L19.5 9 15 4.5 4 15.5z"/><path d="m13.5 6 4.5 4.5"/>',
+  sparkle: '<path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z"/><path d="M19 15.5c.25 1.5 1 2.25 2.5 2.5-1.5.25-2.25 1-2.5 2.5-.25-1.5-1-2.25-2.5-2.5 1.5-.25 2.25-1 2.5-2.5z"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  checkc: '<circle cx="12" cy="12" r="9"/><path d="m7.5 12.3 3 3 6-6"/>',
+  speaker: '<path d="M4 9.5v5h4l5 4v-13l-5 4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+  skip: '<circle cx="12" cy="12" r="9"/><path d="M8 12h8"/>',
+  phone: '<path d="M5 3.5h4l2 5-2.5 1.5a11 11 0 0 0 5.5 5.5l1.5-2.5 5 2v4a1.5 1.5 0 0 1-1.5 1.5A17 17 0 0 1 3.5 5 1.5 1.5 0 0 1 5 3.5z"/>',
+  bell: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15z"/><path d="M10 21h4"/>',
+  cal: '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  plate: '<circle cx="12" cy="12.5" r="7.5"/><circle cx="12" cy="12.5" r="4"/><path d="M3 4v4.5M5 4v4.5M4 8.5V20M21 4c-1.5 0-2 2-2 4.5h2V20"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/>',
+  userplus: '<circle cx="10" cy="8" r="4"/><path d="M3 20.5a7 7 0 0 1 12.5-4.3M18.5 14v6M15.5 17h6"/>',
+  hands: '<path d="M12 9.2c-1.4-1.9-4.6-1.4-4.6 1.1 0 2.1 4.6 4.9 4.6 4.9s4.6-2.8 4.6-4.9c0-2.5-3.2-3-4.6-1.1z"/><path d="M2.5 15.5H6l3.5 3H16a1.8 1.8 0 0 0 0-3.6"/>',
+  family: '<circle cx="8.5" cy="8" r="3.2"/><circle cx="17" cy="9.2" r="2.6"/><path d="M2.5 20a6 6 0 0 1 12 0M14.5 20a4.5 4.5 0 0 1 7.2-3.4"/>',
+  pills: '<rect x="2.8" y="8.6" width="18.4" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="m10.3 8 3.9 5.7"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/><path d="M7.5 12h2.2l1.2-2.3 1.8 4.5 1.1-2.2h2.7"/>',
+  clip: '<rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="M12 9.5v6M9 12.5h6"/>',
+  clipcheck: '<rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="m8.8 13 2.3 2.3 4.2-4.6"/>',
+  steth: '<path d="M6 3.5v5a4 4 0 0 0 8 0v-5"/><path d="M10 12.5v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="10.5" r="2"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.5 2"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  trash: '<path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/>',
+  share: '<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>',
+  tap: '<path d="M9 11V5.5a1.6 1.6 0 0 1 3.2 0V11M12.2 10V8.6a1.6 1.6 0 0 1 3.2 0V11M15.4 10.5a1.6 1.6 0 0 1 3.2 0v3.5A7 7 0 0 1 11.6 21h-.4a6 6 0 0 1-5-2.7L3.6 14.5a1.6 1.6 0 0 1 2.6-1.9L9 15.5"/><path d="M5 4.5 3.5 3M12 1.5V3"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/>',
+  /* times of day */
+  morning: '<path d="M2.5 19h19"/><path d="M6.5 19a5.5 5.5 0 0 1 11 0"/><path d="M12 9.5V6.5M9.5 4.5 12 2l2.5 2.5M4.4 12.2l1.8 1.3M19.6 12.2l-1.8 1.3"/>',
+  afternoon: '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/>',
+  evening: '<path d="M2.5 19h19"/><path d="M6.5 19a5.5 5.5 0 0 1 11 0"/><path d="M12 2v4M9.5 4 12 6.5 14.5 4M4.4 12.2l1.8 1.3M19.6 12.2l-1.8 1.3"/>',
+  night: '<path d="M19.5 14.5A8 8 0 1 1 9.5 4.5a6.3 6.3 0 0 0 10 10z"/><path d="M17 3.5v3M15.5 5h3"/>',
+  /* medicine types */
+  tablet: '<ellipse cx="12" cy="9.5" rx="8" ry="4"/><path d="M4 9.5V14c0 2.2 3.6 4 8 4s8-1.8 8-4V9.5"/><path d="M9 9.5h6"/>',
+  capsule: '<rect x="2.8" y="8.5" width="18.4" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="m10.2 8 3.8 5.8"/>',
+  syrup: '<path d="M9.5 2.5h5v3l2.5 3.5v11a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 20V9l2.5-3.5z"/><path d="M7 12.5h10M9.5 2.5h5"/>',
+  powder: '<path d="M6 4.5 7.5 3l1.5 1.5L10.5 3 12 4.5 13.5 3 15 4.5 16.5 3 18 4.5V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><path d="M9 10h6M9 13.5h6"/>',
+  cream: '<path d="M8 6h8l-1.2 13a2 2 0 0 1-2 1.8h-1.6a2 2 0 0 1-2-1.8z"/><path d="M9.5 2.5h5V6h-5z"/><path d="M8.6 11h6.8"/>',
+  drops: '<path d="M12 3c3.2 4.5 6 7.7 6 11.2a6 6 0 0 1-12 0C6 10.7 8.8 7.5 12 3z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>',
+  inhaler: '<path d="M8.5 2.5h5.5v9h3a1 1 0 0 1 1 1v6a3 3 0 0 1-3 3h-5.5a1 1 0 0 1-1-1z"/><path d="M8.5 7h5.5"/>',
+  injection: '<path d="m17.5 2.5 4 4M19.5 4.5 10 14l-4-4 9.5-9.5"/><path d="m13 7 1.5 1.5M10.5 9.5 12 11M8 12l-4.5 4.5 4 4L12 16M2.5 21.5l2.5-2.5"/>',
+  patch: '<rect x="3" y="7" width="18" height="10" rx="3"/><rect x="9" y="9.5" width="6" height="5" rx="1"/><path d="M5.5 10v.2M5.5 14v.2M18.5 10v.2M18.5 14v.2"/>',
+  other: '<circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/>'
+};
+export function icon(name, size = 24, extra = '') {
+  return `<svg class="ico" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${extra}>${P[name] || P.other}</svg>`;
+}
+export const logo = (inv) => `<svg viewBox="0 0 100 100" aria-hidden="true" class="logo"><g transform="rotate(-35 50 50)"><rect x="18" y="33" width="64" height="34" rx="17" fill="${inv ? '#fff' : '#0c3a40'}"/><path d="M50 33H65a17 17 0 0 1 0 34H50Z" fill="#e8794a"/><circle cx="35" cy="47" r="2.6" fill="${inv ? '#0c3a40' : '#fff'}"/><circle cx="43" cy="47" r="2.6" fill="${inv ? '#0c3a40' : '#fff'}"/><path d="M33.5 54q5.5 5 11 0" stroke="${inv ? '#0c3a40' : '#fff'}" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></svg>`;
