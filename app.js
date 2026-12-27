@@ -34,6 +34,7 @@ const EXTRA = {
     reportTitle: 'Doctor visit summary', reportSub: 'AI writes a short summary to show the doctor', lastN: 'Last {n} days', writeAI: 'Write summary with AI', writing: 'AI is writing the summary…',
     mention: 'To mention to the doctor', share: 'Share', print: 'Print', copied: 'Copied', reportNote: 'Written by AI from the doses recorded in DoseBuddy. It is not medical advice.', doseRecord: 'Dose record', noRecords: 'No doses recorded in this period yet.',
     stockQ: 'How many are left now? (optional, for refill reminders)', stockLeft: '{n} left · about {d} days', refillSoon: 'Refill soon: {med} — about {d} days left', remindAgain: 'Reminder: {med} at {time} is not marked yet',
+    tileProfile: 'Add patient profile', tileProfileSub: 'Start here: name, photo, who gives the medicine', addPatient: 'Add another patient', addPatientSub: 'Mother, father or anyone you care for', noPatients: 'No patients yet. Add your first patient profile to begin.', demoHead: 'Demo', demoBadge: 'Made-up patient', removeDemo: 'Remove demo', whoFor: 'Who are these medicines for?', addMedsFor: 'Add medicines for {name}', editProfile: 'Edit profile', patientsHead: 'Your patients',
     medPhoto: 'Photo of the tablet or strip (optional)', addPhoto: 'Add photo', changePhoto: 'Change photo', removePhoto: 'Remove photo', personPhoto: 'Photo of {name} (optional)', photoHelp: 'Helps everyone pick the right medicine.', photoFull: 'This phone is out of space for more photos.', savedOnPhone: 'Saved only on this phone. Nobody else can see it.'
   },
   ta: {
@@ -57,6 +58,7 @@ const EXTRA = {
     reportTitle: 'மருத்துவர் சந்திப்புச் சுருக்கம்', reportSub: 'மருத்துவரிடம் காட்ட AI சிறு சுருக்கம் எழுதும்', lastN: 'கடந்த {n} நாட்கள்', writeAI: 'AI மூலம் சுருக்கம் எழுது', writing: 'AI சுருக்கம் எழுதுகிறது…',
     mention: 'மருத்துவரிடம் சொல்ல வேண்டியவை', share: 'பகிர்', print: 'அச்சிடு', copied: 'நகலெடுக்கப்பட்டது', reportNote: 'DoseBuddy-இல் பதிவான மருந்துகளிலிருந்து AI எழுதியது. இது மருத்துவ ஆலோசனை அல்ல.', doseRecord: 'மருந்துப் பதிவு', noRecords: 'இந்தக் காலத்தில் இன்னும் பதிவுகள் இல்லை.',
     stockQ: 'இப்போது எத்தனை மீதம் உள்ளன? (விருப்பம், மீண்டும் வாங்க நினைவூட்ட)', stockLeft: '{n} மீதம் · சுமார் {d} நாட்கள்', refillSoon: 'விரைவில் வாங்கவும்: {med} — சுமார் {d} நாட்கள் மட்டுமே', remindAgain: 'நினைவூட்டல்: {time} {med} இன்னும் குறிக்கப்படவில்லை',
+    tileProfile: 'நோயாளி சுயவிவரம் சேர்க்கவும்', tileProfileSub: 'இங்கே தொடங்குங்கள்: பெயர், படம், மருந்து கொடுப்பவர்', addPatient: 'இன்னொரு நோயாளியைச் சேர்க்கவும்', addPatientSub: 'அம்மா, அப்பா அல்லது நீங்கள் கவனிக்கும் எவரும்', noPatients: 'இன்னும் நோயாளிகள் இல்லை. தொடங்க முதல் நோயாளி சுயவிவரத்தைச் சேர்க்கவும்.', demoHead: 'டெமோ', demoBadge: 'கற்பனை நோயாளி', removeDemo: 'டெமோவை நீக்கு', whoFor: 'இந்த மருந்துகள் யாருக்கு?', addMedsFor: '{name} அவர்களுக்கு மருந்துகளைச் சேர்க்கவும்', editProfile: 'சுயவிவரத்தைத் திருத்து', patientsHead: 'உங்கள் நோயாளிகள்',
     medPhoto: 'மாத்திரை அல்லது அட்டையின் படம் (விருப்பம்)', addPhoto: 'படம் சேர்', changePhoto: 'படத்தை மாற்று', removePhoto: 'படத்தை நீக்கு', personPhoto: '{name} அவர்களின் படம் (விருப்பம்)', photoHelp: 'சரியான மருந்தை எடுக்க அனைவருக்கும் உதவும்.', photoFull: 'இந்த போனில் மேலும் படங்களுக்கு இடம் இல்லை.', savedOnPhone: 'இந்த போனில் மட்டுமே சேமிக்கப்படும். வேறு யாரும் பார்க்க முடியாது.'
   },
   hi: {
@@ -80,6 +82,7 @@ const EXTRA = {
     reportTitle: 'डॉक्टर विज़िट सारांश', reportSub: 'डॉक्टर को दिखाने के लिए AI छोटा सारांश लिखता है', lastN: 'पिछले {n} दिन', writeAI: 'AI से सारांश लिखें', writing: 'AI सारांश लिख रहा है…',
     mention: 'डॉक्टर को बताने लायक बातें', share: 'शेयर करें', print: 'प्रिंट करें', copied: 'कॉपी हो गया', reportNote: 'DoseBuddy में दर्ज खुराकों से AI ने लिखा। यह चिकित्सा सलाह नहीं है।', doseRecord: 'खुराक रिकॉर्ड', noRecords: 'इस अवधि में अभी कोई रिकॉर्ड नहीं।',
     stockQ: 'अभी कितनी बची हैं? (वैकल्पिक, दोबारा खरीदने की याद के लिए)', stockLeft: '{n} बची · लगभग {d} दिन', refillSoon: 'जल्द खरीदें: {med} — लगभग {d} दिन बचे', remindAgain: 'याद दिलाना: {time} की {med} अभी दर्ज नहीं हुई',
+    tileProfile: 'मरीज़ की प्रोफ़ाइल जोड़ें', tileProfileSub: 'यहाँ से शुरू करें: नाम, फ़ोटो, दवा कौन देगा', addPatient: 'एक और मरीज़ जोड़ें', addPatientSub: 'माँ, पिता या जिनकी आप देखभाल करते हैं', noPatients: 'अभी कोई मरीज़ नहीं। शुरू करने के लिए पहली प्रोफ़ाइल जोड़ें।', demoHead: 'डेमो', demoBadge: 'काल्पनिक मरीज़', removeDemo: 'डेमो हटाएँ', whoFor: 'ये दवाएँ किसके लिए हैं?', addMedsFor: '{name} के लिए दवाएँ जोड़ें', editProfile: 'प्रोफ़ाइल बदलें', patientsHead: 'आपके मरीज़',
     medPhoto: 'गोली या पत्ते की फ़ोटो (वैकल्पिक)', addPhoto: 'फ़ोटो जोड़ें', changePhoto: 'फ़ोटो बदलें', removePhoto: 'फ़ोटो हटाएँ', personPhoto: '{name} की फ़ोटो (वैकल्पिक)', photoHelp: 'सही दवा पहचानने में सबकी मदद करती है।', photoFull: 'इस फ़ोन में और फ़ोटो के लिए जगह नहीं है।', savedOnPhone: 'सिर्फ़ इसी फ़ोन पर सेव है। कोई और नहीं देख सकता।'
   }
 };
@@ -254,6 +257,7 @@ window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); d
 
 function render() {
   const r = route();
+  { const had = S.active; pruneDemo(r); if (had && S.active !== had) draft = null; }
   const screens = { intro, home, welcome: home, setup, add, check, done: doneView, today: todayView, family, meds: medsView, care, help, settings, report: reportView };
   const fn = screens[r] || home;
   document.documentElement.lang = loc().slice(0, 2);
@@ -289,23 +293,34 @@ function intro() {
   <div class="stack">${i < 2 ? `<button class="btn primary" data-act="intronext">${esc(t('next'))}${icon('chev', 26)}</button>` : `<button class="btn primary" data-act="introdone">${esc(t('getStarted'))}</button>`}
   <button class="linkbtn" data-act="introdone">${esc(t('skipIntro'))}</button></div></div>`;
 }
+const realPeople = () => peopleList().filter(([, p]) => !p.sample);
+const demoPeople = () => peopleList().filter(([, p]) => p.sample);
+function dropPerson(id) { sync(); delete S.people[id]; if (S.active === id) { Object.assign(S, blankPerson()); S.active = null; const next = realPeople()[0] || peopleList()[0]; if (next) switchTo(next[0]); } save(); }
+function pruneDemo(r) { // an unfinished demo leaves nothing behind
+  if (['add', 'check', 'setup'].includes(r) || draft) return;
+  for (const [id, p] of demoPeople()) if (!p.meds.length) dropPerson(id);
+}
 function personCard(id, p) {
   const { done, total, nd } = progress(p), on = id === S.active;
   const sub = !p.meds.length ? t('noMeds') : nd ? t('continueSub', { time: fmtTime(nd.time), med: nd.med.name }) : t('allDoneShort');
-  return `<button class="tile wide ${on ? 'dark' : ''}" data-person="${id}">${avatar(p.profile, 58)}<span class="t"><b>${esc(p.profile.name)}${p.sample ? ` <span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</b><span class="s">${esc(sub)}</span>${total ? `<span class="s">${esc(t('progressDone', { done, total }))}</span>` : ''}</span>${total ? ringSvg(done, total, 60) : ''}<span class="go">${icon('chev', 26)}</span></button>`;
+  return `<button class="tile wide ${on && !p.sample ? 'dark' : ''} ${p.sample ? 'demo' : ''}" data-person="${id}">${avatar(p.profile, 58)}<span class="t"><b>${esc(p.profile.name)}${p.sample ? ` <span class="badge">${esc(t('demoBadge'))}</span>` : ''}</b><span class="s">${esc(sub)}</span>${total ? `<span class="s">${esc(t('progressDone', { done, total }))}</span>` : ''}</span>${total ? ringSvg(done, total, 60) : ''}<span class="go">${icon('chev', 26)}</span></button>`;
 }
 function home() {
-  const people = peopleList();
+  const people = peopleList(), real = realPeople(), demo = demoPeople();
   const tiles = [];
-  if (!people.length) tiles.push(tile('data-act="start"', 'userplus', t('tileSetup'), t('tileSetupSub'), 'hi'));
-  else tiles.push(tile('data-act="addmeds"', 'clip', t('addFor', { name: S.profile?.name || '' }), t('tileAddSub'), 'hi'));
-  tiles.push(tile('data-act="sample"', 'sparkle', t('tileDemo'), t('tileDemoSub')));
-  if (people.length) tiles.push(tile('data-act="start"', 'userplus', t('addPerson'), t('addPersonSub')));
+  if (!real.length) tiles.push(tile('data-act="start"', 'userplus', t('tileProfile'), t('tileProfileSub'), 'hi wide'));
+  else {
+    const who = S.sample ? real[0][1].profile : S.profile;
+    tiles.push(tile('data-act="addmeds"', 'clip', t('addMedsFor', { name: who?.name || '' }), t('tileAddSub'), 'hi'));
+    tiles.push(tile('data-act="start"', 'userplus', t('addPatient'), t('addPatientSub')));
+  }
+  if (!demo.length) tiles.push(tile('data-act="sample"', 'sparkle', t('tileDemo'), t('tileDemoSub')));
   tiles.push(tile('data-act="how"', 'clipcheck', t('tileHow'), t('tileHowSub')));
-  if (people.length) tiles.push(tile('data-go="settings"', 'gear', t('tileSettings'), t('tileSettingsSub')));
+  if (real.length) tiles.push(tile('data-go="settings"', 'gear', t('tileSettings'), t('tileSettingsSub')));
   return `<section class="homehero">${logo(false)}<div><h1>${esc(greeting())}</h1><p>${esc(t('tagline'))}</p></div></section>
-  ${people.length ? `<h2 style="margin-top:4px">${esc(t('whoCaring'))}</h2><div class="stack" style="margin-bottom:18px">${people.map(([id, p]) => personCard(id, p)).join('')}</div>` : ''}
-  <div class="tiles">${tiles.join('')}</div>${people.length ? `<p class="note" style="margin-top:16px">${icon('heart', 22)}${esc(t('savedOnPhone'))}</p>` : ''}${langPills()}`;
+  ${real.length ? `<h2 style="margin-top:4px">${esc(t('whoCaring'))}</h2><div class="stack" style="margin-bottom:18px">${real.map(([id, p]) => personCard(id, p)).join('')}</div>` : `<p class="lead" style="margin:4px 0 14px">${esc(t('noPatients'))}</p>`}
+  <div class="tiles">${tiles.join('')}</div>
+  ${demo.length ? `<h2 style="margin-top:22px">${esc(t('demoHead'))}</h2><div class="stack">${demo.map(([id, p]) => `<div class="demowrap">${personCard(id, p)}<button class="btn soft small" data-act="rmdemo" data-id="${id}">${icon('trash', 20)}${esc(t('removeDemo'))}</button></div>`).join('')}</div>` : ''}${people.length ? `<p class="note" style="margin-top:16px">${icon('heart', 22)}${esc(t('savedOnPhone'))}</p>` : ''}${langPills()}`;
 }
 function setup() {
   const st = ui.step || 1, p = ui.p || (ui.p = { name: '', mode: '' });
@@ -376,7 +391,8 @@ function doneView() {
 }
 function todayView() {
   if (!S.profile) return home();
-  if (!S.meds.length) return `<h1>${esc(t('noMeds'))}</h1><div class="tiles">${tile('data-act="addmeds"', 'clip', t('tileAdd'), t('tileAddSub'), 'hi')}${tile('data-act="sample"', 'sparkle', t('tileSample'), t('tileSampleSub'))}</div>`;
+  if (!S.meds.length) return `<div class="todayhead">${avatar(S.profile, 72)}<div style="flex:1;min-width:0"><h1 style="margin:0">${esc(S.profile.name)}</h1><p class="muted" style="margin:2px 0 0">${esc(t('noMeds'))}</p></div></div>
+    <div class="tiles">${tile('data-act="addmeds"', 'clip', t('addMedsFor', { name: S.profile.name }), t('tileAddSub'), 'hi wide')}${S.sample ? '' : tile('data-go="settings"', 'pen', t('editProfile'), t('tileSettingsSub'), 'wide')}${tile('data-go="care"', 'steth', t('careTitle'), '', 'wide')}</div>`;
   const { done, total, list } = progress(), nd = nextDose(list), p = S.profile;
   const nudge = !(S.care.contacts || []).some(c => c.phone) ? `<div class="banner">${icon('phone', 28)}<span class="small">${esc(t('careNudge'))}</span><button class="btn primary" data-act="carefromdone">${esc(t('addNow'))}</button></div>` : '';
   let card;
@@ -635,13 +651,19 @@ function readForm(i) {
   const m = draft.meds[i];
   root.querySelectorAll('[data-f]').forEach(el => { const f = el.dataset.f; m[f] = el.type === 'checkbox' ? el.checked : el.type === 'number' ? (f === 'stock' && el.value === '' ? null : Number(el.value || 0)) : el.value.trim(); });
 }
-function needProfileThen(next) { if (S.profile) return next(); ui = { step: 1, then: 'add' }; go('setup'); }
+function needProfileThen(next) {
+  if (S.profile && !S.sample) return next();
+  const real = realPeople();
+  if (!real.length) { ui = { step: 1, then: 'add' }; return go('setup'); }
+  if (real.length === 1) { switchTo(real[0][0]); return next(); }
+  sheet(`<h2>${esc(t('whoFor'))}</h2><div class="stack">${real.map(([id, p]) => personCard(id, p).replace('data-person=', 'data-then="add" data-person=')).join('')}</div>`);
+}
 
 document.addEventListener('click', e => {
   const cm = e.target.closest('[data-calmark]'); if (cm) { setTimeout(() => { cm.innerHTML = icon('check', 24) + esc(t('calDone')); cm.classList.replace('go', 'soft'); }, 400); return; }
   const b = e.target.closest('button,[data-go]'); if (!b || b.tagName === 'LABEL') return;
   if (b.dataset.go) { return go(b.dataset.go); }
-  if (b.dataset.person) { switchTo(b.dataset.person); sheet(); ui = {}; return go(S.meds.length ? 'today' : 'add'); }
+  if (b.dataset.person) { switchTo(b.dataset.person); sheet(); ui = {}; draft = null; return go(b.dataset.then === 'add' ? 'add' : 'today'); }
   if (b.dataset.lang) { S.lang = b.dataset.lang; save(); return render(); }
   if (b.dataset.rn) { ui.rn = +b.dataset.rn; return render(); }
   if (b.dataset.mode) { ui.p.mode = b.dataset.mode; return render(); }
@@ -657,6 +679,7 @@ document.addEventListener('click', e => {
     case 'start': sheet(); ui = { step: 1, p: { name: '', mode: '' } }; return go('setup');
     case 'sample': return startSample();
     case 'useown': return needProfileThen(() => { if (S.sample) { ui = { step: 1, p: { name: '', mode: '' } }; return go('setup'); } ui = {}; render(); });
+    case 'rmdemo': dropPerson(b.dataset.id); return render();
     case 'switch': return sheet(`<h2>${esc(t('switchPerson'))}</h2><div class="stack">${peopleList().map(([id, p]) => personCard(id, p)).join('')}<button class="btn soft" data-act="start">${icon('userplus', 24)}${esc(t('addPerson'))}</button></div>`);
     case 'cal': return calendarSheet();
     case 'writerep': return writeReport();

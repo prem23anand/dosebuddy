@@ -263,3 +263,9 @@ footer.foot{margin-top:28px;font-size:15px;color:var(--muted);text-align:center;
 /* keep the top bar fixed on every browser */
 .top{position:fixed;left:0;right:0;top:0}
 body{padding-top:calc(var(--toph,70px) + 4px)}
+
+/* demo patient: clearly separate from real patients */
+.tile.demo{background:#F6F8F8;border:2px dashed #C9D6D4}
+.demowrap{display:flex;flex-direction:column;gap:8px}
+.demowrap .btn.small{align-self:flex-end;width:auto;min-height:44px;font-size:16px;padding:8px 16px}
+.lead{font-size:18px;color:var(--muted)}
