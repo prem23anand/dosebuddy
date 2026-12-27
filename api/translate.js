@@ -1,4 +1,4 @@
-import { gemini, send } from './_gemini.js';
+import { gemini, send, LITE_MODELS } from './_gemini.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') return send(res, 405, { error: 'Use POST.' });
@@ -12,7 +12,7 @@ export default async function handler(req, res) {
 Use simple, warm, everyday words, in the language's own script. Keep {placeholders} exactly as they are. Keep medicine names, numbers and units like ml unchanged.
 Return languageName (the language's name in its own script) and speechCode (a BCP-47 code for text-to-speech, e.g. te-IN), and strings with the same keys.
 JSON:\n${JSON.stringify(src)}`;
-    const out = await gemini([{ text: prompt }], schema);
+    const out = await gemini([{ text: prompt }], schema, { models: LITE_MODELS, timeoutMs: 15000, budgetMs: 50000 });
     return send(res, 200, out);
   } catch (e) {
     return send(res, e.status && e.status < 600 ? e.status : 500, { error: e.message || 'Something went wrong.', tried: e.tried });
