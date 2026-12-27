@@ -274,7 +274,7 @@ function add() {
   const errHtml = ui.err ? `<p class="err" role="alert">${esc(ui.err)}</p>` : '';
   if (ui.busy) return steps(1) + `<h1>${esc(t('addMedsTitle'))}</h1>${ui.img ? `<img class="preview" src="${ui.img}" alt="">` : ''}<div class="busy"><span class="spin"></span><span>${esc(t('reading'))}<br><span class="small muted">${esc(t('readingWait'))}</span></span></div>`;
   if (ui.sampleMode) return steps(1) + `<h1>${esc(t('samplePreviewT'))}</h1><p class="lead">${esc(t('samplePreview'))}</p>${errHtml}
-    <img class="preview" src="assets/sample-prescription.jpg" alt="${esc(t('samplePreviewT'))}">
+    <img class="preview" src="assets/sample-prescription.jpg" width="675" height="900" alt="${esc(t('samplePreviewT'))}">
     <div class="stack"><button class="btn primary" data-act="readsamplephoto">${icon('sparkle', 26)}${esc(t('readAI'))}</button>
     <button class="linkbtn" data-act="usesample">${esc(t('readTyped'))}</button><button class="linkbtn" data-act="choose">${esc(t('orChoose'))}</button></div>`;
   if (ui.paste) return steps(1) + `<h1>${esc(t('pasteBtn'))}</h1>${errHtml}<textarea class="in" id="ptext" placeholder="${esc(t('pastePh'))}" aria-label="${esc(t('pasteBtn'))}">${esc(ui.text || '')}</textarea>
@@ -435,6 +435,7 @@ function startDraft(out, notice) {
 }
 async function onFile(input) {
   const file = input.files?.[0]; if (!file) return;
+  ui = { busy: true }; render();
   const img = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); });
   const el = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.src = img; });
   const max = 1600, k = Math.min(1, max / Math.max(el.width, el.height));
@@ -444,10 +445,11 @@ async function onFile(input) {
   readPrescription({ image: url.split(',')[1], mime: 'image/jpeg' });
 }
 async function readSamplePhoto() {
+  ui = { busy: true, img: 'assets/sample-prescription.jpg' }; render();
   try {
     const blob = await (await fetch('assets/sample-prescription.jpg')).blob();
     const url = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(blob); });
-    ui.img = url; ui.sampleMode = false; readPrescription({ image: url.split(',')[1], mime: 'image/jpeg', sample: true });
+    ui.sampleMode = false; readPrescription({ image: url.split(',')[1], mime: 'image/jpeg', sample: true });
   } catch { ui.sampleMode = false; readPrescription({ text: SAMPLE_TEXT }); }
 }
 function startSample(confirmed) {
