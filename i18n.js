@@ -158,7 +158,7 @@ export const BASE = {
 
 export const LANGS = {
   en: { name: 'English', speech: 'en-IN', strings: BASE },
-  ta: { name: 'தமிழ்', speech: 'ta-IN', strings: {
+  ta: { name: 'தமிழ்', en: 'Tamil', speech: 'ta-IN', strings: {
     tagline: 'ஒவ்வொரு மருந்தும், சரியான நேரத்தில். ஒன்றாக.',
     welcomeLead: 'வயதான பெற்றோரைக் கவனிக்கும் குடும்பங்களுக்கான எளிய மருந்து உதவியாளர்.',
     setupBtn: 'என் பெற்றோருக்கு அமைக்கவும்',
@@ -204,7 +204,7 @@ export const LANGS = {
     safety: 'DoseBuddy நினைவூட்ட உதவுகிறது. எப்போதும் உங்கள் மருத்துவர் அல்லது மருந்தாளரின் ஆலோசனையைப் பின்பற்றவும்.', privacy: 'எல்லாம் இந்த போனிலேயே இருக்கும். பதிவு தேவையில்லை.',
     sampleBadge: 'மாதிரி நோயாளி', history: 'கடந்த 7 நாட்கள்', addMore: '+ மருந்துகளைச் சேர்க்கவும்'
   } },
-  hi: { name: 'हिन्दी', speech: 'hi-IN', strings: {
+  hi: { name: 'हिन्दी', en: 'Hindi', speech: 'hi-IN', strings: {
     tagline: 'हर खुराक, सही समय पर। साथ मिलकर।',
     welcomeLead: 'बुज़ुर्ग माता-पिता की देखभाल करने वाले परिवारों के लिए एक आसान दवा सहायक।',
     setupBtn: 'अपने माता-पिता के लिए सेट करें', sampleBtn: 'नमूना पर्चे के साथ आज़माएँ', sampleNote: 'नमूने में एक काल्पनिक मरीज़ है। साइन-अप की ज़रूरत नहीं।',

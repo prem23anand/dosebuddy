@@ -5,10 +5,10 @@ Object.assign(BASE, {
   sentence: '{verb} {qty}', spoons: '{n} spoons', u_tablet: 'tablet', u_tablets: 'tablets', u_half: 'half a tablet', u_capsule: 'capsule', u_capsules: 'capsules',
   u_ml: 'ml', u_sachet: 'sachet', u_drop: 'drop', u_drops: 'drops', u_puff: 'puff', u_puffs: 'puffs', u_unit: 'unit', u_units: 'units', u_patch: 'patch', u_layer: 'thin layer',
   modeLabel: 'Who gives the medicine', changeLang: 'Change language', parentName: 'Parent’s name', addContact: '+ Add a contact', sampleNum: 'Sample — add a real number', noMeds: 'No medicines yet.',
-  samplePhoto: 'Try the sample prescription photo', saved: 'Saved', checkFirst: 'Please check the cards marked “Please check” before saving.', aiOffline: 'AI is not reachable right now, so the ready-made sample is shown.'
+  samplePhoto: 'Try the sample prescription photo', readingWait: 'This takes about 10 seconds.', saved: 'Saved', checkFirst: 'Please check the cards marked “Please check” before saving.', aiOffline: 'AI is not reachable right now, so the ready-made sample is shown.'
 });
-Object.assign(LANGS.ta.strings, { sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு', modeLabel: 'மருந்தை யார் கொடுப்பார்', changeLang: 'மொழியை மாற்று', parentName: 'பெற்றோரின் பெயர்', addContact: '+ தொடர்பைச் சேர்', sampleNum: 'மாதிரி — உண்மையான எண்ணைச் சேர்க்கவும்', noMeds: 'இன்னும் மருந்துகள் இல்லை.', samplePhoto: 'மாதிரி மருந்துச்சீட்டுப் படத்தை முயற்சிக்கவும்', saved: 'சேமிக்கப்பட்டது', checkFirst: '“சரிபார்க்கவும்” என்று குறிக்கப்பட்டவற்றைச் சரிபார்க்கவும்.', aiOffline: 'AI இப்போது கிடைக்கவில்லை, எனவே தயாரான மாதிரி காட்டப்படுகிறது.' });
-Object.assign(LANGS.hi.strings, { sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत', modeLabel: 'दवा कौन देगा', changeLang: 'भाषा बदलें', parentName: 'माता/पिता का नाम', addContact: '+ संपर्क जोड़ें', sampleNum: 'नमूना — असली नंबर जोड़ें', noMeds: 'अभी कोई दवा नहीं।', samplePhoto: 'नमूना पर्चे की फ़ोटो आज़माएँ', saved: 'सेव हो गया', checkFirst: '“जाँच करें” वाले कार्ड पहले जाँच लें।', aiOffline: 'AI अभी उपलब्ध नहीं, इसलिए तैयार नमूना दिखाया गया है।' });
+Object.assign(LANGS.ta.strings, { sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு', modeLabel: 'மருந்தை யார் கொடுப்பார்', changeLang: 'மொழியை மாற்று', parentName: 'பெற்றோரின் பெயர்', addContact: '+ தொடர்பைச் சேர்', sampleNum: 'மாதிரி — உண்மையான எண்ணைச் சேர்க்கவும்', noMeds: 'இன்னும் மருந்துகள் இல்லை.', samplePhoto: 'மாதிரி மருந்துச்சீட்டுப் படத்தை முயற்சிக்கவும்', readingWait: 'இதற்கு சுமார் 10 விநாடிகள் ஆகும்.', saved: 'சேமிக்கப்பட்டது', checkFirst: '“சரிபார்க்கவும்” என்று குறிக்கப்பட்டவற்றைச் சரிபார்க்கவும்.', aiOffline: 'AI இப்போது கிடைக்கவில்லை, எனவே தயாரான மாதிரி காட்டப்படுகிறது.' });
+Object.assign(LANGS.hi.strings, { sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत', modeLabel: 'दवा कौन देगा', changeLang: 'भाषा बदलें', parentName: 'माता/पिता का नाम', addContact: '+ संपर्क जोड़ें', sampleNum: 'नमूना — असली नंबर जोड़ें', noMeds: 'अभी कोई दवा नहीं।', samplePhoto: 'नमूना पर्चे की फ़ोटो आज़माएँ', readingWait: 'इसमें लगभग 10 सेकंड लगते हैं।', saved: 'सेव हो गया', checkFirst: '“जाँच करें” वाले कार्ड पहले जाँच लें।', aiOffline: 'AI अभी उपलब्ध नहीं, इसलिए तैयार नमूना दिखाया गया है।' });
 
 /* ---------- state ---------- */
 const KEY = 'dosebuddy.v1';
@@ -131,7 +131,11 @@ function statusChip(d, day) {
 
 /* ---------- AI calls ---------- */
 async function api(path, body) {
-  const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const ac = new AbortController(); const timer = setTimeout(() => ac.abort(), 62000);
+  let r;
+  try { r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ac.signal }); }
+  catch (e) { throw new Error(e.name === 'AbortError' ? 'The AI took too long. Please try again.' : 'No internet connection.'); }
+  finally { clearTimeout(timer); }
   let j = {}; try { j = await r.json(); } catch {}
   if (!r.ok) throw new Error(j.error || `Error ${r.status}`);
   return j;
@@ -145,7 +149,7 @@ async function translateFreeText() {
   ui.translatingFree = true;
   try {
     const arr = [...need], strings = Object.fromEntries(arr.map((s, i) => ['k' + i, s]));
-    const out = await api('/api/translate', { language: lang().name, strings });
+    const out = await api('/api/translate', { language: lang().en || lang().name, strings });
     S.tr[S.lang] = S.tr[S.lang] || {};
     arr.forEach((s, i) => { if (out.strings?.['k' + i]) S.tr[S.lang][s] = out.strings['k' + i]; });
     save(); render();
@@ -228,7 +232,7 @@ function setup() {
   return head + `<h1>${esc(t('langQ'))}</h1>${langPills()}<div class="row" style="margin-top:8px"><button class="btn soft" data-act="sback">${esc(t('back'))}</button><button class="btn primary" data-act="s3">${esc(t('next'))}</button></div>`;
 }
 function add() {
-  if (ui.busy) return `<h1>${esc(t('addMedsTitle'))}</h1>${ui.img ? `<img class="preview" src="${ui.img}" alt="">` : ''}<div class="busy"><span class="spin"></span>${esc(t('reading'))}</div>`;
+  if (ui.busy) return `<h1>${esc(t('addMedsTitle'))}</h1>${ui.img ? `<img class="preview" src="${ui.img}" alt="">` : ''}<div class="busy"><span class="spin"></span><span>${esc(t('reading'))}<br><span class="small muted">${esc(t('readingWait'))}</span></span></div>`;
   const errHtml = ui.err ? `<p class="err" role="alert">${esc(ui.err)}</p>` : '';
   if (ui.paste) return `<h1>${esc(t('pasteBtn'))}</h1>${errHtml}<textarea class="in" id="ptext" placeholder="${esc(t('pastePh'))}" aria-label="${esc(t('pasteBtn'))}">${esc(ui.text || '')}</textarea>
     <div class="row" style="margin-top:14px"><button class="btn soft" data-act="pasteback">${esc(t('back'))}</button><button class="btn primary" data-act="readtext">${I.spark.replace('#E8794A', '#fff')}${esc(t('readAI'))}</button></div>`;
@@ -404,7 +408,7 @@ function loadSample() {
   S = blank(); S.lang = load().lang || 'en';
   S.profile = { name: 'Lakshmi', mode: 'self' }; S.sample = true;
   S.care = { doctor: 'Dr. S. Meena', hospital: 'Sunrise Clinic (sample)', phone: '', lastVisit: addDays(today(), -4), nextVisit: addDays(today(), 10), contacts: [{ name: 'Son – Ravi (sample)', phone: '' }], allergies: 'Penicillin (sample)', conditions: 'High blood pressure, diabetes (sample)', blood: 'B+' };
-  save(); ui = { text: SAMPLE_TEXT }; readPrescription({ text: SAMPLE_TEXT });
+  save(); ui = { text: SAMPLE_TEXT }; location.hash = '#/add'; readPrescription({ text: SAMPLE_TEXT });
 }
 function downloadICS() {
   const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DoseBuddy//EN', 'CALSCALE:GREGORIAN'];
@@ -428,7 +432,7 @@ async function doLanguage() {
   try {
     const out = await api('/api/translate', { language: name, strings: BASE });
     const code = 'x-' + name.toLowerCase().replace(/[^a-z]/g, '').slice(0, 12);
-    S.langs[code] = { name: out.languageName || name, speech: out.speechCode || 'en-IN', strings: { ...BASE, ...out.strings } };
+    S.langs[code] = { name: out.languageName || name, en: name, speech: out.speechCode || 'en-IN', strings: { ...BASE, ...out.strings } };
     S.lang = code; save(); sheet(); render(); toast('✓ ' + (out.languageName || name));
   } catch (e) { sheet(`<p class="err">${esc(e.message)}</p><button class="btn soft" data-act="closesheet">${esc(t('back'))}</button>`); }
 }
