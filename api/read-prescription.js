@@ -37,7 +37,7 @@ const schema = {
 
 const RULES = `You read a doctor's prescription (photo or text) for a family app that reminds an elderly parent to take medicines.
 Return every medicine you can see. Rules:
-- Copy medicine names and strengths exactly as written. Never invent a medicine, a dose, a time or a duration.
+- name: the medicine name only, without the strength or the form word (e.g. "Amlodipine", "Diclofenac gel"). strength: e.g. "5 mg", "1%". Copy them exactly as written. Never invent a medicine, a dose, a time or a duration.
 - type: tablet, capsule, syrup, powder (sachet), cream (also ointment, gel, lotion), drops (eye, ear, nose), inhaler, injection (also insulin), patch, or other.
 - amount + unit: e.g. 1 tablet, 0.5 tablet, 10 ml, 1 sachet, 2 drops, 2 puffs, 10 units, 1 patch. For cream use 1 and unit "thin layer".
 - area: where to apply or put it (e.g. "both knees", "each eye", "left ear"); empty if not relevant.
@@ -62,6 +62,7 @@ export default async function handler(req, res) {
     const out = await gemini(parts, schema);
     const meds = (out.medicines || []).map(m => ({
       ...m,
+      name: m.strength && m.name ? m.name.replace(new RegExp('\\s*' + m.strength.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*', 'i'), ' ').replace(/\s+/g, ' ').trim() : m.name,
       type: TYPES.includes(m.type) ? m.type : 'other',
       slots: (m.slots || []).filter(s => SLOTS.includes(s)),
       times: (m.times || []).filter(t => /^\d{1,2}:\d{2}$/.test(t))
