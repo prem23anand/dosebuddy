@@ -45,7 +45,7 @@ Return every medicine you can see. Rules:
 - slots: morning, afternoon, evening, night. times: exact times only if written (HH:MM, 24-hour).
 - days: course length in days if written (e.g. "x 5 days", "for 2 weeks" = 14, "1 month" = 30); 0 if ongoing or not written.
 - asNeeded true for SOS/PRN/"when required"; then put the daily maximum in maxPerDay if written.
-- confidence "low" if any part is hard to read, unclear or guessed. When unsure, leave the field empty rather than guessing.
+- confidence "low" if any part is hard to read, unclear or guessed, or if a strength or amount looks unusual for that medicine (for example an extra zero, such as 40000 mg instead of 400 mg). Handwritten numbers are easy to misread: check them twice. When unsure, leave the field empty rather than guessing.
 - notes: short extra instruction in plain English (e.g. "Shake well", "Do not crush"), else empty.
 If the input is not a prescription or has no medicines, return an empty medicines list.`;
 
