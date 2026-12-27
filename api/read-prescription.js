@@ -68,6 +68,6 @@ export default async function handler(req, res) {
     }));
     return send(res, 200, { patientName: out.patientName || '', doctorName: out.doctorName || '', medicines: meds });
   } catch (e) {
-    return send(res, e.status && e.status < 600 ? e.status : 500, { error: e.message || 'Something went wrong.' });
+    return send(res, e.status && e.status < 600 ? e.status : 500, { error: e.message || 'Something went wrong.', tried: e.tried });
   }
 }

@@ -15,6 +15,6 @@ JSON:\n${JSON.stringify(src)}`;
     const out = await gemini([{ text: prompt }], schema);
     return send(res, 200, out);
   } catch (e) {
-    return send(res, e.status && e.status < 600 ? e.status : 500, { error: e.message || 'Something went wrong.' });
+    return send(res, e.status && e.status < 600 ? e.status : 500, { error: e.message || 'Something went wrong.', tried: e.tried });
   }
 }
