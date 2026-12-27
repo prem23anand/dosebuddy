@@ -25,7 +25,14 @@ const EXTRA = {
     nextIn: 'Next dose in {t}', minutes: '{n} min', hoursMin: '{h} h {m} min', wellDone: 'Well done!', recorded: 'Saved for the family',
     tomorrowFirst: 'Tomorrow’s first dose: {time} · {med}', careNudge: 'Add a family phone number so the Help button can call them.', addNow: 'Add now',
     advanced: 'Advanced', typeDelete: 'To delete everything, type DELETE in capital letters.', deleteBtn: 'Delete everything', medsN: '{n} medicines',
-    replaceSample: 'This will replace the medicines saved on this phone with a sample. Continue?', replaceSetup: 'Setting up a new parent replaces the medicines saved on this phone. Continue?', yes: 'Yes, continue', parentLabel: 'Parent'
+    replaceSample: 'This will replace the medicines saved on this phone with a sample. Continue?', replaceSetup: 'Setting up a new parent replaces the medicines saved on this phone. Continue?', yes: 'Yes, continue', parentLabel: 'Parent',
+    whoCaring: 'Who are you caring for?', addPerson: 'Add another person', addPersonSub: 'Mother, father or anyone you care for', switchPerson: 'Switch person',
+    addFor: 'Add medicines for {name}', tileDemo: 'See a demo', tileDemoSub: 'Watch AI read a made-up prescription', tileSettings: 'Settings', tileSettingsSub: 'Name, language, who gives it',
+    readSample: 'Read this sample with AI', useOwn: 'Use my own prescription instead', addOwn: 'Now add your own parent', addOwnSub: 'Take a photo of their prescription',
+    removePerson: 'Remove {name} from this phone', removeConfirm: 'Remove {name} and all their medicines from this phone? This cannot be undone.',
+    calTitle: 'Add reminders to your calendar', calLead: 'Tap each button, then tap Save in Google Calendar. The reminder repeats every day.', calBtn: 'Add to Google Calendar', calOther: 'Other calendar apps (download file)', calDone: 'Added',
+    reportTitle: 'Doctor visit summary', reportSub: 'AI writes a short summary to show the doctor', lastN: 'Last {n} days', writeAI: 'Write summary with AI', writing: 'AI is writing the summary…',
+    mention: 'To mention to the doctor', share: 'Share', print: 'Print', copied: 'Copied', reportNote: 'Written by AI from the doses recorded in DoseBuddy. It is not medical advice.', doseRecord: 'Dose record', noRecords: 'No doses recorded in this period yet.'
   },
   ta: {
     sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு',
@@ -39,7 +46,14 @@ const EXTRA = {
     samplePreviewT: 'மாதிரி மருந்துச்சீட்டு', samplePreview: '72 வயது நோயாளிக்கான கற்பனை மருந்துச்சீட்டு. “AI மூலம் படிக்கவும்” என்பதைத் தட்டிப் பாருங்கள்.', readTyped: 'அல்லது எழுத்து வடிவத்தைப் படிக்கவும்', orChoose: 'அல்லது வேறு வழியைத் தேர்ந்தெடுக்கவும்',
     doneTitle: 'எல்லாம் தயார்!', doneLead: '{name} அவர்களின் மருந்துத் திட்டம் தயார்.', doneToday: 'இன்றைய பக்கத்திற்குச் செல்லவும்', doneTodaySub: 'அடுத்த மருந்தைப் பாருங்கள்', doneCare: 'மருத்துவர் மற்றும் அவசரத் தொடர்புகளைச் சேர்க்கவும்', doneCareSub: 'உதவி பொத்தான் குடும்பத்தை அழைக்க', doneCalSub: 'DoseBuddy மூடியிருந்தாலும் போனின் அலாரம் ஒலிக்கும்',
     nextIn: 'அடுத்த மருந்து {t}-இல்', minutes: '{n} நிமிடம்', hoursMin: '{h} மணி {m} நிமிடம்', wellDone: 'நன்று!', recorded: 'குடும்பத்திற்காகச் சேமிக்கப்பட்டது', tomorrowFirst: 'நாளை முதல் மருந்து: {time} · {med}', careNudge: 'உதவி பொத்தான் அழைக்க, குடும்பத் தொலைபேசி எண்ணைச் சேர்க்கவும்.', addNow: 'இப்போது சேர்',
-    advanced: 'மேம்பட்டவை', typeDelete: 'எல்லாவற்றையும் அழிக்க, DELETE என்று ஆங்கிலப் பெரிய எழுத்துகளில் எழுதவும்.', deleteBtn: 'எல்லாவற்றையும் அழி', medsN: '{n} மருந்துகள்', replaceSample: 'இந்த போனில் உள்ள மருந்துகள் மாதிரியால் மாற்றப்படும். தொடரவா?', replaceSetup: 'புதிய பெற்றோரை அமைத்தால், இந்த போனில் உள்ள மருந்துகள் மாற்றப்படும். தொடரவா?', yes: 'ஆம், தொடர்', parentLabel: 'பெற்றோர்'
+    advanced: 'மேம்பட்டவை', typeDelete: 'எல்லாவற்றையும் அழிக்க, DELETE என்று ஆங்கிலப் பெரிய எழுத்துகளில் எழுதவும்.', deleteBtn: 'எல்லாவற்றையும் அழி', medsN: '{n} மருந்துகள்', replaceSample: 'இந்த போனில் உள்ள மருந்துகள் மாதிரியால் மாற்றப்படும். தொடரவா?', replaceSetup: 'புதிய பெற்றோரை அமைத்தால், இந்த போனில் உள்ள மருந்துகள் மாற்றப்படும். தொடரவா?', yes: 'ஆம், தொடர்', parentLabel: 'பெற்றோர்',
+    whoCaring: 'யாரைக் கவனித்துக்கொள்கிறீர்கள்?', addPerson: 'இன்னொருவரைச் சேர்க்கவும்', addPersonSub: 'அம்மா, அப்பா அல்லது நீங்கள் கவனிக்கும் எவரும்', switchPerson: 'நபரை மாற்று',
+    addFor: '{name} அவர்களுக்கு மருந்துகளைச் சேர்க்கவும்', tileDemo: 'டெமோவைப் பாருங்கள்', tileDemoSub: 'AI கற்பனை மருந்துச்சீட்டைப் படிப்பதைப் பாருங்கள்', tileSettings: 'அமைப்புகள்', tileSettingsSub: 'பெயர், மொழி, யார் கொடுப்பார்',
+    readSample: 'இந்த மாதிரியை AI மூலம் படிக்கவும்', useOwn: 'என் சொந்த மருந்துச்சீட்டைப் பயன்படுத்து', addOwn: 'இப்போது உங்கள் பெற்றோரைச் சேர்க்கவும்', addOwnSub: 'அவர்களின் மருந்துச்சீட்டைப் படம் எடுக்கவும்',
+    removePerson: '{name} அவர்களை இந்த போனிலிருந்து நீக்கு', removeConfirm: '{name} அவர்களையும் அவர்களின் மருந்துகளையும் நீக்கவா? திரும்பப் பெற முடியாது.',
+    calTitle: 'நினைவூட்டல்களை காலெண்டரில் சேர்க்கவும்', calLead: 'ஒவ்வொரு பொத்தானையும் தட்டி, Google Calendar-இல் Save தட்டவும். தினமும் நினைவூட்டும்.', calBtn: 'Google Calendar-இல் சேர்', calOther: 'மற்ற காலெண்டர் செயலிகள் (கோப்பைப் பதிவிறக்கு)', calDone: 'சேர்க்கப்பட்டது',
+    reportTitle: 'மருத்துவர் சந்திப்புச் சுருக்கம்', reportSub: 'மருத்துவரிடம் காட்ட AI சிறு சுருக்கம் எழுதும்', lastN: 'கடந்த {n} நாட்கள்', writeAI: 'AI மூலம் சுருக்கம் எழுது', writing: 'AI சுருக்கம் எழுதுகிறது…',
+    mention: 'மருத்துவரிடம் சொல்ல வேண்டியவை', share: 'பகிர்', print: 'அச்சிடு', copied: 'நகலெடுக்கப்பட்டது', reportNote: 'DoseBuddy-இல் பதிவான மருந்துகளிலிருந்து AI எழுதியது. இது மருத்துவ ஆலோசனை அல்ல.', doseRecord: 'மருந்துப் பதிவு', noRecords: 'இந்தக் காலத்தில் இன்னும் பதிவுகள் இல்லை.'
   },
   hi: {
     sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत',
@@ -53,17 +67,38 @@ const EXTRA = {
     samplePreviewT: 'नमूना पर्चा', samplePreview: '72 साल के मरीज़ का काल्पनिक पर्चा। “AI से पढ़ें” दबाकर देखें।', readTyped: 'या टाइप किया हुआ पढ़ें', orChoose: 'या कोई और तरीका चुनें',
     doneTitle: 'सब तैयार!', doneLead: '{name} की दवा योजना तैयार है।', doneToday: 'आज पर जाएँ', doneTodaySub: 'अगली खुराक देखें', doneCare: 'डॉक्टर और आपातकालीन संपर्क जोड़ें', doneCareSub: 'ताकि मदद बटन परिवार को कॉल कर सके', doneCalSub: 'DoseBuddy बंद होने पर भी फ़ोन का अलार्म बजेगा',
     nextIn: 'अगली खुराक {t} में', minutes: '{n} मिनट', hoursMin: '{h} घंटे {m} मिनट', wellDone: 'बहुत बढ़िया!', recorded: 'परिवार के लिए सेव हो गया', tomorrowFirst: 'कल की पहली खुराक: {time} · {med}', careNudge: 'परिवार का फ़ोन नंबर जोड़ें ताकि मदद बटन उन्हें कॉल कर सके।', addNow: 'अभी जोड़ें',
-    advanced: 'उन्नत', typeDelete: 'सब मिटाने के लिए अंग्रेज़ी बड़े अक्षरों में DELETE लिखें।', deleteBtn: 'सब मिटाएँ', medsN: '{n} दवाएँ', replaceSample: 'इस फ़ोन पर सेव दवाओं की जगह नमूना आ जाएगा। जारी रखें?', replaceSetup: 'नए माता/पिता सेट करने पर इस फ़ोन की दवाएँ बदल जाएँगी। जारी रखें?', yes: 'हाँ, जारी रखें', parentLabel: 'माता/पिता'
+    advanced: 'उन्नत', typeDelete: 'सब मिटाने के लिए अंग्रेज़ी बड़े अक्षरों में DELETE लिखें।', deleteBtn: 'सब मिटाएँ', medsN: '{n} दवाएँ', replaceSample: 'इस फ़ोन पर सेव दवाओं की जगह नमूना आ जाएगा। जारी रखें?', replaceSetup: 'नए माता/पिता सेट करने पर इस फ़ोन की दवाएँ बदल जाएँगी। जारी रखें?', yes: 'हाँ, जारी रखें', parentLabel: 'माता/पिता',
+    whoCaring: 'आप किसकी देखभाल कर रहे हैं?', addPerson: 'एक और व्यक्ति जोड़ें', addPersonSub: 'माँ, पिता या जिनकी भी आप देखभाल करते हैं', switchPerson: 'व्यक्ति बदलें',
+    addFor: '{name} के लिए दवाएँ जोड़ें', tileDemo: 'डेमो देखें', tileDemoSub: 'AI को काल्पनिक पर्चा पढ़ते देखें', tileSettings: 'सेटिंग्स', tileSettingsSub: 'नाम, भाषा, दवा कौन देगा',
+    readSample: 'यह नमूना AI से पढ़ें', useOwn: 'इसके बजाय अपना पर्चा इस्तेमाल करें', addOwn: 'अब अपने माता-पिता जोड़ें', addOwnSub: 'उनके पर्चे की फ़ोटो लें',
+    removePerson: '{name} को इस फ़ोन से हटाएँ', removeConfirm: '{name} और उनकी सारी दवाएँ हटाएँ? यह वापस नहीं होगा।',
+    calTitle: 'रिमाइंडर कैलेंडर में जोड़ें', calLead: 'हर बटन दबाएँ, फिर Google Calendar में Save दबाएँ। रिमाइंडर रोज़ दोहराएगा।', calBtn: 'Google Calendar में जोड़ें', calOther: 'अन्य कैलेंडर ऐप (फ़ाइल डाउनलोड करें)', calDone: 'जुड़ गया',
+    reportTitle: 'डॉक्टर विज़िट सारांश', reportSub: 'डॉक्टर को दिखाने के लिए AI छोटा सारांश लिखता है', lastN: 'पिछले {n} दिन', writeAI: 'AI से सारांश लिखें', writing: 'AI सारांश लिख रहा है…',
+    mention: 'डॉक्टर को बताने लायक बातें', share: 'शेयर करें', print: 'प्रिंट करें', copied: 'कॉपी हो गया', reportNote: 'DoseBuddy में दर्ज खुराकों से AI ने लिखा। यह चिकित्सा सलाह नहीं है।', doseRecord: 'खुराक रिकॉर्ड', noRecords: 'इस अवधि में अभी कोई रिकॉर्ड नहीं।'
   }
 };
 Object.assign(BASE, EXTRA.en); Object.assign(LANGS.ta.strings, EXTRA.ta); Object.assign(LANGS.hi.strings, EXTRA.hi);
 
 /* ---------- state ---------- */
 const KEY = 'dosebuddy.v1';
-const blank = () => ({ v: 1, lang: 'en', seenIntro: false, profile: null, sample: false, meds: [], log: {}, prn: {}, care: { doctor: '', hospital: '', phone: '', lastVisit: '', nextVisit: '', contacts: [], allergies: '', conditions: '', blood: '' }, langs: {}, tr: {} });
+const PKEYS = ['profile', 'sample', 'meds', 'log', 'prn', 'care'];
+const blankCare = () => ({ doctor: '', hospital: '', phone: '', lastVisit: '', nextVisit: '', contacts: [], allergies: '', conditions: '', blood: '' });
+const blankPerson = () => ({ profile: null, sample: false, meds: [], log: {}, prn: {}, care: blankCare() });
+const blank = () => ({ v: 2, lang: 'en', seenIntro: false, people: {}, active: null, langs: {}, tr: {}, ...blankPerson() });
 let S = load();
-function load() { try { return Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch { return blank(); } }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { toast('Could not save on this phone.'); } }
+function load() {
+  let s; try { s = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {}); } catch { s = blank(); }
+  if (!s.people || typeof s.people !== 'object') s.people = {};
+  if (s.profile && !s.active) { s.active = 'p' + Math.random().toString(36).slice(2, 8); }
+  if (s.active && s.profile) s.people[s.active] = Object.fromEntries(PKEYS.map(k => [k, s[k]]));
+  return s;
+}
+function sync() { if (S.active && S.profile) S.people[S.active] = Object.fromEntries(PKEYS.map(k => [k, S[k]])); }
+function save() { sync(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { toast('Could not save on this phone.'); } }
+function switchTo(id) { sync(); const p = S.people[id]; if (!p) return; Object.assign(S, blankPerson(), JSON.parse(JSON.stringify(p))); S.active = id; save(); }
+function newPerson(profile, sample) { sync(); Object.assign(S, blankPerson()); S.active = 'p' + Math.random().toString(36).slice(2, 8); S.profile = profile; S.sample = !!sample; save(); }
+function removeActive() { const id = S.active; delete S.people[id]; const next = Object.keys(S.people)[0]; Object.assign(S, blankPerson()); S.active = null; if (next) switchTo(next); else save(); }
+const peopleList = () => { sync(); return Object.entries(S.people).filter(([, p]) => p.profile); };
 let draft = null, ui = {};
 
 /* ---------- i18n ---------- */
@@ -113,17 +148,17 @@ const cleanName = m => (m.strength && m.name && m.name.toLowerCase().includes(St
 
 /* ---------- schedule ---------- */
 function active(m, day) { if (!m.start) return true; if (day < m.start) return false; if (!m.days) return true; return daysBetween(m.start, day) < m.days; }
-function dosesFor(day) {
+function dosesFor(day, meds = S.meds) {
   const out = [];
-  for (const m of S.meds) {
+  for (const m of meds) {
     if (m.asNeeded || !active(m, day)) continue;
     const times = (m.times && m.times.length) ? m.times : (m.slots || []).map(s => SLOT_TIME[s]);
     for (const tm of [...new Set(times)]) out.push({ key: `${m.id}@${tm}`, time: tm, med: m });
   }
   return out.sort((a, b) => a.time.localeCompare(b.time));
 }
-function statusOf(d, day = today()) {
-  const e = S.log[day]?.[d.key];
+function statusOf(d, day = today(), log = S.log) {
+  const e = log[day]?.[d.key];
   if (e) return e.s;
   if (day < today()) return 'missed';
   const now = new Date(), [h, mi] = d.time.split(':').map(Number), due = new Date(); due.setHours(h, mi, 0, 0);
@@ -136,8 +171,8 @@ function statusChip(d, day) {
   const label = s === 'given' ? t('givenBy', { who: tx(e?.by || '') }) : t(s);
   return `<span class="status st-${s}">${s === 'taken' || s === 'given' ? icon('check', 18) : ''}${esc(label)}</span>`;
 }
-function nextDose(list) { return list.find(d => statusOf(d) === 'dueNow') || list.find(d => statusOf(d) === 'missed') || list.find(d => statusOf(d) === 'later'); }
-function progress() { const list = dosesFor(today()); const done = list.filter(d => ['taken', 'given', 'skipped'].includes(statusOf(d))).length; return { done, total: list.length, list }; }
+function nextDose(list, log = S.log) { const st = d => statusOf(d, today(), log); return list.find(d => st(d) === 'dueNow') || list.find(d => st(d) === 'missed') || list.find(d => st(d) === 'later'); }
+function progress(p = S) { const list = dosesFor(today(), p.meds || []); const done = list.filter(d => ['taken', 'given', 'skipped'].includes(statusOf(d, today(), p.log || {}))).length; return { done, total: list.length, list, nd: nextDose(list, p.log || {}) }; }
 function untilText(hm) {
   const [h, m] = hm.split(':').map(Number), due = new Date(); due.setHours(h, m, 0, 0);
   const mins = Math.round((due - new Date()) / 6e4); if (mins <= 0) return '';
@@ -207,7 +242,7 @@ window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); d
 
 function render() {
   const r = route();
-  const screens = { intro, home, welcome: home, setup, add, check, done: doneView, today: todayView, family, meds: medsView, care, help, settings };
+  const screens = { intro, home, welcome: home, setup, add, check, done: doneView, today: todayView, family, meds: medsView, care, help, settings, report: reportView };
   const fn = screens[r] || home;
   document.documentElement.lang = loc().slice(0, 2);
   const top = document.getElementById('top'); top.className = 'top' + (r === 'home' || r === 'intro' ? '' : ' inner'); top.innerHTML = topBar(r);
@@ -242,22 +277,23 @@ function intro() {
   <div class="stack">${i < 2 ? `<button class="btn primary" data-act="intronext">${esc(t('next'))}${icon('chev', 26)}</button>` : `<button class="btn primary" data-act="introdone">${esc(t('getStarted'))}</button>`}
   <button class="linkbtn" data-act="introdone">${esc(t('skipIntro'))}</button></div></div>`;
 }
+function personCard(id, p) {
+  const { done, total, nd } = progress(p), on = id === S.active;
+  const sub = !p.meds.length ? t('noMeds') : nd ? t('continueSub', { time: fmtTime(nd.time), med: nd.med.name }) : t('allDoneShort');
+  return `<button class="tile wide ${on ? 'dark' : ''}" data-person="${id}">${total ? ringSvg(done, total) : `<span class="ic">${icon('user', 30)}</span>`}<span class="t"><b>${esc(p.profile.name)}${p.sample ? ` <span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</b><span class="s">${esc(sub)}</span>${total ? `<span class="s">${esc(t('progressDone', { done, total }))}</span>` : ''}</span><span class="go">${icon('chev', 26)}</span></button>`;
+}
 function home() {
-  const has = S.profile && S.meds.length;
-  let cont = '';
-  if (has) {
-    const { done, total, list } = progress(), nd = nextDose(list);
-    cont = `<button class="tile wide dark" data-go="today" style="margin-bottom:14px">${ringSvg(done, total)}<span class="t"><b>${esc(t('continueMeds', { name: S.profile.name }))}</b><span class="s">${nd ? esc(t('continueSub', { time: fmtTime(nd.time), med: nd.med.name })) : esc(t('allDoneShort'))}</span><span class="s">${esc(t('progressDone', { done, total }))}</span></span><span class="go">${icon('chev', 26)}</span></button>`;
-  }
+  const people = peopleList();
   const tiles = [];
-  if (has) tiles.push(tile('data-act="addmeds"', 'clip', t('tileAdd'), t('tileAddSub'), 'hi'));
-  else if (S.profile) tiles.push(tile('data-act="addmeds"', 'clip', t('tileAdd'), t('tileAddSub'), 'hi'));
-  else tiles.push(tile('data-act="start"', 'userplus', t('tileSetup'), t('tileSetupSub'), 'hi'));
-  tiles.push(tile('data-act="sample"', 'sparkle', t('tileSample'), t('tileSampleSub')));
-  if (S.profile) tiles.push(tile('data-act="start"', 'userplus', t('tileNew'), ''));
+  if (!people.length) tiles.push(tile('data-act="start"', 'userplus', t('tileSetup'), t('tileSetupSub'), 'hi'));
+  else tiles.push(tile('data-act="addmeds"', 'clip', t('addFor', { name: S.profile?.name || '' }), t('tileAddSub'), 'hi'));
+  tiles.push(tile('data-act="sample"', 'sparkle', t('tileDemo'), t('tileDemoSub')));
+  if (people.length) tiles.push(tile('data-act="start"', 'userplus', t('addPerson'), t('addPersonSub')));
   tiles.push(tile('data-act="how"', 'clipcheck', t('tileHow'), t('tileHowSub')));
+  if (people.length) tiles.push(tile('data-go="settings"', 'gear', t('tileSettings'), t('tileSettingsSub')));
   return `<section class="homehero">${logo(false)}<div><h1>${esc(greeting())}</h1><p>${esc(t('tagline'))}</p></div></section>
-  ${cont}<div class="tiles">${tiles.join('')}</div>${langPills()}`;
+  ${people.length ? `<h2 style="margin-top:4px">${esc(t('whoCaring'))}</h2><div class="stack" style="margin-bottom:18px">${people.map(([id, p]) => personCard(id, p)).join('')}</div>` : ''}
+  <div class="tiles">${tiles.join('')}</div>${langPills()}`;
 }
 function setup() {
   const st = ui.step || 1, p = ui.p || (ui.p = { name: '', mode: '' });
@@ -275,15 +311,16 @@ function add() {
   if (ui.busy) return steps(1) + `<h1>${esc(t('addMedsTitle'))}</h1>${ui.img ? `<img class="preview" src="${ui.img}" alt="">` : ''}<div class="busy"><span class="spin"></span><span>${esc(t('reading'))}<br><span class="small muted">${esc(t('readingWait'))}</span></span></div>`;
   if (ui.sampleMode) return steps(1) + `<h1>${esc(t('samplePreviewT'))}</h1><p class="lead">${esc(t('samplePreview'))}</p>${errHtml}
     <img class="preview" src="assets/sample-prescription.jpg" width="675" height="900" alt="${esc(t('samplePreviewT'))}">
-    <div class="stack"><button class="btn primary" data-act="readsamplephoto">${icon('sparkle', 26)}${esc(t('readAI'))}</button>
-    <button class="linkbtn" data-act="usesample">${esc(t('readTyped'))}</button><button class="linkbtn" data-act="choose">${esc(t('orChoose'))}</button></div>`;
+    <div class="stack"><button class="btn primary" data-act="readsamplephoto">${icon('sparkle', 26)}${esc(t('readSample'))}</button>
+    <button class="btn ghost" data-act="useown">${icon('camera', 26)}${esc(t('useOwn'))}</button>
+    <button class="linkbtn" data-act="usesample">${esc(t('readTyped'))}</button></div>`;
   if (ui.paste) return steps(1) + `<h1>${esc(t('pasteBtn'))}</h1>${errHtml}<textarea class="in" id="ptext" placeholder="${esc(t('pastePh'))}" aria-label="${esc(t('pasteBtn'))}">${esc(ui.text || '')}</textarea>
     <div class="row" style="margin-top:14px"><button class="btn soft" data-act="pasteback">${icon('back', 24)}${esc(t('back'))}</button><button class="btn primary" data-act="readtext">${icon('sparkle', 26)}${esc(t('readAI'))}</button></div>`;
   return steps(1) + `<h1>${esc(t('addMedsTitle'))}</h1><p class="lead">${esc(t('addMedsLead'))}</p>${errHtml}<div class="tiles">
     <label class="tile hi"><span class="ic">${icon('camera', 30)}</span><b>${esc(t('photoBtn'))}</b><input type="file" accept="image/*" capture="environment" class="sr" data-file></label>
     <label class="tile"><span class="ic">${icon('image', 30)}</span><b>${esc(t('galleryBtn'))}</b><input type="file" accept="image/*" class="sr" data-file></label>
     ${tile('data-act="paste"', 'keyboard', t('pasteBtn'), '')}${tile('data-act="manual"', 'pen', t('manualBtn'), '')}</div>
-    <div class="stack" style="margin-top:14px"><button class="btn soft" data-act="samplemode">${icon('sparkle', 24)}${esc(t('samplePhoto'))}</button></div>`;
+    ${S.sample ? `<div class="stack" style="margin-top:14px"><button class="btn soft" data-act="samplemode">${icon('sparkle', 24)}${esc(t('samplePhoto'))}</button></div>` : ''}`;
 }
 const emptyMed = () => ({ name: '', strength: '', type: 'tablet', amount: 1, unit: 'tablet', area: '', slots: ['morning'], times: [], food: 'after', days: 0, asNeeded: false, maxPerDay: 0, notes: '', confidence: 'high' });
 function medSummary(m) {
@@ -320,7 +357,7 @@ function check() {
 }
 function doneView() {
   return steps(3) + `<div class="donehero"><div class="big">${icon('check', 64)}</div><h1>${esc(t('doneTitle'))}</h1><p class="lead">${esc(t('doneLead', { name: S.profile?.name || '' }))} ${esc(t('medsN', { n: S.meds.length }))}.</p></div>
-  <div class="tiles">${tile('data-go="today"', 'clock', t('doneToday'), t('doneTodaySub'), 'wide dark')}${tile('data-act="carefromdone"', 'phone', t('doneCare'), t('doneCareSub'), 'wide')}${tile('data-act="ics"', 'cal', t('calendarBtn'), t('doneCalSub'), 'wide')}</div>`;
+  <div class="tiles">${tile('data-go="today"', 'clock', t('doneToday'), t('doneTodaySub'), 'wide dark')}${tile('data-act="carefromdone"', 'phone', t('doneCare'), t('doneCareSub'), 'wide')}${tile('data-act="cal"', 'cal', t('calendarBtn'), t('doneCalSub'), 'wide')}${S.sample ? tile('data-act="start"', 'userplus', t('addOwn'), t('addOwnSub'), 'wide hi') : ''}</div>`;
 }
 function todayView() {
   if (!S.profile) return home();
@@ -347,7 +384,7 @@ function todayView() {
   const later = nd && statusOf(nd) === 'later' ? untilText(nd.time) : '';
   const groups = SLOTS.map(sl => [sl, list.filter(d => slotOf(d.time) === sl)]).filter(([, a]) => a.length);
   const prn = S.meds.filter(m => m.asNeeded && active(m, today()));
-  return `<div class="todayhead">${ringSvg(done, total)}<div><h1>${esc(p.name)}</h1><span class="muted small">${new Date().toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div></div>
+  return `<div class="todayhead">${ringSvg(done, total)}<div><h1>${peopleList().length > 1 ? `<button class="linkbtn" data-act="switch" style="font-size:27px;font-weight:900;color:var(--ink);text-decoration:none;padding:0;min-height:0;display:inline-flex;align-items:center;gap:4px">${esc(p.name)}${icon('chev', 22, 'style="transform:rotate(90deg)"')}</button>` : esc(p.name)}</h1><span class="muted small">${new Date().toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div></div>
   ${later ? `<div class="nextin">${icon('clock', 22)}${esc(t('nextIn', { t: later }))}</div>` : ''}${visitBanner()}${card}${nudge ? `<div style="margin-top:14px">${nudge}</div>` : ''}
   ${groups.map(([sl, a]) => `<div class="grouphead"><span class="gi tod-${sl}">${icon(sl, 30)}</span>${esc(t(sl))}<small>${a.filter(d => isDone(statusOf(d))).length}/${a.length}</small></div><div class="list">${a.map(d => `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}</span>${statusChip(d)}</span></div>`).join('')}</div>`).join('')}
   ${prn.length ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${prn.map(prnRow).join('')}</div>` : ''}`;
@@ -367,17 +404,58 @@ function family() {
   const done = sts.filter(s => s === 'taken' || s === 'given').length, missed = sts.filter(s => s === 'missed').length, due = sts.filter(s => s === 'dueNow' || s === 'later').length;
   const week = [...Array(7)].map((_, i) => addDays(today(), i - 6)).map(day => { const ds = dosesFor(day); const ok = ds.filter(d => ['taken', 'given'].includes(S.log[day]?.[d.key]?.s)).length; return { day, ok, total: ds.length }; });
   return `<h1>${esc(t('familyTitle'))}</h1><p class="lead">${esc(S.profile.name)} · ${esc(t('familyLead'))}</p>
+  <div class="tiles" style="margin-bottom:14px">${tile('data-go="report"', 'steth', t('reportTitle'), t('reportSub'), 'wide hi')}</div>
   <div class="stats"><div class="stat g"><b>${done}</b><span>${esc(t('doneCount'))}</span></div><div class="stat c"><b>${due}</b><span>${esc(t('dueCount'))}</span></div><div class="stat r"><b>${missed}</b><span>${esc(t('missedCount'))}</span></div></div>
   ${visitBanner()}
   <div class="list">${list.map(d => { const e = S.log[today()]?.[d.key]; return `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}${e?.at ? ' · ' + new Date(e.at).toLocaleTimeString(loc(), { hour: 'numeric', minute: '2-digit' }) : ''}${e?.why ? ' · ' + esc(e.why) : ''}</span>${statusChip(d)}</span></div>`; }).join('')}</div>
   ${S.meds.some(m => m.asNeeded) ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${S.meds.filter(m => m.asNeeded).map(m => `<div class="li">${miBox(m.type)}<span class="n"><b>${esc(m.name)}</b><span>${esc(t('limitLeft', { used: (S.prn[today()]?.[m.id] || []).length, max: m.maxPerDay || '–' }))}</span></span></div>`).join('')}</div>` : ''}
   <h2>${esc(t('history'))}</h2><div class="week">${week.map(w => `<div class="day">${new Date(w.day + 'T00:00').toLocaleDateString(loc(), { weekday: 'short' })}<i><em style="height:${w.total ? Math.round(w.ok / w.total * 100) : 0}%"></em></i>${w.ok}/${w.total}</div>`).join('')}</div>`;
 }
+function buildStats(n) {
+  const meds = {}, overall = { total: 0, done: 0, skipped: 0, missed: 0 };
+  for (let i = n; i >= 1; i--) {            // whole days up to yesterday
+    const day = addDays(today(), -i), wd = new Date(day + 'T00:00').toLocaleDateString('en-GB', { weekday: 'long' });
+    for (const d of dosesFor(day)) {
+      const st = statusOf(d, day); if (st === 'later' || st === 'dueNow') continue;
+      const m = meds[d.med.id] = meds[d.med.id] || { name: d.med.name, strength: d.med.strength || '', total: 0, taken: 0, given: 0, skipped: 0, missed: 0, missedByTime: {}, missedByWeekday: {}, skipReasons: {}, givenBy: {} };
+      const e = S.log[day]?.[d.key], slot = slotOf(d.time);
+      m.total++; overall.total++;
+      if (st === 'taken' || st === 'given') { m[st]++; overall.done++; if (st === 'given' && e?.by) m.givenBy[e.by] = (m.givenBy[e.by] || 0) + 1; }
+      else if (st === 'skipped') { m.skipped++; overall.skipped++; const r = e?.why || 'no reason'; m.skipReasons[r] = (m.skipReasons[r] || 0) + 1; }
+      else { m.missed++; overall.missed++; m.missedByTime[slot] = (m.missedByTime[slot] || 0) + 1; m.missedByWeekday[wd] = (m.missedByWeekday[wd] || 0) + 1; }
+    }
+  }
+  const asNeeded = S.meds.filter(m => m.asNeeded).map(m => ({ name: m.name, maxPerDay: m.maxPerDay || 0, timesUsed: [...Array(n)].reduce((a, _, i) => a + (S.prn[addDays(today(), -(i + 1))]?.[m.id] || []).length, 0) }));
+  return { overall, medicines: Object.values(meds), asNeeded };
+}
+function reportView() {
+  const n = ui.rn || 7, st = buildStats(n), r = ui.report && ui.report.n === n && ui.report.lang === S.lang ? ui.report : null;
+  const pct = st.overall.total ? Math.round(st.overall.done / st.overall.total * 100) : 0;
+  return `<h1>${esc(t('reportTitle'))}</h1><p class="lead">${esc(S.profile.name)} · ${esc(t('reportSub'))}</p>
+  <div class="chips" style="margin-bottom:14px">${[7, 14, 30].map(k => `<button class="chip" data-rn="${k}" aria-pressed="${n === k}">${esc(t('lastN', { n: k }))}</button>`).join('')}</div>
+  <div class="card"><div class="cont">${ringSvg(st.overall.done, st.overall.total)}<div><b style="font-size:22px">${pct}%</b><div class="muted small">${esc(t('progressDone', { done: st.overall.done, total: st.overall.total }).replace(/today|இன்று|आज/g, '').trim())}</div></div></div>
+  <h2 style="margin:16px 0 8px">${esc(t('doseRecord'))}</h2>${st.medicines.length ? `<div class="list">${st.medicines.map(m => `<div class="li" style="box-shadow:none;background:#F6FAF9"><span class="n"><b>${esc(m.name)} ${esc(m.strength)}</b><span>✓ ${m.taken + m.given} · ${esc(t('skipped'))} ${m.skipped} · ${esc(t('missed'))} ${m.missed}</span></span><span class="t">${m.total ? Math.round((m.taken + m.given) / m.total * 100) : 0}%</span></div>`).join('')}</div>` : `<p class="muted">${esc(t('noRecords'))}</p>`}</div>
+  ${ui.writing ? `<div class="busy" style="margin-top:14px"><span class="spin"></span>${esc(t('writing'))}</div>` : r ? `<div class="card" id="rep" style="margin-top:14px;border-color:var(--coral)"><div style="display:flex;gap:10px;align-items:center;margin-bottom:6px">${icon('sparkle', 26)}<b style="font-size:21px">${esc(r.headline)}</b></div>
+    <ul style="margin:8px 0 0;padding-left:22px">${(r.points || []).map(x => `<li style="margin:6px 0">${esc(x)}</li>`).join('')}</ul>
+    ${(r.forDoctor || []).length ? `<h2 style="margin:16px 0 6px;display:flex;gap:8px;align-items:center">${icon('steth', 24)}${esc(t('mention'))}</h2><ul style="margin:0;padding-left:22px">${r.forDoctor.map(x => `<li style="margin:6px 0">${esc(x)}</li>`).join('')}</ul>` : ''}
+    <p class="small muted" style="margin:14px 0 0">${esc(t('reportNote'))}</p></div>
+    <div class="row" style="margin-top:14px"><button class="btn soft" data-act="sharerep">${icon('share', 24)}${esc(t('share'))}</button><button class="btn soft" data-act="printrep">${icon('clip', 24)}${esc(t('print'))}</button></div>`
+    : `${ui.repErr ? `<p class="err">${esc(ui.repErr)}</p>` : ''}<div class="stack" style="margin-top:14px"><button class="btn primary" data-act="writerep" ${st.overall.total ? '' : 'disabled'}>${icon('sparkle', 26)}${esc(t('writeAI'))}</button></div>`}`;
+}
+async function writeReport() {
+  const n = ui.rn || 7; ui.writing = true; ui.repErr = ''; render();
+  try {
+    const out = await api('/api/summary', { language: lang().en || lang().name, person: S.profile.name, days: n, stats: buildStats(n) });
+    ui.report = { ...out, n, lang: S.lang };
+  } catch (e) { ui.repErr = e.message; }
+  ui.writing = false; render();
+}
+function reportText() { const r = ui.report; if (!r) return ''; return `${t('reportTitle')} – ${S.profile.name} (${t('lastN', { n: r.n })})\n\n${r.headline}\n\n${(r.points || []).map(x => '• ' + x).join('\n')}\n\n${t('mention')}:\n${(r.forDoctor || []).map(x => '• ' + x).join('\n')}\n\n${t('reportNote')}`; }
 function medsView() {
   return `<h1>${esc(t('medsTitle'))}</h1><div class="stack">${S.meds.map(m => { const left = m.days ? m.days - daysBetween(m.start, today()) : 0; return `<div class="card">${medSummary(m)}${m.days ? `<p class="small muted" style="margin:8px 0 0">${esc(t('daysLeft', { n: Math.max(0, left) }))}</p>` : ''}
     <div class="cardacts"><button class="btn soft" data-act="removemed" data-id="${m.id}">${icon('trash', 22)}${esc(t('remove'))}</button></div></div>`; }).join('')}
   <button class="btn primary" data-act="addmeds">${icon('plus', 26)}${esc(t('addMore').replace('+ ', ''))}</button>
-  <button class="btn ghost" data-act="ics">${icon('cal', 26)}${esc(t('calendarBtn'))}</button><p class="small muted" style="margin:0">${esc(t('calendarNote'))}</p></div>`;
+  <button class="btn ghost" data-act="cal">${icon('cal', 26)}${esc(t('calendarBtn'))}</button><p class="small muted" style="margin:0">${esc(t('calendarNote'))}</p></div>`;
 }
 function care() {
   const c = S.care;
@@ -411,7 +489,7 @@ function settings() {
   <button class="choice" data-setmode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${icon('hands', 30)}</span><span><b>${esc(t('helperMode'))}</b></span></button></div>
   <label class="f">${esc(t('language'))}</label>${langPills()}
   <button class="btn primary" data-act="savesettings">${icon('check', 24)}${esc(t('save'))}</button></div>
-  <div class="advanced"><span class="small muted">${esc(t('advanced'))}</span><br><button class="tinylink" data-act="clear">${esc(t('clearData'))}</button></div>`;
+  <div class="advanced"><span class="small muted">${esc(t('advanced'))}</span><br>${S.profile ? `<button class="tinylink" data-act="rmperson">${esc(t('removePerson', { name: S.profile.name }))}</button><br>` : ''}<button class="tinylink" data-act="clear">${esc(t('clearData'))}</button></div>`;
 }
 
 /* ---------- actions ---------- */
@@ -452,16 +530,28 @@ async function readSamplePhoto() {
     ui.sampleMode = false; readPrescription({ image: url.split(',')[1], mime: 'image/jpeg', sample: true });
   } catch { ui.sampleMode = false; readPrescription({ text: SAMPLE_TEXT }); }
 }
-function startSample(confirmed) {
-  if (!confirmed && S.profile && !S.sample && S.meds.length) {
-    return sheet(`<h2>${esc(t('tileSample'))}</h2><p>${esc(t('replaceSample'))}</p><div class="row"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="sampleyes">${esc(t('yes'))}</button></div>`);
-  }
-  sheet();
-  const keepLang = S.lang, keepLangs = S.langs, keepTr = S.tr;
-  S = blank(); S.lang = keepLang; S.langs = keepLangs; S.tr = keepTr; S.seenIntro = true;
+function startSample() {
+  sheet(); S.seenIntro = true;
+  const old = peopleList().find(([, p]) => p.sample);
+  if (old) { switchTo(old[0]); Object.assign(S, blankPerson()); } else newPerson(null, true);
   S.profile = { name: 'Lakshmi', mode: 'self' }; S.sample = true;
   S.care = { doctor: 'Dr. S. Meena', hospital: 'Sunrise Clinic (sample)', phone: '', lastVisit: addDays(today(), -4), nextVisit: addDays(today(), 10), contacts: [{ name: 'Son – Ravi (sample)', phone: '' }], allergies: 'Penicillin (sample)', conditions: 'High blood pressure, diabetes (sample)', blood: 'B+' };
   save(); draft = null; ui = { sampleMode: true }; go('add');
+}
+function seedSampleHistory() {
+  // Made-up history for the demo patient only, so the family view and doctor summary have something to show.
+  const who = [t('son'), t('daughter')];
+  for (let i = 7; i >= 1; i--) {
+    const day = addDays(today(), -i), wd = new Date(day + 'T00:00').getDay(), L = S.log[day] = S.log[day] || {};
+    dosesFor(day).forEach((d, j) => {
+      const n = d.med.name.toLowerCase(), slot = slotOf(d.time);
+      if (n.includes('metformin') && slot === 'night' && (wd === 0 || wd === 6)) return;            // missed on weekend nights
+      if (n.includes('carboxy') && slot === 'afternoon' && i === 3) { L[d.key] = { s: 'skipped', why: t('skipNoStock'), at: 0 }; return; }
+      if (n.includes('calcium') && i === 5) return;                                                   // one missed night
+      L[d.key] = (j + i) % 3 === 0 ? { s: 'given', by: who[i % 2], at: 0 } : { s: 'taken', at: 0 };
+    });
+    const pm = S.meds.find(m => m.asNeeded); if (pm && (i === 2 || i === 6)) { S.prn[day] = S.prn[day] || {}; S.prn[day][pm.id] = [0]; }
+  }
 }
 function downloadICS() {
   const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DoseBuddy//EN', 'CALSCALE:GREGORIAN'];
@@ -475,6 +565,27 @@ function downloadICS() {
   }
   lines.push('END:VCALENDAR');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/calendar' })); a.download = 'DoseBuddy-reminders.ics'; a.click();
+}
+function calGroups() {
+  const g = {};
+  for (const d of dosesFor(today())) (g[d.time] = g[d.time] || []).push(d.med);
+  return Object.entries(g).sort(([a], [b]) => a.localeCompare(b));
+}
+function gcalUrl(time, meds) {
+  const [h, m] = time.split(':').map(Number), st = new Date(); st.setHours(h, m, 0, 0); const en = new Date(st.getTime() + 10 * 6e4);
+  const f = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+  const lefts = meds.map(x => x.days ? x.days - daysBetween(x.start, today()) : 0);
+  const count = lefts.every(n => n > 0) ? Math.max(...lefts) : 0;
+  const q = new URLSearchParams({ action: 'TEMPLATE', text: `💊 ${S.profile.name}: ${meds.map(x => x.name).join(', ')}`, dates: `${f(st)}/${f(en)}`,
+    details: meds.map(x => `• ${x.name}${x.strength ? ' ' + x.strength : ''}: ${doseSentence(x)}${foodLabel(x.food) ? ' · ' + foodLabel(x.food) : ''}`).join('\n') + '\n\nDoseBuddy · ' + location.origin,
+    recur: 'RRULE:FREQ=DAILY' + (count ? `;COUNT=${count}` : ''), ctz: Intl.DateTimeFormat().resolvedOptions().timeZone || 'Asia/Kolkata' });
+  return 'https://calendar.google.com/calendar/render?' + q.toString();
+}
+function calendarSheet() {
+  const groups = calGroups();
+  sheet(`<h2>${esc(t('calTitle'))}</h2><p class="lead">${esc(t('calLead'))}</p><div class="stack">${groups.map(([tm, meds]) => `<div class="card" style="padding:14px"><div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">${tod(slotOf(tm))}<b>${fmtTime(tm)}</b></div><div class="small muted" style="margin-bottom:10px">${esc(meds.map(x => x.name).join(', '))}</div>
+    <a class="btn go" href="${esc(gcalUrl(tm, meds))}" target="_blank" rel="noopener" data-calmark>${icon('cal', 24)}${esc(t('calBtn'))}</a></div>`).join('')}
+    <button class="tinylink" data-act="ics">${esc(t('calOther'))}</button><button class="btn soft" data-act="closesheet">${esc(t('done'))}</button></div>`);
 }
 function addLanguage() {
   sheet(`<h2>${esc(t('addLang'))}</h2><label class="f" for="nl">${esc(t('addLangQ'))}</label><input class="in" id="nl" autocomplete="off"><div class="row" style="margin-top:16px"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="dolang">${icon('sparkle', 24)}${esc(t('next'))}</button></div>`);
@@ -509,9 +620,12 @@ function readForm(i) {
 function needProfileThen(next) { if (S.profile) return next(); ui = { step: 1, then: 'add' }; go('setup'); }
 
 document.addEventListener('click', e => {
+  const cm = e.target.closest('[data-calmark]'); if (cm) { setTimeout(() => { cm.innerHTML = icon('check', 24) + esc(t('calDone')); cm.classList.replace('go', 'soft'); }, 400); return; }
   const b = e.target.closest('button,[data-go]'); if (!b || b.tagName === 'LABEL') return;
   if (b.dataset.go) { return go(b.dataset.go); }
+  if (b.dataset.person) { switchTo(b.dataset.person); sheet(); ui = {}; return go(S.meds.length ? 'today' : 'add'); }
   if (b.dataset.lang) { S.lang = b.dataset.lang; save(); return render(); }
+  if (b.dataset.rn) { ui.rn = +b.dataset.rn; return render(); }
   if (b.dataset.mode) { ui.p.mode = b.dataset.mode; return render(); }
   if (b.dataset.setmode) { S.profile.mode = b.dataset.setmode; save(); return render(); }
   if (b.dataset.slot != null && draft) { const i = +b.closest('.card').dataset.i; readForm(i); const m = draft.meds[i], s = b.dataset.slot; m.slots = (m.slots || []).includes(s) ? m.slots.filter(x => x !== s) : [...(m.slots || []), s]; m.times = []; return render(); }
@@ -522,10 +636,16 @@ document.addEventListener('click', e => {
     case 'intronext': ui.intro = (ui.intro || 0) + 1; return render();
     case 'introdone': S.seenIntro = true; save(); ui = {}; return go('home');
     case 'how': ui = { intro: 0 }; return go('intro');
-    case 'start': if (S.profile && S.meds.length && !S.sample && !b.dataset.ok) return sheet(`<h2>${esc(t('tileNew'))}</h2><p>${esc(t('replaceSetup'))}</p><div class="row"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn primary" data-act="start" data-ok="1">${esc(t('yes'))}</button></div>`);
-      sheet(); ui = { step: 1, p: { name: '', mode: '' }, fresh: true }; return go('setup');
-    case 'sample': return startSample(false);
-    case 'sampleyes': return startSample(true);
+    case 'start': sheet(); ui = { step: 1, p: { name: '', mode: '' } }; return go('setup');
+    case 'sample': return startSample();
+    case 'useown': return needProfileThen(() => { if (S.sample) { ui = { step: 1, p: { name: '', mode: '' } }; return go('setup'); } ui = {}; render(); });
+    case 'switch': return sheet(`<h2>${esc(t('switchPerson'))}</h2><div class="stack">${peopleList().map(([id, p]) => personCard(id, p)).join('')}<button class="btn soft" data-act="start">${icon('userplus', 24)}${esc(t('addPerson'))}</button></div>`);
+    case 'cal': return calendarSheet();
+    case 'writerep': return writeReport();
+    case 'sharerep': { const txt = reportText(); if (navigator.share) { navigator.share({ title: t('reportTitle'), text: txt }).catch(() => {}); } else { navigator.clipboard?.writeText(txt).then(() => toast('✓ ' + t('copied'))); } return; }
+    case 'printrep': return window.print();
+    case 'rmperson': return sheet(`<h2>${esc(t('removePerson', { name: S.profile.name }))}</h2><p class="err">${esc(t('removeConfirm', { name: S.profile.name }))}</p><label class="f" for="cd">${esc(t('typeDelete'))}</label><input class="in" id="cd" autocomplete="off" autocapitalize="characters"><div class="row" style="margin-top:16px"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn danger" data-act="dormperson">${icon('trash', 24)}${esc(t('remove'))}</button></div>`);
+    case 'dormperson': { if ((document.getElementById('cd')?.value || '').trim().toUpperCase() !== 'DELETE') return document.getElementById('cd').focus(); removeActive(); sheet(); ui = {}; return go('home'); }
     case 'addmeds': return needProfileThen(() => { ui = {}; draft = null; go('add'); });
     case 'addlang': return addLanguage();
     case 'dolang': return doLanguage();
@@ -533,8 +653,7 @@ document.addEventListener('click', e => {
     case 's1': ui.p.name = document.getElementById('pname').value.trim(); if (!ui.p.name) return document.getElementById('pname').focus(); ui.step = 2; return render();
     case 's2': ui.step = 3; return render();
     case 'sback': ui.step = Math.max(1, (ui.step || 1) - 1); return render();
-    case 's3': { const keepLang = S.lang, keepLangs = S.langs, keepTr = S.tr; if (S.sample || ui.fresh) { S = blank(); S.lang = keepLang; S.langs = keepLangs; S.tr = keepTr; S.seenIntro = true; }
-      S.profile = { name: ui.p.name, mode: ui.p.mode }; S.sample = false; save(); ui = {}; draft = null; return go('add'); }
+    case 's3': S.seenIntro = true; newPerson({ name: ui.p.name, mode: ui.p.mode }, false); ui = {}; draft = null; return go('add');
     case 'samplemode': ui = { sampleMode: true }; return render();
     case 'choose': ui = {}; return render();
     case 'readsamplephoto': return readSamplePhoto();
@@ -551,7 +670,8 @@ document.addEventListener('click', e => {
     case 'savesched': {
       if (ui.edit != null) readForm(ui.edit);
       const st = today();
-      for (const m of draft.meds) { const { _ok, confidence, ...clean } = m; if (!clean.name) continue; S.meds.push({ ...clean, id: 'm' + Math.random().toString(36).slice(2, 8), start: st }); }
+      for (const m of draft.meds) { const { _ok, confidence, ...clean } = m; if (!clean.name) continue; S.meds.push({ ...clean, id: 'm' + Math.random().toString(36).slice(2, 8), start: S.sample ? addDays(st, -7) : st }); }
+      if (S.sample) seedSampleHistory();
       draft = null; ui = {}; save(); return go('done');
     }
     case 'carefromdone': ui = { editCare: true }; return go('care');
@@ -573,7 +693,7 @@ document.addEventListener('click', e => {
     case 'savesettings': S.profile.name = document.getElementById('sn').value.trim() || S.profile.name; save(); toast('✓ ' + t('saved')); return go('today');
     case 'clear': return confirmClear();
     case 'doclear': { if ((document.getElementById('cd')?.value || '').trim().toUpperCase() !== 'DELETE') return document.getElementById('cd').focus();
-      localStorage.removeItem(KEY); S = blank(); S.seenIntro = true; save(); draft = null; ui = {}; sheet(); return go('home'); }
+      { const l = S.lang; localStorage.removeItem(KEY); S = blank(); S.lang = l; S.seenIntro = true; save(); } draft = null; ui = {}; sheet(); return go('home'); }
   }
 });
 function collectCare() {
