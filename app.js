@@ -33,7 +33,8 @@ const EXTRA = {
     calTitle: 'Add reminders to your calendar', calLead: 'Tap each button, then tap Save in Google Calendar. The reminder repeats every day.', calBtn: 'Add to Google Calendar', calOther: 'Other calendar apps (download file)', calDone: 'Added',
     reportTitle: 'Doctor visit summary', reportSub: 'AI writes a short summary to show the doctor', lastN: 'Last {n} days', writeAI: 'Write summary with AI', writing: 'AI is writing the summary…',
     mention: 'To mention to the doctor', share: 'Share', print: 'Print', copied: 'Copied', reportNote: 'Written by AI from the doses recorded in DoseBuddy. It is not medical advice.', doseRecord: 'Dose record', noRecords: 'No doses recorded in this period yet.',
-    stockQ: 'How many are left now? (optional, for refill reminders)', stockLeft: '{n} left · about {d} days', refillSoon: 'Refill soon: {med} — about {d} days left', remindAgain: 'Reminder: {med} at {time} is not marked yet'
+    stockQ: 'How many are left now? (optional, for refill reminders)', stockLeft: '{n} left · about {d} days', refillSoon: 'Refill soon: {med} — about {d} days left', remindAgain: 'Reminder: {med} at {time} is not marked yet',
+    medPhoto: 'Photo of the tablet or strip (optional)', addPhoto: 'Add photo', changePhoto: 'Change photo', removePhoto: 'Remove photo', personPhoto: 'Photo of {name} (optional)', photoHelp: 'Helps everyone pick the right medicine.', photoFull: 'This phone is out of space for more photos.', savedOnPhone: 'Saved only on this phone. Nobody else can see it.'
   },
   ta: {
     sentence: '{qty} {verb}', spoons: '{n} ஸ்பூன்', u_tablet: 'மாத்திரை', u_tablets: 'மாத்திரைகள்', u_half: 'அரை மாத்திரை', u_capsule: 'கேப்ஸ்யூல்', u_capsules: 'கேப்ஸ்யூல்கள்', u_sachet: 'சாஷே', u_drop: 'சொட்டு', u_drops: 'சொட்டுகள்', u_puff: 'முறை', u_puffs: 'முறை', u_unit: 'யூனிட்', u_units: 'யூனிட்கள்', u_patch: 'பேட்ச்', u_layer: 'மெல்லிய அடுக்கு',
@@ -55,7 +56,8 @@ const EXTRA = {
     calTitle: 'நினைவூட்டல்களை காலெண்டரில் சேர்க்கவும்', calLead: 'ஒவ்வொரு பொத்தானையும் தட்டி, Google Calendar-இல் Save தட்டவும். தினமும் நினைவூட்டும்.', calBtn: 'Google Calendar-இல் சேர்', calOther: 'மற்ற காலெண்டர் செயலிகள் (கோப்பைப் பதிவிறக்கு)', calDone: 'சேர்க்கப்பட்டது',
     reportTitle: 'மருத்துவர் சந்திப்புச் சுருக்கம்', reportSub: 'மருத்துவரிடம் காட்ட AI சிறு சுருக்கம் எழுதும்', lastN: 'கடந்த {n} நாட்கள்', writeAI: 'AI மூலம் சுருக்கம் எழுது', writing: 'AI சுருக்கம் எழுதுகிறது…',
     mention: 'மருத்துவரிடம் சொல்ல வேண்டியவை', share: 'பகிர்', print: 'அச்சிடு', copied: 'நகலெடுக்கப்பட்டது', reportNote: 'DoseBuddy-இல் பதிவான மருந்துகளிலிருந்து AI எழுதியது. இது மருத்துவ ஆலோசனை அல்ல.', doseRecord: 'மருந்துப் பதிவு', noRecords: 'இந்தக் காலத்தில் இன்னும் பதிவுகள் இல்லை.',
-    stockQ: 'இப்போது எத்தனை மீதம் உள்ளன? (விருப்பம், மீண்டும் வாங்க நினைவூட்ட)', stockLeft: '{n} மீதம் · சுமார் {d} நாட்கள்', refillSoon: 'விரைவில் வாங்கவும்: {med} — சுமார் {d} நாட்கள் மட்டுமே', remindAgain: 'நினைவூட்டல்: {time} {med} இன்னும் குறிக்கப்படவில்லை'
+    stockQ: 'இப்போது எத்தனை மீதம் உள்ளன? (விருப்பம், மீண்டும் வாங்க நினைவூட்ட)', stockLeft: '{n} மீதம் · சுமார் {d} நாட்கள்', refillSoon: 'விரைவில் வாங்கவும்: {med} — சுமார் {d} நாட்கள் மட்டுமே', remindAgain: 'நினைவூட்டல்: {time} {med} இன்னும் குறிக்கப்படவில்லை',
+    medPhoto: 'மாத்திரை அல்லது அட்டையின் படம் (விருப்பம்)', addPhoto: 'படம் சேர்', changePhoto: 'படத்தை மாற்று', removePhoto: 'படத்தை நீக்கு', personPhoto: '{name} அவர்களின் படம் (விருப்பம்)', photoHelp: 'சரியான மருந்தை எடுக்க அனைவருக்கும் உதவும்.', photoFull: 'இந்த போனில் மேலும் படங்களுக்கு இடம் இல்லை.', savedOnPhone: 'இந்த போனில் மட்டுமே சேமிக்கப்படும். வேறு யாரும் பார்க்க முடியாது.'
   },
   hi: {
     sentence: '{qty} {verb}', spoons: '{n} चम्मच', u_tablet: 'गोली', u_tablets: 'गोलियाँ', u_half: 'आधी गोली', u_capsule: 'कैप्सूल', u_capsules: 'कैप्सूल', u_sachet: 'सैशे', u_drop: 'बूँद', u_drops: 'बूँदें', u_puff: 'पफ़', u_puffs: 'पफ़', u_unit: 'यूनिट', u_units: 'यूनिट', u_patch: 'पैच', u_layer: 'पतली परत',
@@ -77,7 +79,8 @@ const EXTRA = {
     calTitle: 'रिमाइंडर कैलेंडर में जोड़ें', calLead: 'हर बटन दबाएँ, फिर Google Calendar में Save दबाएँ। रिमाइंडर रोज़ दोहराएगा।', calBtn: 'Google Calendar में जोड़ें', calOther: 'अन्य कैलेंडर ऐप (फ़ाइल डाउनलोड करें)', calDone: 'जुड़ गया',
     reportTitle: 'डॉक्टर विज़िट सारांश', reportSub: 'डॉक्टर को दिखाने के लिए AI छोटा सारांश लिखता है', lastN: 'पिछले {n} दिन', writeAI: 'AI से सारांश लिखें', writing: 'AI सारांश लिख रहा है…',
     mention: 'डॉक्टर को बताने लायक बातें', share: 'शेयर करें', print: 'प्रिंट करें', copied: 'कॉपी हो गया', reportNote: 'DoseBuddy में दर्ज खुराकों से AI ने लिखा। यह चिकित्सा सलाह नहीं है।', doseRecord: 'खुराक रिकॉर्ड', noRecords: 'इस अवधि में अभी कोई रिकॉर्ड नहीं।',
-    stockQ: 'अभी कितनी बची हैं? (वैकल्पिक, दोबारा खरीदने की याद के लिए)', stockLeft: '{n} बची · लगभग {d} दिन', refillSoon: 'जल्द खरीदें: {med} — लगभग {d} दिन बचे', remindAgain: 'याद दिलाना: {time} की {med} अभी दर्ज नहीं हुई'
+    stockQ: 'अभी कितनी बची हैं? (वैकल्पिक, दोबारा खरीदने की याद के लिए)', stockLeft: '{n} बची · लगभग {d} दिन', refillSoon: 'जल्द खरीदें: {med} — लगभग {d} दिन बचे', remindAgain: 'याद दिलाना: {time} की {med} अभी दर्ज नहीं हुई',
+    medPhoto: 'गोली या पत्ते की फ़ोटो (वैकल्पिक)', addPhoto: 'फ़ोटो जोड़ें', changePhoto: 'फ़ोटो बदलें', removePhoto: 'फ़ोटो हटाएँ', personPhoto: '{name} की फ़ोटो (वैकल्पिक)', photoHelp: 'सही दवा पहचानने में सबकी मदद करती है।', photoFull: 'इस फ़ोन में और फ़ोटो के लिए जगह नहीं है।', savedOnPhone: 'सिर्फ़ इसी फ़ोन पर सेव है। कोई और नहीं देख सकता।'
   }
 };
 Object.assign(BASE, EXTRA.en); Object.assign(LANGS.ta.strings, EXTRA.ta); Object.assign(LANGS.hi.strings, EXTRA.hi);
@@ -97,7 +100,7 @@ function load() {
   return s;
 }
 function sync() { if (S.active && S.profile) S.people[S.active] = Object.fromEntries(PKEYS.map(k => [k, S[k]])); }
-function save() { sync(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { toast('Could not save on this phone.'); } }
+function save() { sync(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { toast(t ? t('photoFull') : 'Could not save on this phone.'); } }
 function switchTo(id) { sync(); const p = S.people[id]; if (!p) return; Object.assign(S, blankPerson(), JSON.parse(JSON.stringify(p))); S.active = id; save(); }
 function newPerson(profile, sample) { sync(); Object.assign(S, blankPerson()); S.active = 'p' + Math.random().toString(36).slice(2, 8); S.profile = profile; S.sample = !!sample; save(); }
 function removeActive() { const id = S.active; delete S.people[id]; const next = Object.keys(S.people)[0]; Object.assign(S, blankPerson()); S.active = null; if (next) switchTo(next); else save(); }
@@ -127,7 +130,8 @@ const tod = (slot, withLabel = true) => `<span class="tod tod-${slot}">${icon(sl
 
 /* ---------- medicine helpers ---------- */
 const TYPES = ['tablet', 'capsule', 'syrup', 'powder', 'cream', 'drops', 'inhaler', 'injection', 'patch', 'other'];
-const miBox = type => `<span class="mi">${icon(TYPES.includes(type) ? type : 'other', 30)}</span>`;
+const miBox = (type, photo) => photo ? `<span class="mi ph"><img src="${photo}" alt=""></span>` : `<span class="mi">${icon(TYPES.includes(type) ? type : 'other', 30)}</span>`;
+const avatar = (p, size = 56) => p?.photo ? `<span class="avatar" style="width:${size}px;height:${size}px"><img src="${p.photo}" alt=""></span>` : `<span class="avatar" style="width:${size}px;height:${size}px">${esc((p?.name || '?').trim().charAt(0).toUpperCase())}</span>`;
 function unitWord(m) {
   const u = (m.unit || '').toLowerCase(), n = Number(m.amount) || 1;
   if (m.type === 'cream' || /layer/.test(u)) return { qty: t('u_layer') };
@@ -288,7 +292,7 @@ function intro() {
 function personCard(id, p) {
   const { done, total, nd } = progress(p), on = id === S.active;
   const sub = !p.meds.length ? t('noMeds') : nd ? t('continueSub', { time: fmtTime(nd.time), med: nd.med.name }) : t('allDoneShort');
-  return `<button class="tile wide ${on ? 'dark' : ''}" data-person="${id}">${total ? ringSvg(done, total) : `<span class="ic">${icon('user', 30)}</span>`}<span class="t"><b>${esc(p.profile.name)}${p.sample ? ` <span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</b><span class="s">${esc(sub)}</span>${total ? `<span class="s">${esc(t('progressDone', { done, total }))}</span>` : ''}</span><span class="go">${icon('chev', 26)}</span></button>`;
+  return `<button class="tile wide ${on ? 'dark' : ''}" data-person="${id}">${avatar(p.profile, 58)}<span class="t"><b>${esc(p.profile.name)}${p.sample ? ` <span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</b><span class="s">${esc(sub)}</span>${total ? `<span class="s">${esc(t('progressDone', { done, total }))}</span>` : ''}</span>${total ? ringSvg(done, total, 60) : ''}<span class="go">${icon('chev', 26)}</span></button>`;
 }
 function home() {
   const people = peopleList();
@@ -301,12 +305,13 @@ function home() {
   if (people.length) tiles.push(tile('data-go="settings"', 'gear', t('tileSettings'), t('tileSettingsSub')));
   return `<section class="homehero">${logo(false)}<div><h1>${esc(greeting())}</h1><p>${esc(t('tagline'))}</p></div></section>
   ${people.length ? `<h2 style="margin-top:4px">${esc(t('whoCaring'))}</h2><div class="stack" style="margin-bottom:18px">${people.map(([id, p]) => personCard(id, p)).join('')}</div>` : ''}
-  <div class="tiles">${tiles.join('')}</div>${langPills()}`;
+  <div class="tiles">${tiles.join('')}</div>${people.length ? `<p class="note" style="margin-top:16px">${icon('heart', 22)}${esc(t('savedOnPhone'))}</p>` : ''}${langPills()}`;
 }
 function setup() {
   const st = ui.step || 1, p = ui.p || (ui.p = { name: '', mode: '' });
   const head = `<div class="steps">${[1, 2, 3].map((i, j) => `${j ? '<span class="ln"></span>' : ''}<span class="st ${i === st ? 'on' : i < st ? 'ok' : ''}"><span class="n">${i < st ? '✓' : i}</span></span>`).join('')}</div>`;
   if (st === 1) return head + `<h1>${esc(t('parentNameQ'))}</h1><input class="in" id="pname" value="${esc(p.name)}" placeholder="${esc(t('parentNamePh'))}" autocomplete="off" aria-label="${esc(t('parentNameQ'))}">
+    <label class="f">${esc(t('personPhoto', { name: p.name || t('parentLabel') }))}</label><div class="photorow">${avatar(p, 64)}<label class="btn soft" style="width:auto;flex:1">${icon('camera', 24)}${esc(p.photo ? t('changePhoto') : t('addPhoto'))}<input type="file" accept="image/*" class="sr" data-photo="newperson"></label></div>
     <div class="stack" style="margin-top:20px"><button class="btn primary" data-act="s1">${esc(t('next'))}${icon('chev', 26)}</button></div>`;
   if (st === 2) { const nm = p.name || t('parentLabel'); return head + `<h1>${esc(t('whoGivesQ'))}</h1><div class="stack">
     <button class="choice" data-mode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${icon('tap', 30)}</span><span><b>${esc(t('selfMode', { name: nm }))}</b><span class="s">${esc(t('selfModeSub'))}</span></span></button>
@@ -334,7 +339,7 @@ const emptyMed = () => ({ name: '', strength: '', type: 'tablet', amount: 1, uni
 function medSummary(m) {
   const slots = m.times?.length ? [...new Set(m.times.map(slotOf))] : (m.slots || []);
   const when = m.asNeeded ? `<span class="slot">${esc(t('asNeededTitle'))}${m.maxPerDay ? ` · max ${m.maxPerDay}` : ''}</span>` : slots.map(s => tod(s)).join('');
-  return `<div class="med">${miBox(m.type)}<div style="flex:1;min-width:0"><h3>${esc(m.name || '—')} ${m.strength ? `<span class="muted" style="font-weight:600">${esc(m.strength)}</span>` : ''}</h3>
+  return `<div class="med">${miBox(m.type, m.photo)}<div style="flex:1;min-width:0"><h3>${esc(m.name || '—')} ${m.strength ? `<span class="muted" style="font-weight:600">${esc(m.strength)}</span>` : ''}</h3>
     <div class="sub">${esc(t('t_' + (TYPES.includes(m.type) ? m.type : 'other')))} · ${esc(doseSentence(m))}${foodLabel(m.food) ? ' · ' + esc(foodLabel(m.food)) : ''}</div>
     <div class="slotrow">${when}${m.asNeeded && !m.days ? '' : `<span class="slot">${icon('cal', 18, 'style="display:inline;vertical-align:-3px"')} ${m.days ? esc(m.days + (S.lang === 'en' ? ' days' : '')) : esc(t('everyDay'))}</span>`}</div>
     ${m.notes ? `<div class="sub" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}${daysLeft(m) != null ? `<div class="sub" style="margin-top:6px;${daysLeft(m) <= 5 ? 'color:var(--coral-dk);font-weight:800' : ''}">${esc(t('stockLeft', { n: m.stock, d: daysLeft(m) }))}</div>` : ''}${m.confidence === 'low' && !m._ok ? `<span class="tagline">⚠ ${esc(t('pleaseCheck'))}</span>` : ''}</div></div>`;
@@ -350,6 +355,7 @@ function medForm(m, i) {
   ${m.asNeeded ? `<label class="f" for="mx${i}">${esc(t('maxDayQ'))}</label><input class="in" id="mx${i}" data-f="maxPerDay" type="number" min="0" value="${esc(m.maxPerDay || '')}">` : `
   <label class="f">${esc(t('whenQ'))}</label><div class="chips">${SLOTS.map(s => `<button class="chip" data-slot="${s}" aria-pressed="${(m.slots || []).includes(s)}">${icon(s, 22)}${esc(t(s))}</button>`).join('')}</div>`}
   <label class="f">${esc(t('foodQ'))}</label><div class="chips">${['before', 'after', 'with', 'any'].map(f => `<button class="chip" data-food="${f}" aria-pressed="${m.food === f}">${esc(t(f))}</button>`).join('')}</div>
+  <label class="f">${esc(t('medPhoto'))}</label><div class="photorow">${m.photo ? `<img class="thumb" src="${m.photo}" alt="">` : ''}<label class="btn soft" style="width:auto;flex:1">${icon('camera', 24)}${esc(m.photo ? t('changePhoto') : t('addPhoto'))}<input type="file" accept="image/*" capture="environment" class="sr" data-photo="med" data-i="${i}"></label>${m.photo ? `<button class="btn soft" style="width:auto" data-act="rmmedphoto" data-i="${i}" aria-label="${esc(t('removePhoto'))}">${icon('trash', 22)}</button>` : ''}</div><p class="small muted" style="margin:4px 0 0">${esc(t('photoHelp'))}</p>
   <label class="f" for="d${i}">${esc(t('daysQ'))}</label><input class="in" id="d${i}" data-f="days" type="number" min="0" value="${esc(m.days || 0)}">
   <label class="f" for="st${i}">${esc(t('stockQ'))}</label><input class="in" id="st${i}" data-f="stock" type="number" min="0" value="${esc(m.stock ?? '')}">
   <div class="cardacts"><button class="btn soft" data-act="delmed" data-i="${i}">${icon('trash', 22)}${esc(t('remove'))}</button><button class="btn go" data-act="donemed" data-i="${i}">${icon('check', 24)}${esc(t('done'))}</button></div></div>`;
@@ -384,7 +390,7 @@ function todayView() {
     card = `<article class="dose ${s === 'dueNow' ? 'now' : s === 'missed' ? 'miss' : ''}" aria-label="${esc(t('nextDose'))}">
       <div class="band tod-${slot}"><span class="l">${icon(slot, 26)}${esc(t('nextDose'))} · ${esc(t(slot))}</span>${statusChip(nd)}</div>
       <div class="body"><div class="time">${fmtTime(nd.time)}</div>
-      <div class="what">${miBox(m.type)}<div><div class="name">${esc(m.name)}</div><div class="muted">${esc(m.strength || '')} ${esc(t('t_' + (TYPES.includes(m.type) ? m.type : 'other')))}</div></div></div>
+      <div class="what">${miBox(m.type, m.photo)}<div><div class="name">${esc(m.name)}</div><div class="muted">${esc(m.strength || '')} ${esc(t('t_' + (TYPES.includes(m.type) ? m.type : 'other')))}</div></div></div>
       <div class="act">${esc(sentence)}</div>${foodChip(m.food)}
       ${m.notes ? `<div class="muted" style="margin-top:6px">${esc(tx(m.notes))}</div>` : ''}
       ${p.mode === 'helper' ? `<button class="btn go bigbtn" data-act="given" data-k="${nd.key}">${icon('check', 38)}${esc(t('givenBtn'))}</button>` : `<button class="btn go bigbtn" data-act="took" data-k="${nd.key}">${icon('check', 38)}${esc(t('iTookIt'))}</button>`}
@@ -393,14 +399,14 @@ function todayView() {
   const later = nd && statusOf(nd) === 'later' ? untilText(nd.time) : '';
   const groups = SLOTS.map(sl => [sl, list.filter(d => slotOf(d.time) === sl)]).filter(([, a]) => a.length);
   const prn = S.meds.filter(m => m.asNeeded && active(m, today()));
-  return `<div class="todayhead">${ringSvg(done, total)}<div><h1>${peopleList().length > 1 ? `<button class="linkbtn" data-act="switch" style="font-size:27px;font-weight:900;color:var(--ink);text-decoration:none;padding:0;min-height:0;display:inline-flex;align-items:center;gap:4px">${esc(p.name)}${icon('chev', 22, 'style="transform:rotate(90deg)"')}</button>` : esc(p.name)}</h1><span class="muted small">${new Date().toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div></div>
+  return `<div class="todayhead">${avatar(p, 62)}<div style="flex:1;min-width:0"><h1>${peopleList().length > 1 ? `<button class="linkbtn" data-act="switch" style="font-size:27px;font-weight:900;color:var(--ink);text-decoration:none;padding:0;min-height:0;display:inline-flex;align-items:center;gap:4px">${esc(p.name)}${icon('chev', 22, 'style="transform:rotate(90deg)"')}</button>` : esc(p.name)}</h1><span class="muted small">${new Date().toLocaleDateString(loc(), { weekday: 'long', day: 'numeric', month: 'long' })}</span> ${S.sample ? `<span class="badge">${esc(t('sampleBadge'))}</span>` : ''}</div>${ringSvg(done, total, 64)}</div>
   ${later ? `<div class="nextin">${icon('clock', 22)}${esc(t('nextIn', { t: later }))}</div>` : ''}${visitBanner()}${refillList().map(([m, d]) => `<div class="banner">${icon('pills', 28)}<span>${esc(t('refillSoon', { med: m.name, d }))}</span></div>`).join('')}${card}${nudge ? `<div style="margin-top:14px">${nudge}</div>` : ''}
-  ${groups.map(([sl, a]) => `<div class="grouphead"><span class="gi tod-${sl}">${icon(sl, 30)}</span>${esc(t(sl))}<small>${a.filter(d => isDone(statusOf(d))).length}/${a.length}</small></div><div class="list">${a.map(d => `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}</span>${statusChip(d)}</span></div>`).join('')}</div>`).join('')}
+  ${groups.map(([sl, a]) => `<div class="grouphead"><span class="gi tod-${sl}">${icon(sl, 30)}</span>${esc(t(sl))}<small>${a.filter(d => isDone(statusOf(d))).length}/${a.length}</small></div><div class="list">${a.map(d => `<div class="li">${miBox(d.med.type, d.med.photo)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}</span>${statusChip(d)}</span></div>`).join('')}</div>`).join('')}
   ${prn.length ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${prn.map(prnRow).join('')}</div>` : ''}`;
 }
 function prnRow(m) {
   const used = (S.prn[today()]?.[m.id] || []).length, max = m.maxPerDay || 0, full = max && used >= max;
-  return `<div class="li" style="flex-wrap:wrap">${miBox(m.type)}<span class="n"><b>${esc(m.name)} ${esc(m.strength || '')}</b><span>${esc(doseSentence(m))}${m.notes ? ' · ' + esc(tx(m.notes)) : ''}</span><span>${max ? esc(t('limitLeft', { used, max })) : ''}</span></span>
+  return `<div class="li" style="flex-wrap:wrap">${miBox(m.type, m.photo)}<span class="n"><b>${esc(m.name)} ${esc(m.strength || '')}</b><span>${esc(doseSentence(m))}${m.notes ? ' · ' + esc(tx(m.notes)) : ''}</span><span>${max ? esc(t('limitLeft', { used, max })) : ''}</span></span>
   ${full ? `<p class="err" style="width:100%;margin:6px 0 0">${esc(t('limitReached'))}</p>` : `<button class="btn go" style="width:auto;min-height:56px;font-size:19px" data-act="prn" data-id="${m.id}">${esc(t('takeNow'))}</button>`}</div>`;
 }
 function visitBanner() {
@@ -416,8 +422,8 @@ function family() {
   <div class="tiles" style="margin-bottom:14px">${tile('data-go="report"', 'steth', t('reportTitle'), t('reportSub'), 'wide hi')}</div>
   <div class="stats"><div class="stat g"><b>${done}</b><span>${esc(t('doneCount'))}</span></div><div class="stat c"><b>${due}</b><span>${esc(t('dueCount'))}</span></div><div class="stat r"><b>${missed}</b><span>${esc(t('missedCount'))}</span></div></div>
   ${visitBanner()}
-  <div class="list">${list.map(d => { const e = S.log[today()]?.[d.key]; return `<div class="li">${miBox(d.med.type)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}${e?.at ? ' · ' + new Date(e.at).toLocaleTimeString(loc(), { hour: 'numeric', minute: '2-digit' }) : ''}${e?.why ? ' · ' + esc(e.why) : ''}</span>${statusChip(d)}</span></div>`; }).join('')}</div>
-  ${S.meds.some(m => m.asNeeded) ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${S.meds.filter(m => m.asNeeded).map(m => `<div class="li">${miBox(m.type)}<span class="n"><b>${esc(m.name)}</b><span>${esc(t('limitLeft', { used: (S.prn[today()]?.[m.id] || []).length, max: m.maxPerDay || '–' }))}</span></span></div>`).join('')}</div>` : ''}
+  <div class="list">${list.map(d => { const e = S.log[today()]?.[d.key]; return `<div class="li">${miBox(d.med.type, d.med.photo)}<span class="t">${fmtTime(d.time).replace(' ', '\u00a0')}</span><span class="n"><b>${esc(d.med.name)}</b><span>${esc(doseSentence(d.med))}${e?.at ? ' · ' + new Date(e.at).toLocaleTimeString(loc(), { hour: 'numeric', minute: '2-digit' }) : ''}${e?.why ? ' · ' + esc(e.why) : ''}</span>${statusChip(d)}</span></div>`; }).join('')}</div>
+  ${S.meds.some(m => m.asNeeded) ? `<h2>${esc(t('asNeededTitle'))}</h2><div class="list">${S.meds.filter(m => m.asNeeded).map(m => `<div class="li">${miBox(m.type, m.photo)}<span class="n"><b>${esc(m.name)}</b><span>${esc(t('limitLeft', { used: (S.prn[today()]?.[m.id] || []).length, max: m.maxPerDay || '–' }))}</span></span></div>`).join('')}</div>` : ''}
   <h2>${esc(t('history'))}</h2><div class="week">${week.map(w => `<div class="day">${new Date(w.day + 'T00:00').toLocaleDateString(loc(), { weekday: 'short' })}<i><em style="height:${w.total ? Math.round(w.ok / w.total * 100) : 0}%"></em></i>${w.ok}/${w.total}</div>`).join('')}</div>`;
 }
 function buildStats(n) {
@@ -461,8 +467,9 @@ async function writeReport() {
 }
 function reportText() { const r = ui.report; if (!r) return ''; return `${t('reportTitle')} – ${S.profile.name} (${t('lastN', { n: r.n })})\n\n${r.headline}\n\n${(r.points || []).map(x => '• ' + x).join('\n')}\n\n${t('mention')}:\n${(r.forDoctor || []).map(x => '• ' + x).join('\n')}\n\n${t('reportNote')}`; }
 function medsView() {
-  return `<h1>${esc(t('medsTitle'))}</h1><div class="stack">${S.meds.map(m => { const left = m.days ? m.days - daysBetween(m.start, today()) : 0; return `<div class="card">${medSummary(m)}${m.days ? `<p class="small muted" style="margin:8px 0 0">${esc(t('daysLeft', { n: Math.max(0, left) }))}</p>` : ''}
-    <div class="cardacts"><button class="btn soft" data-act="removemed" data-id="${m.id}">${icon('trash', 22)}${esc(t('remove'))}</button></div></div>`; }).join('')}
+  return `<h1>${esc(t('medsTitle'))}</h1><div class="stack">${S.meds.map(m => { if (draft?.saved === m.id) return medForm(draft.meds[0], 0);
+    const left = m.days ? m.days - daysBetween(m.start, today()) : 0; return `<div class="card">${medSummary(m)}${m.days ? `<p class="small muted" style="margin:8px 0 0">${esc(t('daysLeft', { n: Math.max(0, left) }))}</p>` : ''}
+    <div class="cardacts"><button class="btn soft" data-act="removemed" data-id="${m.id}">${icon('trash', 22)}${esc(t('remove'))}</button><button class="btn go" data-act="editsaved" data-id="${m.id}">${icon('pen', 22)}${esc(t('edit'))}</button></div></div>`; }).join('')}
   <button class="btn primary" data-act="addmeds">${icon('plus', 26)}${esc(t('addMore').replace('+ ', ''))}</button>
   <button class="btn ghost" data-act="cal">${icon('cal', 26)}${esc(t('calendarBtn'))}</button><p class="small muted" style="margin:0">${esc(t('calendarNote'))}</p></div>`;
 }
@@ -494,6 +501,7 @@ function help() {
 function settings() {
   const p = S.profile || {};
   return `<h1>${esc(t('settings'))}</h1><div class="card"><label class="f" for="sn">${esc(t('parentName'))}</label><input class="in" id="sn" value="${esc(p.name || '')}">
+  ${S.profile ? `<label class="f">${esc(t('personPhoto', { name: p.name || '' }))}</label><div class="photorow">${avatar(p, 64)}<label class="btn soft" style="width:auto;flex:1">${icon('camera', 24)}${esc(p.photo ? t('changePhoto') : t('addPhoto'))}<input type="file" accept="image/*" class="sr" data-photo="person"></label>${p.photo ? `<button class="btn soft" style="width:auto" data-act="rmpersonphoto" aria-label="${esc(t('removePhoto'))}">${icon('trash', 22)}</button>` : ''}</div>` : ''}
   <label class="f">${esc(t('modeLabel'))}</label><div class="stack"><button class="choice" data-setmode="self" aria-pressed="${p.mode === 'self'}"><span class="ic">${icon('tap', 30)}</span><span><b>${esc(t('selfMode', { name: p.name || t('parentLabel') }))}</b></span></button>
   <button class="choice" data-setmode="helper" aria-pressed="${p.mode === 'helper'}"><span class="ic">${icon('hands', 30)}</span><span><b>${esc(t('helperMode'))}</b></span></button></div>
   <label class="f">${esc(t('language'))}</label>${langPills()}
@@ -652,6 +660,7 @@ document.addEventListener('click', e => {
     case 'switch': return sheet(`<h2>${esc(t('switchPerson'))}</h2><div class="stack">${peopleList().map(([id, p]) => personCard(id, p)).join('')}<button class="btn soft" data-act="start">${icon('userplus', 24)}${esc(t('addPerson'))}</button></div>`);
     case 'cal': return calendarSheet();
     case 'writerep': return writeReport();
+    case 'rmpersonphoto': delete S.profile.photo; save(); return render();
     case 'sharerep': { const txt = reportText(); if (navigator.share) { navigator.share({ title: t('reportTitle'), text: txt }).catch(() => {}); } else { navigator.clipboard?.writeText(txt).then(() => toast('✓ ' + t('copied'))); } return; }
     case 'printrep': return window.print();
     case 'rmperson': return sheet(`<h2>${esc(t('removePerson', { name: S.profile.name }))}</h2><p class="err">${esc(t('removeConfirm', { name: S.profile.name }))}</p><label class="f" for="cd">${esc(t('typeDelete'))}</label><input class="in" id="cd" autocomplete="off" autocapitalize="characters"><div class="row" style="margin-top:16px"><button class="btn soft" data-act="closesheet">${esc(t('cancel'))}</button><button class="btn danger" data-act="dormperson">${icon('trash', 24)}${esc(t('remove'))}</button></div>`);
@@ -663,7 +672,7 @@ document.addEventListener('click', e => {
     case 's1': ui.p.name = document.getElementById('pname').value.trim(); if (!ui.p.name) return document.getElementById('pname').focus(); ui.step = 2; return render();
     case 's2': ui.step = 3; return render();
     case 'sback': ui.step = Math.max(1, (ui.step || 1) - 1); return render();
-    case 's3': S.seenIntro = true; newPerson({ name: ui.p.name, mode: ui.p.mode }, false); ui = {}; draft = null; return go('add');
+    case 's3': S.seenIntro = true; newPerson({ name: ui.p.name, mode: ui.p.mode, ...(ui.p.photo ? { photo: ui.p.photo } : {}) }, false); ui = {}; draft = null; return go('add');
     case 'samplemode': ui = { sampleMode: true }; return render();
     case 'choose': ui = {}; return render();
     case 'readsamplephoto': return readSamplePhoto();
@@ -673,9 +682,13 @@ document.addEventListener('click', e => {
     case 'usesample': ui.sampleMode = false; ui.text = SAMPLE_TEXT; return readPrescription({ text: SAMPLE_TEXT });
     case 'manual': draft = { meds: [emptyMed()] }; ui = { edit: 0 }; return go('check');
     case 'editmed': ui.edit = +b.dataset.i; return render();
-    case 'donemed': readForm(+b.dataset.i); draft.meds[+b.dataset.i]._ok = true; draft.meds[+b.dataset.i].confidence = 'high'; ui.edit = null; return render();
+    case 'editsaved': { const m = S.meds.find(x => x.id === b.dataset.id); if (!m) return; draft = { saved: m.id, meds: [JSON.parse(JSON.stringify(m))] }; render(); return document.querySelector('.card[data-i="0"]')?.scrollIntoView({ block: 'start' }); }
+    case 'rmmedphoto': readForm(+b.dataset.i); delete draft.meds[+b.dataset.i].photo; return render();
+    case 'donemed': if (draft?.saved) { readForm(0); const nm = draft.meds[0]; const ix = S.meds.findIndex(x => x.id === draft.saved); if (ix >= 0 && nm.name) { delete nm._ok; delete nm.confidence; S.meds[ix] = { ...S.meds[ix], ...nm, id: S.meds[ix].id, start: S.meds[ix].start }; } draft = null; save(); toast('✓ ' + t('saved')); return render(); }
+      readForm(+b.dataset.i); draft.meds[+b.dataset.i]._ok = true; draft.meds[+b.dataset.i].confidence = 'high'; ui.edit = null; return render();
     case 'okmed': draft.meds[+b.dataset.i]._ok = true; return render();
-    case 'delmed': draft.meds.splice(+b.dataset.i, 1); ui.edit = null; return render();
+    case 'delmed': if (draft?.saved) { S.meds = S.meds.filter(x => x.id !== draft.saved); draft = null; save(); return render(); }
+      draft.meds.splice(+b.dataset.i, 1); ui.edit = null; return render();
     case 'addmed': if (ui.edit != null) readForm(ui.edit); draft.meds.push(emptyMed()); ui.edit = draft.meds.length - 1; return render();
     case 'savesched': {
       if (ui.edit != null) readForm(ui.edit);
@@ -711,7 +724,25 @@ function collectCare() {
   document.querySelectorAll('[data-cn]').forEach(el => { S.care.contacts[+el.dataset.cn].name = el.value.trim(); });
   document.querySelectorAll('[data-cp]').forEach(el => { S.care.contacts[+el.dataset.cp].phone = el.value.trim(); });
 }
-document.addEventListener('change', e => { if (e.target.matches('[data-file]')) onFile(e.target); if (e.target.matches('[data-f="asNeeded"]') && draft) { const i = +e.target.closest('.card').dataset.i; readForm(i); render(); } });
+async function smallPhoto(file, max) {
+  const url = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); });
+  const el = await new Promise(res => { const i = new Image(); i.onload = () => res(i); i.src = url; });
+  const side = Math.min(el.width, el.height), c = document.createElement('canvas'); c.width = c.height = max;   // square crop from the centre
+  c.getContext('2d').drawImage(el, (el.width - side) / 2, (el.height - side) / 2, side, side, 0, 0, max, max);
+  return c.toDataURL('image/jpeg', 0.72);
+}
+async function onPhoto(input) {
+  const file = input.files?.[0]; if (!file) return; const kind = input.dataset.photo;
+  try {
+    if (kind === 'med') { const i = +input.dataset.i; readForm(i); draft.meds[i].photo = await smallPhoto(file, 360); }
+    else if (kind === 'newperson') { ui.p.name = document.getElementById('pname')?.value.trim() || ui.p.name; ui.p.photo = await smallPhoto(file, 240); }
+    else if (kind === 'person') { S.profile.photo = await smallPhoto(file, 240); save(); }
+    render();
+  } catch { toast(t('photoFull')); }
+}
+const setTopH = () => { const h = document.getElementById('top')?.offsetHeight; if (h) document.documentElement.style.setProperty('--toph', h + 'px'); };
+addEventListener('resize', setTopH); new MutationObserver(setTopH).observe(document.getElementById('top'), { childList: true, subtree: true });
+document.addEventListener('change', e => { if (e.target.matches('[data-photo]')) return onPhoto(e.target); if (e.target.matches('[data-file]')) onFile(e.target); if (e.target.matches('[data-f="asNeeded"]') && draft) { const i = +e.target.closest('.card').dataset.i; readForm(i); render(); } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') sheet(); });
 document.getElementById('sheet').addEventListener('click', e => { if (e.target.id === 'sheet') sheet(); });
 
